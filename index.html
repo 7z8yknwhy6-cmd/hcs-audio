@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="火车上的中文">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="robots" content="noindex, nofollow">
+<link rel="apple-touch-icon" href="icon.png">
+<title>火车上的中文</title>
+<style>
+:root{--bg:#f6f4ef;--card:#fff;--ink:#1d1d1f;--mut:#6e6e73;--acc:#b3261e;--line:#e4e0d8}
+@media (prefers-color-scheme:dark){:root{--bg:#121212;--card:#1e1e1e;--ink:#f2f2f2;--mut:#9a9a9f;--acc:#ff6b5e;--line:#2c2c2c}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.4 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+header{padding:18px 18px 6px}
+h1{margin:0;font-size:24px}
+.sub{color:var(--mut);font-size:14px;margin-top:2px}
+.player{position:sticky;top:0;z-index:2;background:var(--card);border-bottom:1px solid var(--line);padding:14px 18px 16px;box-shadow:0 2px 10px rgba(0,0,0,.05)}
+.now{font-weight:600;font-size:17px;min-height:22px}
+.nowsub{color:var(--mut);font-size:13px;min-height:18px}
+.bar{display:flex;align-items:center;gap:10px;margin-top:12px}
+.time{font-variant-numeric:tabular-nums;color:var(--mut);font-size:13px;width:44px;text-align:center}
+input[type=range]{flex:1;accent-color:var(--acc);height:28px}
+.ctrls{display:flex;justify-content:space-between;align-items:center;margin-top:8px}
+button{font:inherit;color:var(--ink);background:none;border:0;padding:8px;border-radius:10px;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.big{width:64px;height:64px;border-radius:50%;background:var(--acc);color:#fff;font-size:26px}
+.sm{font-size:15px;min-width:56px}
+.rate{border:1px solid var(--line);font-size:14px;min-width:56px}
+ul{list-style:none;margin:0;padding:8px 12px 40px}
+li{background:var(--card);border:1px solid var(--line);border-radius:14px;margin:8px 0;padding:12px 14px;display:flex;align-items:center;gap:12px;cursor:pointer}
+li.cur{border-color:var(--acc);box-shadow:0 0 0 1px var(--acc) inset}
+li .t{font-weight:600}
+li .m{color:var(--mut);font-size:13px}
+li .st{margin-left:auto;font-size:13px;color:var(--mut);white-space:nowrap}
+li.done .t{color:var(--mut)}
+.wk{color:var(--mut);font-size:13px;margin:16px 6px 0}
+.msg{color:var(--acc);font-size:13px;min-height:16px;margin-top:6px}
+a{color:var(--acc)}
+</style>
+</head>
+<body>
+<header>
+  <h1>火车上的中文</h1>
+  <div class="sub">林晓 &amp; 王磊 · tryk på et afsnit · tekst: <a href="https://claude.ai/artifact/60df79aa-fd5e-4374-ae5e-f82ed5c2698a">火车上的中文 (Claude)</a></div>
+</header>
+<div class="player">
+  <div class="now" id="now">Vælg et afsnit</div>
+  <div class="nowsub" id="nowsub"></div>
+  <div class="bar"><span class="time" id="t0">0:00</span><input type="range" id="seek" min="0" max="1000" value="0" step="1"><span class="time" id="t1">0:00</span></div>
+  <div class="ctrls">
+    <button class="sm" id="back">↺ 15</button>
+    <button class="big" id="play" aria-label="Afspil">▶</button>
+    <button class="sm" id="fwd">30 ↻</button>
+    <button class="rate" id="rate">1×</button>
+  </div>
+  <div class="msg" id="msg"></div>
+</div>
+<ul id="list"></ul>
+<audio id="au" preload="metadata"></audio>
+<script>
+(function(){
+var au=document.getElementById('au'),list=document.getElementById('list'),seek=document.getElementById('seek'),
+    playB=document.getElementById('play'),rateB=document.getElementById('rate'),msg=document.getElementById('msg');
+var EPS=[],cur=null,RATES=[0.8,0.9,1,1.1,1.25],seeking=false;
+function ls(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}}
+function fmt(s){s=Math.max(0,Math.floor(s||0));var m=Math.floor(s/60),x=s%60;return m+':'+(x<10?'0':'')+x}
+var WD=['søn','man','tir','ons','tor','fre','lør'];
+function dlabel(d){var t=new Date(d+'T12:00:00');return WD[t.getDay()]+' '+t.getDate()+'/'+(t.getMonth()+1)}
+function today(){var t=new Date();return t.getFullYear()+'-'+('0'+(t.getMonth()+1)).slice(-2)+'-'+('0'+t.getDate()).slice(-2)}
+function pos(id){return parseFloat(ls('pos:'+id)||'0')||0}
+function done(id){return ls('done:'+id)==='1'}
+function render(){
+  list.innerHTML='';var lastLesson='';
+  EPS.slice().reverse().forEach(function(e){
+    if(e.lesson!==lastLesson){var h=document.createElement('div');h.className='wk';h.textContent=e.lesson;list.appendChild(h);lastLesson=e.lesson}
+    var li=document.createElement('li');if(cur&&cur.id===e.id)li.className='cur';if(done(e.id))li.className+=' done';
+    var p=pos(e.id),st=done(e.id)?'✓ hørt':(p>5?'⏸ '+fmt(p):'');
+    li.innerHTML='<div><div class="t"></div><div class="m"></div></div><div class="st"></div>';
+    li.querySelector('.t').textContent=e.title;
+    li.querySelector('.m').textContent=dlabel(e.date)+' · '+e.lesson+' · '+('0'+e.n).slice(-2);
+    li.querySelector('.st').textContent=st;
+    li.onclick=function(){load(e,true)};
+    list.appendChild(li);
+  });
+}
+function load(e,autoplay){
+  if(cur&&cur.id===e.id){if(autoplay)toggle();return}
+  cur=e;ls('last',e.id);msg.textContent='';
+  au.src='audio/'+e.id+'.mp3';
+  document.getElementById('now').textContent=e.title;
+  document.getElementById('nowsub').textContent=dlabel(e.date)+' · '+e.lesson+' · '+('0'+e.n).slice(-2);
+  var p=pos(e.id),once=function(){au.removeEventListener('loadedmetadata',once);if(p>5&&p<au.duration-5)au.currentTime=p};
+  au.addEventListener('loadedmetadata',once);
+  au.playbackRate=parseFloat(ls('rate')||'1')||1;
+  if('mediaSession' in navigator){try{navigator.mediaSession.metadata=new MediaMetadata({title:e.title,artist:'火车上的中文 · '+e.lesson,album:'火车上的中文',artwork:[{src:'icon.png',sizes:'512x512',type:'image/png'}]})}catch(x){}}
+  render();
+  if(autoplay)au.play().catch(function(x){msg.textContent='Tryk ▶ for at starte.'});
+}
+function toggle(){if(!cur){if(EPS.length)load(pick(),true);return}if(au.paused)au.play().catch(function(){msg.textContent='Kunne ikke starte afspilning.'});else au.pause()}
+function pick(){
+  var last=ls('last');for(var i=0;i<EPS.length;i++)if(EPS[i].id===last&&!done(last))return EPS[i];
+  var t=today(),best=null;EPS.forEach(function(e){if(e.date<=t&&!done(e.id))best=e});
+  if(best)return best;for(var j=0;j<EPS.length;j++)if(!done(EPS[j].id))return EPS[j];
+  return EPS[EPS.length-1];
+}
+function skip(d){if(!cur)return;au.currentTime=Math.max(0,Math.min((au.duration||0)-1,au.currentTime+d))}
+playB.onclick=toggle;
+document.getElementById('back').onclick=function(){skip(-15)};
+document.getElementById('fwd').onclick=function(){skip(30)};
+function showRate(){var r=au.playbackRate||1;rateB.textContent=(Math.round(r*100)/100)+'×'}
+rateB.onclick=function(){var r=parseFloat(ls('rate')||'1')||1,i=RATES.indexOf(r);r=RATES[(i+1)%RATES.length];ls('rate',String(r));au.playbackRate=r;showRate()};
+au.addEventListener('play',function(){playB.textContent='❚❚';au.playbackRate=parseFloat(ls('rate')||'1')||1;showRate()});
+au.addEventListener('pause',function(){playB.textContent='▶';if(cur)ls('pos:'+cur.id,String(au.currentTime));render()});
+au.addEventListener('ended',function(){if(cur){ls('done:'+cur.id,'1');ls('pos:'+cur.id,'0')}render()});
+au.addEventListener('error',function(){msg.textContent='Lydfilen kunne ikke hentes. Tjek forbindelsen og prøv igen.'});
+var lastSave=0;
+au.addEventListener('timeupdate',function(){
+  var d=au.duration||0;document.getElementById('t0').textContent=fmt(au.currentTime);document.getElementById('t1').textContent=fmt(d);
+  if(!seeking&&d)seek.value=Math.round(au.currentTime/d*1000);
+  var n=Date.now();if(cur&&n-lastSave>5000){lastSave=n;ls('pos:'+cur.id,String(au.currentTime));if(d&&au.currentTime>d-20)ls('done:'+cur.id,'1')}
+});
+seek.addEventListener('input',function(){seeking=true;var d=au.duration||0;document.getElementById('t0').textContent=fmt(seek.value/1000*d)});
+seek.addEventListener('change',function(){var d=au.duration||0;if(d)au.currentTime=seek.value/1000*d;seeking=false});
+if('mediaSession' in navigator){try{
+  navigator.mediaSession.setActionHandler('play',function(){au.play()});
+  navigator.mediaSession.setActionHandler('pause',function(){au.pause()});
+  navigator.mediaSession.setActionHandler('seekbackward',function(){skip(-15)});
+  navigator.mediaSession.setActionHandler('seekforward',function(){skip(30)});
+  navigator.mediaSession.setActionHandler('seekto',function(d){if(d&&d.seekTime!=null)au.currentTime=d.seekTime});
+}catch(x){}}
+fetch('episodes.json?'+Date.now(),{cache:'no-store'}).then(function(r){return r.json()}).then(function(d){
+  EPS=d.sort(function(a,b){return a.id<b.id?-1:1});var e=pick();if(e)load(e,false);else render();
+}).catch(function(){msg.textContent='Kunne ikke hente afsnitslisten.'});
+})();
+</script>
+</body>
+</html>

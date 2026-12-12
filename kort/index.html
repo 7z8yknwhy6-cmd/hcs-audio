@@ -46,6 +46,9 @@ button:focus-visible,.card:focus-visible,select:focus-visible,textarea:focus-vis
 .card.tap{cursor:pointer}
 .badge{display:inline-block;font-size:11px;letter-spacing:.06em;color:var(--accent);border:1px solid var(--accent);border-radius:999px;padding:1px 8px;margin:0 3px 8px}
 .badge.h{color:var(--muted);border-color:var(--line)}
+.badge.h1,.badge.h2{color:#17734A;border-color:#17734A}.badge.h3,.badge.h4{color:#1D5FB8;border-color:#1D5FB8}.badge.h5,.badge.h6{color:#B26200;border-color:#B26200}.badge.h7{color:#B3261E;border-color:#B3261E}
+.hdot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;vertical-align:1px;background:#9AA5A2}.hdot.h1,.hdot.h2{background:#17734A}.hdot.h3,.hdot.h4{background:#1D5FB8}.hdot.h5,.hdot.h6{background:#B26200}.hdot.h7{background:#B3261E}
+.hkey{font-size:12px;color:var(--muted);margin:-2px 0 8px}
 .cells{margin:14px 0 4px}
 .cell{display:inline-block;position:relative;width:72px;height:72px;line-height:70px;margin:3px;border:1px solid var(--grid);font-family:var(--hanzi);font-size:50px;vertical-align:top}
 .cell:before,.cell:after{content:"";position:absolute;pointer-events:none}
@@ -132,7 +135,8 @@ summary{font-weight:600;font-size:15px;cursor:pointer;min-height:28px}
 
   <div id="filters">
     <div class="seg" id="fsrc" role="group" aria-label="Kilde"></div>
-    <div class="seg" id="fhsk" role="group" aria-label="HSK-niveau"></div>
+    <div class="seg" id="fhsk" role="group" aria-label="Lektion"></div>
+    <p class="hkey"><span class="hdot h1"></span>HSK 1–2 <span class="hdot h3"></span>3–4 <span class="hdot h5"></span>5–6 <span class="hdot h7"></span>7–9 <span class="hdot"></span>uden for HSK</p>
   </div>
 
   <section id="v-card">
@@ -228,7 +232,7 @@ summary{font-weight:600;font-size:15px;cursor:pointer;min-height:28px}
   mergeSrc();
   var MINE=lsGet('mine',{});        /* docId -> {name,cards:[{h,p,g,t}]} */
   var rp=lsGet('rp',{}),wp=lsGet('wp',{}),LOG=lsGet('log',{});
-  var conf=lsGet('set',{src:'all',hsk:'all',limit:20,order:'lesson',view:'card',wfont:'kai',wtrace:false});
+  var conf=lsGet('set',{src:'口语',deck:'all',limit:20,order:'lesson',view:'card',wfont:'kai',wtrace:false});
   var HSK=null,CARDS={},KEYS=[],HSKTOT={};
   var db=null,col=null,dirty={},timer=null,writing=false;
   var queue=[],cur=null,shown=false,answered=0,extraNew=0;
@@ -239,10 +243,11 @@ summary{font-weight:600;font-size:15px;cursor:pointer;min-height:28px}
     var r=HSK[h]||HSK[hanOnly(h)];
     return r||null;
   }
-  function addCard(c,deckName,source,rank){
+  function addCard(c,deckName,source,rank,dk){
     var h=String(c.h||'').replace(/^\s+|\s+$/g,'');if(!h)return;
     var k=h,x=CARDS[k];
-    if(!x){x=CARDS[k]={k:k,h:h,p:c.p||'',gs:[],srcs:{},rank:-1e9,mine:false};KEYS.push(k);}
+    if(!x){x=CARDS[k]={k:k,h:h,p:c.p||'',gs:[],srcs:{},decks:{},rank:-1e9,mine:false};KEYS.push(k);}
+    if(dk)x.decks[dk]=1;
     if(!x.p&&c.p)x.p=c.p;
     var dup=false;for(var i=0;i<x.gs.length;i++)if(x.gs[i].g===c.g)dup=true;
     if(c.g&&!dup)x.gs.push({g:c.g,d:deckName,s:source});
@@ -254,13 +259,13 @@ summary{font-weight:600;font-size:15px;cursor:pointer;min-height:28px}
   function build(){
     CARDS={};KEYS=[];var k,i,d;
     var ranks={'口语':1000,'汉语课':500,'歇后语':0};
-    for(k in SRC)if(SRC.hasOwnProperty(k)){d=SRC[k];for(i=0;i<(d.cards||[]).length;i++)addCard(d.cards[i],d.name,d.source,(ranks[d.source]||0)+(+d.order||0));}
-    for(k in MINE)if(MINE.hasOwnProperty(k)){d=MINE[k];for(i=0;i<(d.cards||[]).length;i++)addCard(d.cards[i],d.name,'Egne',2000+((d.cards[i].t||0)/1e10));}
+    for(k in SRC)if(SRC.hasOwnProperty(k)){d=SRC[k];for(i=0;i<(d.cards||[]).length;i++)addCard(d.cards[i],d.name,d.source,(ranks[d.source]||0)+(+d.order||0),k);}
+    for(k in MINE)if(MINE.hasOwnProperty(k)){d=MINE[k];for(i=0;i<(d.cards||[]).length;i++)addCard(d.cards[i],d.name,'Egne',2000+((d.cards[i].t||0)/1e10),k);}
     for(i=0;i<KEYS.length;i++){var c=CARDS[KEYS[i]],r=hskOf(c.h);c.hsk=r?r[0]:0;c.hsk2=r?r.length===3:false;if(!c.p&&r)c.p=r[1];}
   }
   function inFilter(c){
     if(conf.src!=='all'&&!c.srcs[conf.src])return false;
-    if(conf.hsk!=='all'&&String(c.hsk)!==conf.hsk)return false;
+    if(conf.deck&&conf.deck!=='all'&&!c.decks[conf.deck])return false;
     return true;
   }
   function filtered(){var out=[];for(var i=0;i<KEYS.length;i++){var c=CARDS[KEYS[i]];if(inFilter(c))out.push(c);}return out;}
@@ -313,7 +318,8 @@ summary{font-weight:600;font-size:15px;cursor:pointer;min-height:28px}
   function ivlLabel(g){var p=calc(rp[cur.k],g);return p[1]===0?'om lidt':('om '+p[1]+(p[1]===1?' dag':' dage'));}
   function badges(c,box){
     for(var s in c.srcs)if(c.srcs.hasOwnProperty(s))box.appendChild(el('span','badge',s));
-    box.appendChild(el('span','badge h',c.hsk?(c.hsk===7?'HSK 7–9':'HSK '+c.hsk):'Uden for HSK'));
+    box.appendChild(el('span','badge h'+(c.hsk?' h'+c.hsk:''),c.hsk?(c.hsk===7?'HSK 7–9':'HSK '+c.hsk):'Uden for HSK'));
+    var ln=[];for(var dk in c.decks)if(c.decks.hasOwnProperty(dk)&&SRC[dk])ln.push(SRC[dk].name);if(ln.length)box.appendChild(el('span','badge h',ln.join(' · ')));
   }
   function glosses(c,box){
     for(var i=0;i<c.gs.length;i++){var g=el('div','gl',c.gs[i].g||'(ingen betydning)');g.appendChild(el('i',null,c.gs[i].s+' · '+c.gs[i].d));box.appendChild(g);}
@@ -361,12 +367,21 @@ summary{font-weight:600;font-size:15px;cursor:pointer;min-height:28px}
     var b=el('button',null,label);b.type='button';b.setAttribute('aria-pressed',conf[key]===val?'true':'false');
     b.onclick=function(){conf[key]=val;lsSet('set',conf);extraNew=0;refresh();};box.appendChild(b);
   }
+  function deckList(src){var out=[],k,d;
+    for(k in SRC)if(SRC.hasOwnProperty(k)){d=SRC[k];if(src==='all'||d.source===src)out.push({k:k,n:d.name,s:d.source,o:+d.order||0});}
+    if(src==='all'||src==='Egne')for(k in MINE)if(MINE.hasOwnProperty(k))out.push({k:k,n:MINE[k].name,s:'Egne',o:0});
+    var so={'口语':0,'汉语课':1,'歇后语':2,'Egne':3};
+    out.sort(function(a,b){return (so[a.s]-so[b.s])||(a.o-b.o)||(a.k<b.k?-1:1);});return out;}
   function renderFilters(){
     var a=$('fsrc'),b=$('fhsk');clear(a);clear(b);
-    chip(a,'Alle kilder','all','src');for(var i=0;i<SRCNAMES.length;i++)chip(a,SRCNAMES[i],SRCNAMES[i],'src');
-    chip(b,'Alle HSK','all','hsk');for(var j=1;j<=6;j++)chip(b,'HSK '+j,String(j),'hsk');chip(b,'7–9','7','hsk');chip(b,'Uden for','0','hsk');
+    if(!conf.deck)conf.deck='all';
+    function chipS(label,val){var x=el('button',null,label);x.type='button';x.setAttribute('aria-pressed',conf.src===val?'true':'false');
+      x.onclick=function(){conf.src=val;conf.deck='all';lsSet('set',conf);extraNew=0;refresh();};a.appendChild(x);}
+    chipS('Alle kilder','all');for(var i=0;i<SRCNAMES.length;i++)chipS(SRCNAMES[i],SRCNAMES[i]);
+    chip(b,conf.src==='all'?'Alle lektioner':'Alle i '+conf.src,'all','deck');
+    var ds=deckList(conf.src);
+    for(var j=0;j<ds.length;j++)chip(b,(conf.src==='all'&&ds[j].s!=='口语'?ds[j].s+' ':'')+ds[j].n,ds[j].k,'deck');
   }
-
   /* ---------- words list + detail sheet ---------- */
   var shownWords=200;
   function stLabel(p){var t=today();if(!p)return 'ny';if(p[0]<=t)return 'i dag';var d=p[0]-t;return p[1]>=21?'✓ '+d+' d':d+' d';}
@@ -381,7 +396,7 @@ summary{font-weight:600;font-size:15px;cursor:pointer;min-height:28px}
     var box=$('wordlist');clear(box);
     for(var j=0;j<out.length&&j<shownWords;j++){(function(c){
       var r=el('button','row');r.type='button';
-      var h=el('div','h',c.h);h.setAttribute('lang','zh');h.appendChild(el('i',null,c.p));r.appendChild(h);
+      var h=el('div','h');h.appendChild(el('span','hdot'+(c.hsk?' h'+c.hsk:'')));h.appendChild(document.createTextNode(c.h));h.setAttribute('lang','zh');h.appendChild(el('i',null,c.p));r.appendChild(h);
       r.appendChild(el('div','g',(c.gs[0]&&c.gs[0].g)||''));
       var p=rp[c.k],st=el('div','st'+(p&&p[1]>=21?' ok':''),stLabel(p));r.appendChild(st);
       r.onclick=function(){detail(c);};box.appendChild(r);
@@ -435,6 +450,10 @@ summary{font-weight:600;font-size:15px;cursor:pointer;min-height:28px}
     for(i=0;i<SRCNAMES.length;i++){var sn=SRCNAMES[i],a=0,g=0,tot=0;
       for(k=0;k<KEYS.length;k++){var cc=CARDS[KEYS[k]];if(!cc.srcs[sn])continue;tot++;var st=status(rp[cc.k]);if(st==='learned')a++;else if(st==='learning')g++;}
       if(tot)box.appendChild(bar(sn,a,g,tot,a+' / '+tot));}
+    box.appendChild(el('h2',null,'Pr. lektion'+(conf.src==='all'?'':' ('+conf.src+')')));
+    var dl=deckList(conf.src);for(var di=0;di<dl.length;di++){var dkk=dl[di].k,la=0,lg=0,lt=0;
+      for(k=0;k<KEYS.length;k++){var cd=CARDS[KEYS[k]];if(!cd.decks[dkk])continue;lt++;var sd=status(rp[cd.k]);if(sd==='learned')la++;else if(sd==='learning')lg++;}
+      if(lt)box.appendChild(bar(dl[di].n,la,lg,lt,la+' / '+lt));}
     box.appendChild(el('h2',null,'Pr. HSK-niveau'));
     box.appendChild(el('p','note','Lært / ord i din samling. Til højre: hvor mange af HSK 2.0-listens ord på niveauet, du har i samlingen.'));
     for(var lv=1;lv<=8;lv++){var lvl=lv===8?0:lv,aa=0,gg=0,tt=0,in2=0;

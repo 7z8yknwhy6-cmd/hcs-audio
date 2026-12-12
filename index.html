@@ -40,6 +40,44 @@ li.done .t{color:var(--mut)}
 .wk{color:var(--mut);font-size:13px;margin:16px 6px 0}
 .msg{color:var(--acc);font-size:13px;min-height:16px;margin-top:6px}
 a{color:var(--acc)}
+:root{--xiao:#0F6B5C;--lei:#A8402A;--mark:#E7F2EE;--dot:#8FA39D;--hanzi:"Songti SC","STSong","Noto Serif CJK SC","Source Han Serif SC","PingFang SC",serif}
+@media (prefers-color-scheme:dark){:root{--xiao:#5CC9B5;--lei:#F0937C;--mark:#1F3A33;--dot:#6F837D}}
+.tabs{display:flex;gap:8px;padding:10px 12px 0}
+.tabs button{flex:1;border:1px solid var(--line);background:var(--card);font-weight:600;min-height:42px}
+.tabs button[aria-pressed=true]{background:var(--xiao);border-color:var(--xiao);color:#fff}
+#txt{padding:6px 16px 120px}
+#txt .state{color:var(--mut);text-align:center;padding:30px 0}
+.thead h2{font:700 24px/1.25 var(--hanzi);margin:12px 0 2px}
+.thead .m{color:var(--mut);font-size:13px}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 6px}
+.tools button{border:1px solid var(--line);background:var(--card);font-size:14px;padding:6px 12px;min-height:38px}
+.tools button[aria-pressed=true]{background:var(--xiao);border-color:var(--xiao);color:#fff}
+.key{font-size:13px;color:var(--mut);margin:0 0 8px}
+.sec{font:600 15px/1.3 -apple-system,sans-serif;color:var(--mut);margin:24px 0 8px;padding-bottom:4px;border-bottom:1px solid var(--line)}
+.ln{display:flex;margin:0 0 12px}
+.who{flex:none;width:28px;font:700 17px/1.75 var(--hanzi)}
+.who.a{color:var(--xiao)}.who.b{color:var(--lei)}
+.tx{flex:1;font:19px/1.75 var(--hanzi);overflow-wrap:anywhere}
+.big .tx{font-size:23px}.big .who{font-size:20px}
+.w{background:var(--mark);border-bottom:1.5px solid var(--xiao);border-radius:3px;padding:0 1px;cursor:pointer}
+.x{border-bottom:1.5px dotted var(--dot);cursor:pointer}
+.plain .w{background:transparent;border-bottom-color:transparent}.plain .x{border-bottom-color:transparent}
+.xhy{margin:24px 0 6px;padding:14px;border-radius:14px;background:var(--card);border:1px solid var(--line)}
+.xhy .k{font-size:13px;color:var(--mut)}
+.xhy .h{font:700 22px/1.4 var(--hanzi)}
+.xhy .p{color:var(--xiao);margin:2px 0 4px}
+details summary{cursor:pointer;font-weight:600;color:var(--mut);margin:22px 0 6px;min-height:32px}
+.row{display:flex;padding:8px 0;border-bottom:1px solid var(--line)}
+.row .h{width:40%;font:18px/1.4 var(--hanzi);padding-right:8px}
+.row .h i{display:block;font:normal 13px/1.4 -apple-system,sans-serif;color:var(--xiao)}
+.row .g{flex:1;color:var(--mut);font-size:15px}
+.sheet{position:fixed;left:0;right:0;bottom:0;z-index:5;background:var(--card);border-top:1px solid var(--line);box-shadow:0 -8px 30px rgba(0,0,0,.15);padding:16px 20px calc(18px + env(safe-area-inset-bottom));transform:translateY(110%);transition:transform .2s ease}
+.sheet.on{transform:none}
+.sheet .h{font:700 30px/1.3 var(--hanzi);padding-right:44px}
+.sheet .p{color:var(--xiao);font-size:18px}
+.sheet .g{font-size:16px;margin-top:4px}
+.sheet .s{font-size:13px;color:var(--mut);margin-top:6px}
+.sheet .c{position:absolute;top:8px;right:10px;width:44px;height:44px;font-size:24px;color:var(--mut)}
 </style>
 </head>
 <body>
@@ -60,7 +98,10 @@ a{color:var(--acc)}
   </div>
   <div class="msg" id="msg"></div>
 </div>
+<div class="tabs"><button id="tabEps" aria-pressed="true">Afsnit</button><button id="tabTxt" aria-pressed="false">Tekst og ord</button></div>
 <ul id="list"></ul>
+<div id="txt" hidden></div>
+<div class="sheet" id="sheet" role="dialog" aria-label="Ord"><button class="c" id="shc" aria-label="Luk">×</button><div class="h" id="sh" lang="zh"></div><div class="p" id="sp"></div><div class="g" id="sg"></div><div class="s" id="ss"></div></div>
 <audio id="au" preload="metadata"></audio>
 <script>
 (function(){
@@ -99,6 +140,7 @@ function load(e,autoplay){
   au.playbackRate=parseFloat(ls('rate')||'1')||1;
   if('mediaSession' in navigator){try{navigator.mediaSession.metadata=new MediaMetadata({title:e.title,artist:'火车上的中文 · '+e.lesson,album:'火车上的中文',artwork:[{src:'icon.png',sizes:'512x512',type:'image/png'}]})}catch(x){}}
   render();
+  if(view==='txt')renderTxt(true);
   if(autoplay)au.play().catch(function(x){msg.textContent='Tryk ▶ for at starte.'});
 }
 function toggle(){if(!cur){if(EPS.length)load(pick(),true);return}if(au.paused)au.play().catch(function(){msg.textContent='Kunne ikke starte afspilning.'});else au.pause()}
@@ -138,6 +180,60 @@ if('mediaSession' in navigator){try{
   navigator.mediaSession.setActionHandler('seekforward',function(){skip(30)});
   navigator.mediaSession.setActionHandler('seekto',function(d){if(d&&d.seekTime!=null)au.currentTime=d.seekTime});
 }catch(x){}}
+/* ---------- tekst og ord ---------- */
+var txt=document.getElementById('txt'),TX={},view=ls('view')==='txt'?'txt':'eps',big=ls('tbig')==='1',plain=ls('tplain')==='1';
+function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+function dictOf(e){var d={},k,w=e.words||{},g=e.gloss||{};
+  for(k in g)if(g.hasOwnProperty(k)&&g[k])d[k]={p:g[k].p,g:g[k].g,v:0};
+  for(k in w)if(w.hasOwnProperty(k)&&w[k])d[k]={p:w[k].p,g:w[k].g,src:w[k].src,v:1};
+  return d}
+function mark(t,d,keys){var out='',i=0;t=String(t);
+  while(i<t.length){var hit=null;for(var j=0;j<keys.length;j++){if(t.substr(i,keys[j].length)===keys[j]){hit=keys[j];break}}
+    if(hit){out+='<span class="'+(d[hit].v?'w':'x')+'" data-w="'+esc(hit)+'">'+esc(hit)+'</span>';i+=hit.length}else{out+=esc(t.charAt(i));i++}}
+  return out}
+function wordList(title,obj,src){var ks=Object.keys(obj||{});if(!ks.length)return '';
+  var h='<details><summary>'+esc(title)+' ('+ks.length+')</summary>';
+  ks.forEach(function(k){var w=obj[k]||{};h+='<div class="row"><div class="h" lang="zh">'+esc(k)+'<i>'+esc(w.p)+'</i></div><div class="g">'+esc(w.g)+(src&&w.src?' · '+esc(w.src):'')+'</div></div>'});
+  return h+'</details>'}
+function drawTxt(e){
+  var d=dictOf(e),keys=Object.keys(d).sort(function(a,b){return b.length-a.length}),h='';
+  h+='<div class="thead"><h2 lang="zh">'+esc(e.title)+'</h2><div class="m">'+esc(e.lesson)+' · afsnit '+esc(e.n)+(e.date?' · '+esc(dlabel(e.date)):'')+'</div></div>';
+  h+='<div class="tools"><button id="tbig" aria-pressed="'+big+'">Større tekst</button><button id="tplain" aria-pressed="'+plain+'">Skjul markeringer</button></div>';
+  h+='<p class="key"><span class="w">Lektionsord</span> og <span class="x">andre svære ord</span> kan trykkes på.</p>';
+  h+='<div id="tbody" class="'+(big?'big ':'')+(plain?'plain':'')+'" lang="zh">';
+  (e.lines||[]).forEach(function(l){
+    if(l.s==='#'){h+='<div class="sec">'+esc(l.t)+'</div>';return}
+    h+='<div class="ln"><span class="who '+(l.s==='晓'?'a':'b')+'">'+esc(l.s)+'</span><span class="tx">'+mark(l.t,d,keys)+'</span></div>'});
+  h+='</div>';
+  if(e.xhy&&e.xhy.h)h+='<div class="xhy"><div class="k">Dagens 歇后语</div><div class="h" lang="zh">'+esc(e.xhy.h)+'</div><div class="p">'+esc(e.xhy.p)+'</div><div>'+esc(e.xhy.g)+'</div></div>';
+  h+=wordList('Lektionsord og gamle ord',e.words,true)+wordList('Andre svære ord',e.gloss,false);
+  txt.innerHTML=h}
+function renderTxt(top){
+  if(!cur){txt.innerHTML='<p class="state">Vælg et afsnit under Afsnit.</p>';return}
+  var id=cur.id;if(TX[id]){if(txt.getAttribute('data-id')!==id){drawTxt(TX[id]);txt.setAttribute('data-id',id);if(top)window.scrollTo(0,0)}return}
+  txt.removeAttribute('data-id');txt.innerHTML='<p class="state">Henter tekst…</p>';
+  fetch('texts/'+id+'.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw new Error(r.status);return r.json()}).then(function(d){
+    TX[id]=d;if(cur&&cur.id===id&&view==='txt'){drawTxt(d);txt.setAttribute('data-id',id)}
+  }).catch(function(){if(cur&&cur.id===id)txt.innerHTML='<p class="state">Teksten til dette afsnit er ikke lagt op endnu.</p>'})}
+function setView(v){view=v;ls('view',v);list.hidden=v!=='eps';txt.hidden=v!=='txt';
+  document.getElementById('tabEps').setAttribute('aria-pressed',v==='eps');document.getElementById('tabTxt').setAttribute('aria-pressed',v==='txt');
+  if(v==='txt')renderTxt(false);else closeSheet()}
+document.getElementById('tabEps').onclick=function(){setView('eps')};
+document.getElementById('tabTxt').onclick=function(){setView('txt')};
+var sheetEl=document.getElementById('sheet');
+function closeSheet(){sheetEl.className='sheet'}
+function openSheet(w){var e=cur&&TX[cur.id];if(!e)return;var d=dictOf(e)[w]||{};
+  document.getElementById('sh').textContent=w;document.getElementById('sp').textContent=d.p||'';document.getElementById('sg').textContent=d.g||'';
+  document.getElementById('ss').textContent=d.v?(d.src?'Fra '+d.src:'Lektionsord'):'Ekstra ord';sheetEl.className='sheet on'}
+document.addEventListener('click',function(ev){var t=ev.target;
+  while(t&&t!==document){if(t.getAttribute){
+    if(t.getAttribute('data-w')){openSheet(t.getAttribute('data-w'));return}
+    if(t.id==='tbig'){big=!big;ls('tbig',big?'1':'0');t.setAttribute('aria-pressed',big);document.getElementById('tbody').className=(big?'big ':'')+(plain?'plain':'');return}
+    if(t.id==='tplain'){plain=!plain;ls('tplain',plain?'1':'0');t.setAttribute('aria-pressed',plain);document.getElementById('tbody').className=(big?'big ':'')+(plain?'plain':'');return}
+    if(t.id==='sheet'&&ev.target.id!=='shc')return}
+    t=t.parentNode}
+  closeSheet()});
+setView(view);
 fetch('episodes.json?'+Date.now(),{cache:'no-store'}).then(function(r){return r.json()}).then(function(d){
   EPS=d.sort(function(a,b){return a.id<b.id?-1:1});var e=pick();if(e)load(e,false);else render();
 }).catch(function(){msg.textContent='Kunne ikke hente afsnitslisten.'});

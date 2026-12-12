@@ -28,6 +28,8 @@ button{font:inherit;color:var(--ink);background:none;border:0;padding:8px;border
 .big{width:64px;height:64px;border-radius:50%;background:var(--acc);color:#fff;font-size:26px}
 .sm{font-size:15px;min-width:56px}
 .rate{border:1px solid var(--line);font-size:14px;min-width:56px}
+.rep{border:1px solid var(--line);font-size:18px;min-width:56px;opacity:.45}
+.rep.on{opacity:1;border-color:var(--acc);box-shadow:0 0 0 1px var(--acc) inset}
 ul{list-style:none;margin:0;padding:8px 12px 40px}
 li{background:var(--card);border:1px solid var(--line);border-radius:14px;margin:8px 0;padding:12px 14px;display:flex;align-items:center;gap:12px;cursor:pointer}
 li.cur{border-color:var(--acc);box-shadow:0 0 0 1px var(--acc) inset}
@@ -53,6 +55,7 @@ a{color:var(--acc)}
     <button class="sm" id="back">↺ 15</button>
     <button class="big" id="play" aria-label="Afspil">▶</button>
     <button class="sm" id="fwd">30 ↻</button>
+    <button class="rep" id="rep" aria-label="Gentag afsnit" aria-pressed="false">🔁</button>
     <button class="rate" id="rate">1×</button>
   </div>
   <div class="msg" id="msg"></div>
@@ -113,7 +116,12 @@ function showRate(){var r=au.playbackRate||1;rateB.textContent=(Math.round(r*100
 rateB.onclick=function(){var r=parseFloat(ls('rate')||'1')||1,i=RATES.indexOf(r);r=RATES[(i+1)%RATES.length];ls('rate',String(r));au.playbackRate=r;showRate()};
 au.addEventListener('play',function(){playB.textContent='❚❚';au.playbackRate=parseFloat(ls('rate')||'1')||1;showRate()});
 au.addEventListener('pause',function(){playB.textContent='▶';if(cur)ls('pos:'+cur.id,String(au.currentTime));render()});
-au.addEventListener('ended',function(){if(cur){ls('done:'+cur.id,'1');ls('pos:'+cur.id,'0')}render()});
+var repB=document.getElementById('rep');
+function rep(){return ls('repeat')==='1'}
+function showRep(){var on=rep();au.loop=on;repB.className='rep'+(on?' on':'');repB.setAttribute('aria-pressed',on?'true':'false');repB.title=on?'Gentag: til':'Gentag: fra'}
+repB.onclick=function(){ls('repeat',rep()?'0':'1');showRep();msg.textContent=rep()?'Gentag er slået til: afsnittet spilles igen og igen.':''};
+showRep();
+au.addEventListener('ended',function(){if(cur){ls('done:'+cur.id,'1');ls('pos:'+cur.id,'0')}if(cur&&rep()){au.currentTime=0;au.play().catch(function(){});return}render()});
 au.addEventListener('error',function(){msg.textContent='Lydfilen kunne ikke hentes. Tjek forbindelsen og prøv igen.'});
 var lastSave=0;
 au.addEventListener('timeupdate',function(){

@@ -54,7 +54,9 @@ a{color:var(--acc)}
 .tools button[aria-pressed=true]{background:var(--xiao);border-color:var(--xiao);color:#fff}
 .key{font-size:13px;color:var(--mut);margin:0 0 8px}
 .sec{font:600 15px/1.3 -apple-system,sans-serif;color:var(--mut);margin:24px 0 8px;padding-bottom:4px;border-bottom:1px solid var(--line)}
-.ln{display:flex;margin:0 0 12px}
+.ln{display:flex;margin:0 -8px 12px;padding:0 8px;border-radius:8px;cursor:pointer;transition:background .2s}
+.ln.now{background:rgba(128,128,128,.10);box-shadow:inset 3px 0 0 var(--xiao)}
+.ln.now .who{text-decoration:underline}
 .who{flex:none;width:28px;font:700 17px/1.75 var(--hanzi)}
 .who.a{color:var(--xiao)}.who.b{color:var(--lei)}
 .tx{flex:1;font:19px/1.75 var(--hanzi);overflow-wrap:anywhere}
@@ -199,15 +201,38 @@ function drawTxt(e){
   var d=dictOf(e),keys=Object.keys(d).sort(function(a,b){return b.length-a.length}),h='';
   h+='<div class="thead"><h2 lang="zh">'+esc(e.title)+'</h2><div class="m">'+esc(e.lesson)+' · afsnit '+esc(e.n)+(e.date?' · '+esc(dlabel(e.date)):'')+'</div></div>';
   h+='<div class="tools"><button id="tbig" aria-pressed="'+big+'">Større tekst</button><button id="tplain" aria-pressed="'+plain+'">Skjul markeringer</button></div>';
-  h+='<p class="key"><span class="w">Lektionsord</span> og <span class="x">andre svære ord</span> kan trykkes på.</p>';
+  h+='<p class="key"><span class="w">Lektionsord</span> og <span class="x">andre svære ord</span> kan trykkes på. Tryk på et ord: lyden holder pause. Tryk igen: lyden fortsætter. Tryk på en replik: lyden starter der.</p>';
   h+='<div id="tbody" class="'+(big?'big ':'')+(plain?'plain':'')+'" lang="zh">';
-  (e.lines||[]).forEach(function(l){
+  (e.lines||[]).forEach(function(l,li){
     if(l.s==='#'){h+='<div class="sec">'+esc(l.t)+'</div>';return}
-    h+='<div class="ln"><span class="who '+(l.s==='晓'?'a':'b')+'">'+esc(l.s)+'</span><span class="tx">'+mark(l.t,d,keys)+'</span></div>'});
+    h+='<div class="ln" data-l="'+li+'"><span class="who '+(l.s==='晓'?'a':'b')+'">'+esc(l.s)+'</span><span class="tx">'+mark(l.t,d,keys)+'</span></div>'});
   h+='</div>';
   if(e.xhy&&e.xhy.h)h+='<div class="xhy"><div class="k">Dagens 歇后语</div><div class="h" lang="zh">'+esc(e.xhy.h)+'</div><div class="p">'+esc(e.xhy.p)+'</div><div>'+esc(e.xhy.g)+'</div></div>';
   h+=wordList('Lektionsord og gamle ord',e.words,true)+wordList('Andre svære ord',e.gloss,false);
-  txt.innerHTML=h}
+  txt.innerHTML=h;lastNow=-1;getTimes(cur&&cur.id,e);hiNow()}
+/* ---------- replik-tider: fra tekstens "times" eller fra MP3'ens kommentar (T:...) ---------- */
+var TIMES={},lastNow=-1,wordPause=false;
+function getTimes(id,e){if(!id||TIMES[id])return;
+  if(e&&e.times&&e.times.length){TIMES[id]=e.times;return}
+  TIMES[id]='wait';
+  fetch('audio/'+id+'.mp3',{headers:{Range:'bytes=0-65535'}}).then(function(r){return r.arrayBuffer()}).then(function(buf){
+    var b=new Uint8Array(buf),t=null;
+    if(b[0]===73&&b[1]===68&&b[2]===51){var v=b[3],end=10+((b[6]&127)<<21|(b[7]&127)<<14|(b[8]&127)<<7|(b[9]&127)),i=10;
+      while(i+10<=end&&i+10<=b.length){var fid=String.fromCharCode(b[i],b[i+1],b[i+2],b[i+3]);if(!/^[A-Z0-9]{4}$/.test(fid))break;
+        var sz=v===4?((b[i+4]&127)<<21|(b[i+5]&127)<<14|(b[i+6]&127)<<7|(b[i+7]&127)):(b[i+4]<<24|b[i+5]<<16|b[i+6]<<8|b[i+7]);
+        if(fid==='COMM'||fid==='TXXX'){var s='';for(var k=i+10;k<i+10+sz&&k<b.length;k++)s+=String.fromCharCode(b[k]);var m=s.match(/T:([0-9.,]+)/);if(m){t=m[1].split(',').map(Number);break}}
+        i+=10+sz}}
+    TIMES[id]=t||'none';hiNow()}).catch(function(){TIMES[id]='none'})}
+function tms(){var t=cur&&TIMES[cur.id];return t&&t.length?t:null}
+function hiNow(){var t=tms();if(!t||view!=='txt')return;var c=au.currentTime,n=-1;
+  for(var i=0;i<t.length;i++){if(t[i]<=c+0.05)n=i;else break}
+  if(n===lastNow)return;var o=txt.querySelector('.ln.now');if(o)o.classList.remove('now');
+  var el=null;for(var j=n;j>=0&&!el;j--)el=txt.querySelector('.ln[data-l="'+j+'"]');
+  if(el)el.classList.add('now');lastNow=n}
+function jumpTo(li){var t=tms();if(!t||t[li]==null){msg.textContent='Denne tekst har endnu ingen tider, så lyden kan ikke starte ved replikken.';return}
+  wordPause=false;au.currentTime=t[li];if(au.paused)au.play().catch(function(){});lastNow=-1;hiNow()}
+au.addEventListener('timeupdate',function(){hiNow()});
+au.addEventListener('play',function(){wordPause=false});
 function renderTxt(top){
   if(!cur){txt.innerHTML='<p class="state">Vælg et afsnit under Afsnit.</p>';return}
   var id=cur.id;if(TX[id]){if(txt.getAttribute('data-id')!==id){drawTxt(TX[id]);txt.setAttribute('data-id',id);if(top)window.scrollTo(0,0)}return}
@@ -221,13 +246,15 @@ function setView(v){view=v;ls('view',v);list.hidden=v!=='eps';txt.hidden=v!=='tx
 document.getElementById('tabEps').onclick=function(){setView('eps')};
 document.getElementById('tabTxt').onclick=function(){setView('txt')};
 var sheetEl=document.getElementById('sheet');
-function closeSheet(){sheetEl.className='sheet'}
+function closeSheet(){var was=sheetEl.className==='sheet on';sheetEl.className='sheet';if(was&&wordPause){wordPause=false;au.play().catch(function(){})}}
 function openSheet(w){var e=cur&&TX[cur.id];if(!e)return;var d=dictOf(e)[w]||{};
   document.getElementById('sh').textContent=w;document.getElementById('sp').textContent=d.p||'';document.getElementById('sg').textContent=d.g||'';
   document.getElementById('ss').textContent=d.v?(d.src?'Fra '+d.src:'Lektionsord'):'Ekstra ord';sheetEl.className='sheet on'}
 document.addEventListener('click',function(ev){var t=ev.target;
   while(t&&t!==document){if(t.getAttribute){
-    if(t.getAttribute('data-w')){openSheet(t.getAttribute('data-w'));return}
+    if(t.getAttribute('data-w')){if(sheetEl.className==='sheet on'&&document.getElementById('sh').textContent===t.getAttribute('data-w')){closeSheet();return}
+      if(!au.paused){au.pause();wordPause=true}openSheet(t.getAttribute('data-w'));return}
+    if(t.getAttribute('data-l')!=null){if(sheetEl.className==='sheet on'){closeSheet();return}jumpTo(+t.getAttribute('data-l'));return}
     if(t.id==='tbig'){big=!big;ls('tbig',big?'1':'0');t.setAttribute('aria-pressed',big);document.getElementById('tbody').className=(big?'big ':'')+(plain?'plain':'');return}
     if(t.id==='tplain'){plain=!plain;ls('tplain',plain?'1':'0');t.setAttribute('aria-pressed',plain);document.getElementById('tbody').className=(big?'big ':'')+(plain?'plain':'');return}
     if(t.id==='sheet'&&ev.target.id!=='shc')return}

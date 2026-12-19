@@ -164,15 +164,15 @@ function renderS(m){var tok=get('token','');
 /* ---------- sending (one commit per batch, to the zaoju-inbox branch: no site rebuild) ---------- */
 function hdr(t){return {'Authorization':'Bearer '+t,'Accept':'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28'}}
 function b64(s){return btoa(unescape(encodeURIComponent(s)))}
-function send(manual){var t=get('token','');var ps=ITEMS.filter(function(x){return !x.sent});
+function send(manual,bg){var t=get('token','');var ps=ITEMS.filter(function(x){return !x.sent});
   if(!t||!ps.length||sending){if(manual&&!t)msg('Indsæt GitHub-nøglen under ⚙︎ først.',1);return}
   sending=true;var name='inbox/'+new Date().toISOString().replace(/[:.]/g,'-')+'-'+Math.random().toString(36).slice(2,6)+'.json';
   var body=JSON.stringify(ps.map(function(x){return {id:x.id,w:x.w,p:x.p,g:x.g,s:x.s,mode:x.mode,t:x.t}}),null,1);
-  fetch(API+'/contents/'+name,{method:'PUT',keepalive:true,headers:hdr(t),body:JSON.stringify({message:'造句: '+ps.length+' sætning(er)',content:b64(body),branch:BRANCH})})
+  fetch(API+'/contents/'+name,{method:'PUT',keepalive:!!bg,headers:hdr(t),body:JSON.stringify({message:'造句: '+ps.length+' sætning(er)',content:b64(body),branch:BRANCH})})
   .then(function(r){sending=false;if(r.status===201||r.status===200){ps.forEach(function(x){x.sent=1});put('items',ITEMS);if(manual)msg('Sendt ✓');counts();if(view==='p')render()}
     else if(r.status===401||r.status===403)msg('GitHub-nøglen virker ikke længere (⚙︎).',1);else msg('Kunne ikke sende ('+r.status+'). Prøver igen senere.',1)})
   .catch(function(){sending=false;msg('Ingen forbindelse – sendes når du er online igen.',1)})}
-document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')send();else{send();loadFix()}});
+document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')send(false,true);else{send();loadFix()}});
 window.addEventListener('online',function(){send()});
 
 /* ---------- corrections ---------- */

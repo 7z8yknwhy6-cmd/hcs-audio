@@ -167,7 +167,7 @@ function tokHtml(t){var h='';for(var i=0;i<t.length;i++){var w=t[i];
   if(!HAN.test(w)||!W.dict[w]){h+=esc(w);continue}
   var c=wcls(w),inner=esc(w);
   if(ruby&&c)inner='<ruby>'+esc(w)+'<rt>'+esc(W.dict[w][0])+'</rt></ruby>';
-  h+='<span'+(c?' class="'+c+'"':'')+' data-w="'+esc(w)+'">'+inner+'</span>'}return h}
+  h+='<span role="button"'+(c?' class="'+c+'"':'')+' data-w="'+esc(w)+'">'+inner+'</span>'}return h}
 function openArt(n,top){var a=null;W.articles.forEach(function(x){if(x.n===n)a=x});if(!a)return;A=a;ls('nart',W.id+':'+n);
   $('home').hidden=true;var el=$('art');el.hidden=false;closeSheet();
   var s=a.stats||{},h='<button class="back" id="bk">← Uge-oversigt</button>';
@@ -201,7 +201,7 @@ var sheet=$('sheet'),selEl=null;
 function closeSheet(){sheet.className='sheet';if(selEl){selEl.classList.remove('sel');selEl=null}}
 function openSheet(w,el){var d=W.dict[w]||['','',0,''];cur=w;if(selEl)selEl.classList.remove('sel');selEl=el||null;if(selEl)selEl.classList.add('sel');
   $('sh').textContent=w;$('sp').textContent=d[0]||'';$('sg').textContent=d[1]||'(ingen oversættelse – tilføj og ret i 认字卡)';
-  $('ss').textContent=(d[2]?'HSK '+(d[2]>=7?'7–9':d[2]):'Ikke i HSK-listen')+(d[3]==='h'&&d[1]?' · engelsk fra HSK-listen':'');
+  $('ss').textContent=(d[2]?'HSK '+(d[2]>=7?'7–9':d[2]):'Ikke i HSK-listen')+(d[3]==='h'&&d[1]?' · engelsk fra HSK-listen':'')+(d[3]==='c'?' · betydning sammensat af tegnene':'');
   var have=CARDS[w],b=$('add');b.disabled=!!have;b.textContent=have?'✓ I 认字卡 ('+have+')':'➕ Til 认字卡';sheet.className='sheet on'}
 $('add').onclick=function(){if(!cur)return;var d=W.dict[cur]||['',''];if(addCard(cur,d[0],d[1])){toast('Lagt i 认字卡: '+cur);openSheet(cur,selEl);markKnown()}else toast('Kunne ikke gemme – er Safari i privat tilstand?')};
 $('say').onclick=function(){try{var u=new SpeechSynthesisUtterance(cur);u.lang='zh-CN';u.rate=.8;speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){}};

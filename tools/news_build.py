@@ -21,8 +21,10 @@ Draft format (UTF-8 JSON):
 }
 view "k": 大陆 | 台湾 | 海外 | "" (neutral intro without label). Text: simplified Chinese.
 
-Output per word in "dict": [pinyin, meaning, hsk_level(0 = not in HSK), origin('g' = Claude gloss, 'h' = HSK list)].
+Output per word in "dict": [pinyin, meaning, hsk_level(0 = not in HSK), origin('g' = Claude gloss, 'h' = HSK list, 'c' = only composed from characters -> add a gloss if it matters)].
 """
+import warnings
+warnings.filterwarnings('ignore')
 import argparse, datetime, json, os, re, subprocess, sys, tempfile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -31,6 +33,7 @@ SRC = json.load(open(os.path.join(ROOT, 'kort', 'src.json'), encoding='utf-8'))
 NEWS = os.path.join(ROOT, 'news')
 HAN = re.compile(r'[㐀-鿿豈-﫿]')
 MAXLEN = 8
+CARDS_SET = set()
 
 try:
     from pypinyin import pinyin as _py, Style
@@ -39,6 +42,22 @@ try:
 except Exception:  # pypinyin missing: pip install --break-system-packages pypinyin
     def py(s):
         return ''
+
+
+def general_vocab(min_freq=50):
+    """Common words from jieba's dictionary (segmentation only; meanings come from gloss/HSK)."""
+    try:
+        import jieba
+        path = jieba.get_dict_file().name if hasattr(jieba, 'get_dict_file') else os.path.join(os.path.dirname(jieba.__file__), 'dict.txt')
+    except Exception:  # pip install --break-system-packages jieba
+        return set()
+    out = set()
+    with open(path, encoding='utf-8') as fh:
+        for line in fh:
+            f = line.split()
+            if len(f) >= 2 and 2 <= len(f[0]) <= 4 and HAN.search(f[0]) and int(f[1]) >= min_freq:
+                out.add(f[0])
+    return out
 
 
 def hsk_py(r):
@@ -71,7 +90,12 @@ def seg(run, vocab, glossed):
             w = run[e - L:e]
             if L > 1 and w not in vocab:
                 continue
-            c = 0.85 if w in glossed else (1.0 if w in vocab else 2.5)
+            if w in glossed:
+                c = 0.85
+            elif L == 1:
+                c = 1.3 if w in HSK else 2.5          # discourage splitting into single characters
+            else:
+                c = 1.0 if (w in HSK or w in CARDS_SET) else 1.25   # general-dictionary words a bit less preferred
             if best[e - L] + c < best[e] - 1e-9:
                 best[e] = best[e - L] + c; back[e] = L
     toks, e = [], n
@@ -90,7 +114,9 @@ def main():
     for dk, deck in SRC.items():
         for c in deck.get('cards', []):
             in_cards.setdefault(c['h'], deck.get('name', dk))
-    vocab = set(HSK) | set(gloss) | set(in_cards)
+    GEN = general_vocab()
+    CARDS_SET.update(in_cards)
+    vocab = set(HSK) | set(gloss) | set(in_cards) | GEN
     dic, problems, arts = {}, [], []
 
     def add(w):
@@ -103,8 +129,9 @@ def main():
             dic[w] = [p or hsk_py(r) or py(w), g or (r[2] if r else ''), lvl, 'g']
         elif r:
             dic[w] = [hsk_py(r), r[2], lvl, 'h']
-        else:
-            dic[w] = [py(w), '', 0, 'h']
+        else:  # word known only from the general dictionary: meaning composed from its characters
+            parts = [c + ' ' + HSK[c][2].split(';')[0] for c in w if c in HSK]
+            dic[w] = [py(w), ('≈ ' + ' + '.join(parts)) if len(w) > 1 and parts else '', 0, 'c']
 
     def tok(text):
         t = tokenize(text, vocab, gloss)
@@ -146,7 +173,13 @@ def main():
            'deck': deck_name, 'key': key, 'articles': arts, 'dict': dic,
            'built': datetime.datetime.now().isoformat(timespec='minutes')}
 
-    report = {'id': d['id'], 'articles': [{'n': x['n'], 'level': x['level'], 'title': x['title_s'], **x['stats']} for x in arts],
+    used = set()
+    for x in arts:
+        for v in x['views']:
+            for p in v['paras']:
+                used.update(p)
+    nomean = sorted(w for w, e in dic.items() if e[3] == 'c' and w in used)
+    report = {'nomeaning_gloss_these': nomean, 'id': d['id'], 'articles': [{'n': x['n'], 'level': x['level'], 'title': x['title_s'], **x['stats']} for x in arts],
               'dict_words': len(dic), 'key_words': len(key), 'problems': sorted(set(problems))}
     p5 = [x['stats']['p5'] for x in arts]
     if any(p5[i] > p5[i + 1] + 4 for i in range(len(p5) - 1)):

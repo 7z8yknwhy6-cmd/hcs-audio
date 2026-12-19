@@ -17,7 +17,7 @@ Built every Saturday morning by a scheduled task, in the cloud (no Mac needed). 
    and Danish `dk_title`. Every source has a real URL that was actually read.
 5. Gloss (`gloss`): Danish meaning + tone-marked pinyin for **every name/place/organisation** and every term not in HSK,
    plus contextual Danish meanings for important HSK5+ words. `key`: max 25 most useful news words → auto-cards.
-6. Run `python3 tools/news_build.py --check DRAFT.json` until `problems` is empty and `p5` rises from first to last article.
+6. `pip install --break-system-packages pypinyin jieba`. Run `python3 tools/news_build.py --check DRAFT.json` until `problems` is empty, every important word in `nomeaning_gloss_these` (names, places, terms) has a gloss and `p5` rises from first to last article.
    Then `python3 tools/news_build.py --cards DRAFT.json`, copy the draft to `news/drafts/`, commit and push to main.
 
 ## Difficulty ladder (articles ordered easiest → hardest)

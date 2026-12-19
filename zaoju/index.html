@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="造句">
+<meta name="robots" content="noindex, nofollow">
+<link rel="apple-touch-icon" href="../icon.png">
+<title>造句</title>
+<style>
+:root{--bg:#f6f4ef;--card:#fff;--ink:#1d1d1f;--mut:#6e6e73;--acc:#b3261e;--line:#e4e0d8;--jade:#0F6B5C;--ok:#1F7A4D;--bad:#B3261E;--mark:#E7F2EE;
+  --hanzi:"Songti SC","STSong","Noto Serif CJK SC","Source Han Serif SC","PingFang SC",serif}
+@media (prefers-color-scheme:dark){:root{--bg:#121212;--card:#1e1e1e;--ink:#f2f2f2;--mut:#9a9a9f;--acc:#ff6b5e;--line:#2c2c2c;--jade:#5CC9B5;--ok:#6FD3A0;--bad:#FF8A7A;--mark:#1F3A33}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+a{color:var(--acc)}
+button{font:inherit;color:var(--ink);background:none;border:0;border-radius:10px;cursor:pointer;-webkit-tap-highlight-color:transparent}
+header{padding:18px 18px 4px}
+h1{margin:0;font:700 26px/1.2 var(--hanzi)}
+.sub{color:var(--mut);font-size:14px;margin-top:3px}
+.tabs{display:flex;gap:8px;padding:10px 12px 0}
+.tabs button{flex:1;border:1px solid var(--line);background:var(--card);font-weight:600;min-height:42px;font-size:14px}
+.tabs button[aria-pressed=true]{background:var(--jade);border-color:var(--jade);color:#fff}
+main{padding:10px 14px 120px}
+.chips{display:flex;gap:6px;overflow-x:auto;padding:2px 0 8px;-webkit-overflow-scrolling:touch}
+.chips button{flex:none;border:1px solid var(--line);background:var(--card);font-size:14px;padding:6px 12px;min-height:36px}
+.chips button[aria-pressed=true]{background:var(--jade);border-color:var(--jade);color:#fff}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+.w{font:700 40px/1.2 var(--hanzi);text-align:center}
+.wp{color:var(--jade);text-align:center;font-size:18px}
+.wg{color:var(--mut);text-align:center;font-size:15px;margin-top:2px}
+.ws{color:var(--mut);text-align:center;font-size:12px;margin-top:4px}
+.task{background:var(--mark);border-radius:12px;padding:10px 12px;margin:14px 0 10px;font-size:14px}
+.task b{font-family:var(--hanzi);font-size:16px}
+textarea{width:100%;font:21px/1.6 var(--hanzi);border:1px solid var(--line);border-radius:12px;padding:10px 12px;background:var(--bg);color:var(--ink);min-height:110px;resize:vertical}
+.row{display:flex;gap:8px;margin-top:10px}
+.row button{flex:1;min-height:48px;border:1px solid var(--line);background:var(--card);font-size:15px}
+.row .pri{background:var(--jade);border-color:var(--jade);color:#fff;flex:2}
+.note{color:var(--mut);font-size:13px;margin:8px 2px}
+.msg{font-size:14px;margin:8px 2px;min-height:20px;color:var(--jade)}
+.msg.err{color:var(--bad)}
+.it{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin:10px 0}
+.it .hw{font:700 20px/1.3 var(--hanzi)}
+.it .hw i{font:normal 13px -apple-system,sans-serif;color:var(--jade);margin-left:6px}
+.it .lbl{font-size:12px;font-weight:700;color:var(--mut);margin-top:8px;text-transform:uppercase;letter-spacing:.03em}
+.it .zh{font:19px/1.7 var(--hanzi)}
+.it .orig{color:var(--mut)}
+.it .fix{color:var(--ink)}
+.it .nat{color:var(--jade);font-weight:600}
+.it .py{color:var(--jade);font-size:13px}
+.it .dk{font-size:14.5px;margin-top:6px;line-height:1.5}
+.badge{display:inline-block;font-size:12px;font-weight:700;color:#fff;border-radius:999px;padding:3px 9px;margin-left:6px;vertical-align:middle}
+.badge.ok{background:var(--ok)}.badge.bad{background:var(--bad)}.badge.wait{background:var(--mut)}
+.it .acts{display:flex;gap:8px;margin-top:10px}
+.it .acts button{border:1px solid var(--line);min-height:40px;padding:0 12px;font-size:14px}
+.zh span{cursor:pointer;border-radius:3px}
+.zh span.sel{background:var(--mark)}
+.set label{display:block;font-size:14px;font-weight:600;margin:12px 0 4px}
+.set input{width:100%;font:15px ui-monospace,monospace;border:1px solid var(--line);border-radius:10px;padding:10px;background:var(--bg);color:var(--ink)}
+.set ol{padding-left:20px;font-size:14px;line-height:1.55}
+.state{color:var(--mut);text-align:center;padding:24px 0}
+.sheet{position:fixed;left:0;right:0;bottom:0;z-index:5;background:var(--card);border-top:1px solid var(--line);box-shadow:0 -8px 30px rgba(0,0,0,.15);padding:14px 20px calc(16px + env(safe-area-inset-bottom));transform:translateY(110%);transition:transform .2s ease}
+.sheet.on{transform:none}
+.sheet .h{font:700 28px/1.3 var(--hanzi)}.sheet .p{color:var(--jade);font-size:17px}.sheet .g{font-size:15px}
+</style>
+</head>
+<body>
+<header>
+  <h1>造句 · zàojù</h1>
+  <div class="sub">Skriv en sætning med ordet, med et 定语 (dìngyǔ) · rettes hver aften inden kl. 22 · <a href="../kort/">认字卡 →</a></div>
+</header>
+<div class="tabs"><button id="tW" aria-pressed="true">Skriv</button><button id="tP" aria-pressed="false">Venter</button><button id="tR" aria-pressed="false">Rettet</button><button id="tS" aria-pressed="false" aria-label="Indstillinger">⚙︎</button></div>
+<main id="main"></main>
+<div class="sheet" id="sheet"><div class="h" id="sh" lang="zh"></div><div class="p" id="sp"></div><div class="g" id="sg"></div></div>
+<script>
+(function(){
+var OWNER='7z8yknwhy6-cmd',REPO='hcs-audio',BRANCH='zaoju-inbox',API='https://api.github.com/repos/'+OWNER+'/'+REPO;
+var $=function(id){return document.getElementById(id)};
+function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+function get(k,d){try{var v=localStorage.getItem('zj1.'+k);return v?JSON.parse(v):d}catch(e){return d}}
+function put(k,v){try{localStorage.setItem('zj1.'+k,JSON.stringify(v))}catch(e){}}
+function rz(k,d){try{var v=localStorage.getItem('rzk1.'+k);return v?JSON.parse(v):d}catch(e){return d}}
+var HAN=/[\u3400-\u9fff\uf900-\ufaff]/;
+var ITEMS=get('items',[]),SET=get('set',{src:'active'}),DONE=get('done',{}),USED=get('used',{});
+var WORDS=[],HSK=null,FIX=[],view='w',cur=null,sending=false;
+
+/* ---------- word pool (认字卡) ---------- */
+function buildPool(src){var seen={},out=[],k,i,d,rp=rz('rp',{});
+  function add(c,s){if(!c||!c.h||seen[c.h])return;seen[c.h]=1;out.push({h:c.h,p:c.p||'',g:c.g||'',s:s,act:!!rp[c.h]})}
+  for(k in src)if(src.hasOwnProperty(k)){d=src[k];for(i=0;i<(d.cards||[]).length;i++)add(d.cards[i],d.source)}
+  var mine=rz('mine',{});for(k in mine)if(mine.hasOwnProperty(k)){d=mine[k];for(i=0;i<(d.cards||[]).length;i++)add(d.cards[i],'Egne')}
+  WORDS=out.filter(function(w){return w.s!=='歇后语'&&w.h.length<=6})}
+function pool(){var f=SET.src,ws=WORDS.filter(function(w){return f==='all'?true:f==='active'?w.act:w.s===f});return ws.length?ws:WORDS}
+function pick(){var ws=pool();if(!ws.length)return null;var min=1e9;ws.forEach(function(w){min=Math.min(min,USED[w.h]||0)});
+  var c=ws.filter(function(w){return (USED[w.h]||0)===min&&(!cur||w.h!==cur.h)});if(!c.length)c=ws;return c[Math.floor(Math.random()*c.length)]}
+
+/* ---------- views ---------- */
+function setView(v){view=v;['W','P','R','S'].forEach(function(x){$('t'+x).setAttribute('aria-pressed',x.toLowerCase()===v?'true':'false')});closeSheet();render()}
+$('tW').onclick=function(){setView('w')};$('tP').onclick=function(){setView('p')};$('tR').onclick=function(){setView('r')};$('tS').onclick=function(){setView('s')};
+function fixOf(id){for(var i=0;i<FIX.length;i++)if(FIX[i].id===id)return FIX[i];return null}
+function pending(){return ITEMS.filter(function(x){return !fixOf(x.id)})}
+function counts(){$('tP').textContent='Venter ('+pending().length+')';var n=FIX.filter(function(f){return !DONE[f.id]}).length;$('tR').textContent='Rettet'+(n?' ('+n+')':'')}
+function render(){counts();var m=$('main');
+  if(view==='w')return renderW(m);if(view==='p')return renderP(m);if(view==='r')return renderR(m);renderS(m)}
+function renderW(m){
+  var tok=get('token','');
+  var h='<div class="chips" id="chips"></div>';
+  if(!WORDS.length){m.innerHTML=h+'<p class="state">Henter dine ord fra 认字卡…</p>';chips();return}
+  if(!cur)cur=pick();
+  h+='<div class="card"><div class="w" lang="zh">'+esc(cur.h)+'</div><div class="wp">'+esc(cur.p)+'</div><div class="wg">'+esc(cur.g)+'</div><div class="ws">'+esc(cur.s)+(USED[cur.h]?' · brugt '+USED[cur.h]+'×':'')+'</div>';
+  h+='<div class="task">Brug <b lang="zh">'+esc(cur.h)+'</b> i en sætning med et <b lang="zh">定语</b> (dìngyǔ): en beskrivelse + <b lang="zh">的</b> foran et navneord. Ordet må stå i beskrivelsen eller være selve navneordet.<br><span lang="zh" style="font-family:var(--hanzi)">例：我上个星期在书店买<u>的</u>那本书很有意思。</span></div>';
+  h+='<textarea id="ta" lang="zh" placeholder="写一个句子…" autocomplete="off" autocorrect="off" spellcheck="false">'+esc(get('draft',''))+'</textarea>';
+  h+='<div class="row"><button id="skip">Andet ord</button><button class="pri" id="save">Gem og næste</button></div>';
+  h+='<div class="msg" id="msg"></div>';
+  h+='<p class="note">'+(tok?'Gemte sætninger sendes automatisk til rettelse. Rettelserne kommer under «Rettet» hver aften.':'⚠︎ Indsæt din GitHub-nøgle under ⚙︎ én gang, så sætningerne kan sendes til rettelse. Indtil da gemmes de her på telefonen.')+'</p>';
+  m.innerHTML=h;chips();
+  $('ta').oninput=function(){put('draft',this.value)};
+  $('skip').onclick=function(){cur=pick();put('draft','');render()};
+  $('save').onclick=function(){var s=$('ta').value.replace(/^\s+|\s+$/g,'');
+    if(!s){msg('Skriv en sætning først.',1);return}
+    if(s.indexOf(cur.h)<0&&!confirm('Ordet '+cur.h+' står ikke i sætningen. Gem alligevel?'))return;
+    var it={id:Date.now().toString(36)+Math.random().toString(36).slice(2,5),w:cur.h,p:cur.p,g:cur.g,s:s,mode:'定语',t:new Date().toISOString()};
+    ITEMS.push(it);put('items',ITEMS);USED[cur.h]=(USED[cur.h]||0)+1;put('used',USED);put('draft','');
+    cur=pick();render();msg('Gemt ✓');send()}}
+function chips(){var c=$('chips');if(!c)return;var L=[['active','Ord jeg øver'],['口语','口语'],['汉语课','汉语课'],['新闻','新闻'],['日常','日常'],['Egne','Egne'],['all','Alle']];
+  c.innerHTML='';L.forEach(function(x){var b=document.createElement('button');b.textContent=x[1];b.setAttribute('aria-pressed',SET.src===x[0]?'true':'false');
+    b.onclick=function(){SET.src=x[0];put('set',SET);cur=pick();render()};c.appendChild(b)})}
+function msg(t,err){var e=$('msg');if(e){e.textContent=t;e.className='msg'+(err?' err':'')}}
+function renderP(m){var ps=pending();
+  if(!ps.length){m.innerHTML='<p class="state">Ingen sætninger venter.</p>';return}
+  var h='<p class="note">Sendt = ligger klar til aftenens rettelse. ⏳ = ikke sendt endnu.</p>';
+  ps.slice().reverse().forEach(function(x){h+='<div class="it"><div class="hw" lang="zh">'+esc(x.w)+'<i>'+esc(x.p)+'</i><span class="badge wait">'+(x.sent?'sendt':'⏳')+'</span></div><div class="zh" lang="zh">'+esc(x.s)+'</div>'+
+    (x.sent?'':'<div class="acts"><button data-del="'+x.id+'">Slet</button></div>')+'</div>'});
+  if(ps.some(function(x){return !x.sent}))h+='<div class="row"><button class="pri" id="sendnow">Send nu</button></div><div class="msg" id="msg"></div>';
+  m.innerHTML=h;if($('sendnow'))$('sendnow').onclick=function(){send(true)}}
+function renderR(m){
+  if(!FIX.length){m.innerHTML='<p class="state">Ingen rettelser endnu. De kommer hver aften inden kl. 22.</p>';return}
+  var open=FIX.filter(function(f){return !DONE[f.id]}).reverse(),old=FIX.filter(function(f){return DONE[f.id]}).reverse(),h='';
+  function one(f){var x='<div class="it"><div class="hw" lang="zh">'+esc(f.w)+'<i>'+esc(f.wp||'')+'</i><span class="badge '+(f.ok?'ok':'bad')+'">'+(f.ok?'✓ korrekt':'rettet')+'</span></div>';
+    x+='<div class="lbl">Din sætning</div><div class="zh orig" lang="zh">'+esc(f.s)+'</div>';
+    if(!f.ok&&f.fix)x+='<div class="lbl">Rettet</div><div class="zh fix" lang="zh">'+tap(f.fix)+'</div>';
+    if(f.native)x+='<div class="lbl">Sådan ville en kineser sige det</div><div class="zh nat" lang="zh">'+tap(f.native)+'</div><div class="py">'+esc(f.np||'')+'</div>';
+    if(f.dk)x+='<div class="dk">'+esc(f.dk)+'</div>';
+    x+='<div class="acts">'+(DONE[f.id]?'':'<button data-ok="'+f.id+'">Forstået ✓</button>')+'<button data-again="'+esc(f.w)+'">Skriv en ny med '+esc(f.w)+'</button></div></div>';return x}
+  open.forEach(function(f){h+=one(f)});
+  if(old.length){h+='<details><summary class="note">Tidligere ('+old.length+')</summary>';old.forEach(function(f){h+=one(f)});h+='</details>'}
+  m.innerHTML=h}
+function renderS(m){var tok=get('token','');
+  var h='<div class="set"><label for="tk">GitHub-nøgle (gemmes kun på denne enhed)</label><input id="tk" type="password" autocomplete="off" placeholder="github_pat_…" value="'+esc(tok)+'">';
+  h+='<div class="row"><button class="pri" id="tksave">Gem og test</button><button id="tkdel">Fjern</button></div><div class="msg" id="msg"></div>';
+  h+='<p class="note">Sådan laver du nøglen (én gang, i Safari):</p><ol><li>github.com → dit profilbillede → <b>Settings</b> → <b>Developer settings</b> → <b>Personal access tokens</b> → <b>Fine-grained tokens</b> → <b>Generate new token</b>.</li>'+
+    '<li>Navn: «造句». Expiration: 1 år.</li><li>Repository access: <b>Only select repositories</b> → <b>hcs-audio</b>.</li><li>Permissions → Repository → <b>Contents: Read and write</b>. Intet andet.</li>'+
+    '<li>Generate, kopiér nøglen og sæt den ind her.</li></ol><p class="note">Nøglen kan kun læse og skrive filer i hcs-audio. Sætningerne lægges i grenen «zaoju-inbox», og rettelserne vises på siden. Repoet er offentligt, ligesom podcasten.</p>';
+  h+='<p class="note">'+ITEMS.length+' sætninger skrevet · '+FIX.length+' rettet</p></div>';
+  m.innerHTML=h;
+  $('tksave').onclick=function(){var t=$('tk').value.replace(/\s+/g,'');if(!t){msg('Indsæt nøglen først.',1);return}
+    msg('Tester…');fetch(API,{headers:hdr(t)}).then(function(r){return r.json().then(function(j){return [r.status,j]})}).then(function(a){
+      if(a[0]===200&&a[1].permissions&&a[1].permissions.push){put('token',t);msg('Nøglen virker ✓');send()}
+      else if(a[0]===200)msg('Nøglen kan læse, men ikke skrive. Sæt Contents til «Read and write».',1);
+      else msg('GitHub siger nej ('+a[0]+'). Tjek at nøglen har adgang til hcs-audio.',1)}).catch(function(){msg('Ingen forbindelse. Prøv igen.',1)})};
+  $('tkdel').onclick=function(){put('token','');$('tk').value='';msg('Fjernet.')}}
+
+/* ---------- sending (one commit per batch, to the zaoju-inbox branch: no site rebuild) ---------- */
+function hdr(t){return {'Authorization':'Bearer '+t,'Accept':'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28'}}
+function b64(s){return btoa(unescape(encodeURIComponent(s)))}
+function send(manual){var t=get('token','');var ps=ITEMS.filter(function(x){return !x.sent});
+  if(!t||!ps.length||sending){if(manual&&!t)msg('Indsæt GitHub-nøglen under ⚙︎ først.',1);return}
+  sending=true;var name='inbox/'+new Date().toISOString().replace(/[:.]/g,'-')+'-'+Math.random().toString(36).slice(2,6)+'.json';
+  var body=JSON.stringify(ps.map(function(x){return {id:x.id,w:x.w,p:x.p,g:x.g,s:x.s,mode:x.mode,t:x.t}}),null,1);
+  fetch(API+'/contents/'+name,{method:'PUT',keepalive:true,headers:hdr(t),body:JSON.stringify({message:'造句: '+ps.length+' sætning(er)',content:b64(body),branch:BRANCH})})
+  .then(function(r){sending=false;if(r.status===201||r.status===200){ps.forEach(function(x){x.sent=1});put('items',ITEMS);if(manual)msg('Sendt ✓');counts();if(view==='p')render()}
+    else if(r.status===401||r.status===403)msg('GitHub-nøglen virker ikke længere (⚙︎).',1);else msg('Kunne ikke sende ('+r.status+'). Prøver igen senere.',1)})
+  .catch(function(){sending=false;msg('Ingen forbindelse – sendes når du er online igen.',1)})}
+document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')send();else{send();loadFix()}});
+window.addEventListener('online',function(){send()});
+
+/* ---------- corrections ---------- */
+function loadFix(){fetch('rettelser.json?'+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.json():[]}).then(function(j){FIX=j||[];counts();if(view==='r'||view==='p')render()}).catch(function(){})}
+function tap(s){if(!HSK)return esc(s);var out='',i=0;while(i<s.length){var hit=null;if(HAN.test(s[i]))for(var L=Math.min(6,s.length-i);L>=1;L--){var w=s.substr(i,L);if(HSK[w]){hit=w;break}}
+  if(hit){out+='<span data-w="'+esc(hit)+'">'+esc(hit)+'</span>';i+=hit.length}else{out+=esc(s[i]);i++}}return out}
+var sheet=$('sheet'),selEl=null;function closeSheet(){sheet.className='sheet';if(selEl){selEl.className='';selEl=null}}
+document.addEventListener('click',function(ev){var t=ev.target;while(t&&t!==document){if(t.getAttribute){
+  var w=t.getAttribute('data-w');if(w){var r=HSK[w];if(selEl)selEl.className='';selEl=t;t.className='sel';$('sh').textContent=w;$('sp').textContent=r?r[1]:'';$('sg').textContent=r?r[2]+' · HSK '+(r[0]>=7?'7–9':r[0]):'';sheet.className='sheet on';return}
+  var ok=t.getAttribute('data-ok');if(ok){DONE[ok]=1;put('done',DONE);render();return}
+  var ag=t.getAttribute('data-again');if(ag){for(var i=0;i<WORDS.length;i++)if(WORDS[i].h===ag)cur=WORDS[i];setView('w');window.scrollTo(0,0);return}
+  var dl=t.getAttribute('data-del');if(dl){ITEMS=ITEMS.filter(function(x){return x.id!==dl});put('items',ITEMS);render();return}
+  if(t.id==='sheet')return}t=t.parentNode}closeSheet()});
+
+render();loadFix();
+fetch('../kort/src.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(j){buildPool(j);if(view==='w'){cur=null;render()}})
+  .catch(function(){buildPool(rz('srcf',{}));render()});
+fetch('../kort/hsk.json').then(function(r){return r.json()}).then(function(j){HSK=j;if(view==='r')render()}).catch(function(){});
+send();
+})();
+</script>
+</body>
+</html>

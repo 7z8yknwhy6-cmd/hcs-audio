@@ -1,0 +1,1262 @@
+{
+ "id": "2026-W51",
+ "from": "2026-12-13",
+ "to": "2026-12-19",
+ "intro_dk": "Uge 51: årets tegn på tværs af strædet, et gammelt tempel man kan købe sig ind i, Koreas buddhister, Xiamens nye lufthavn, striden om hvad Trump sagde til Xi – og en tibetansk munk, der døde i varetægt. Lettest øverst.",
+ "key": [
+  "会晤",
+  "峰会",
+  "歪曲",
+  "解读",
+  "发言人",
+  "记者会",
+  "宗教信仰",
+  "普查",
+  "世俗化",
+  "老龄化",
+  "羁押",
+  "核实",
+  "一贯",
+  "暗访",
+  "文物",
+  "壁画",
+  "修复",
+  "否认",
+  "预留",
+  "片面",
+  "公权力",
+  "机制",
+  "候选",
+  "援引",
+  "谨慎"
+ ],
+ "gloss": {
+  "海峡两岸": [
+   "hǎixiá liǎng'àn",
+   "begge sider af Taiwanstrædet"
+  ],
+  "两岸": [
+   "liǎng'àn",
+   "begge sider (af Taiwanstrædet)"
+  ],
+  "年度汉字": [
+   "niándù hànzì",
+   "årets kinesiske tegn"
+  ],
+  "年度": [
+   "niándù",
+   "års-, årlig"
+  ],
+  "台北": [
+   "Táiběi",
+   "Taipei"
+  ],
+  "候选": [
+   "hòuxuǎn",
+   "kandidat (til valg)"
+  ],
+  "票数": [
+   "piàoshù",
+   "antal stemmer"
+  ],
+  "势": [
+   "shì",
+   "kraft, tendens, momentum"
+  ],
+  "新华社": [
+   "Xīnhuáshè",
+   "Xinhua, Kinas statslige nyhedsbureau"
+  ],
+  "国务院": [
+   "Guówùyuàn",
+   "Statsrådet (Kinas regering)"
+  ],
+  "台湾事务办公室": [
+   "Táiwān Shìwù Bàngōngshì",
+   "Kontoret for Taiwan-anliggender"
+  ],
+  "国台办": [
+   "Guótáibàn",
+   "Kontoret for Taiwan-anliggender (forkortelse)"
+  ],
+  "发言人": [
+   "fāyánrén",
+   "talsperson"
+  ],
+  "陈斌华": [
+   "Chén Bīnhuá",
+   "talsperson for Kinas Taiwan-kontor"
+  ],
+  "同胞": [
+   "tóngbāo",
+   "landsmænd, 'brødre og søstre'"
+  ],
+  "心声": [
+   "xīnshēng",
+   "inderste ønske, hjertets stemme"
+  ],
+  "厦门": [
+   "Xiàmén",
+   "Xiamen (by i Fujian)"
+  ],
+  "旺旺中时": [
+   "Wàngwàng Zhōngshí",
+   "Want Want China Times (taiwansk mediekoncern)"
+  ],
+  "媒体集团": [
+   "méitǐ jítuán",
+   "mediekoncern"
+  ],
+  "主办方": [
+   "zhǔbànfāng",
+   "arrangør"
+  ],
+  "立场": [
+   "lìchǎng",
+   "standpunkt"
+  ],
+  "山西": [
+   "Shānxī",
+   "Shanxi-provinsen"
+  ],
+  "寺庙": [
+   "sìmiào",
+   "tempel"
+  ],
+  "古庙": [
+   "gǔmiào",
+   "gammelt tempel"
+  ],
+  "壁画": [
+   "bìhuà",
+   "vægmaleri"
+  ],
+  "雕像": [
+   "diāoxiàng",
+   "statue"
+  ],
+  "修复": [
+   "xiūfù",
+   "restaurere"
+  ],
+  "湖南": [
+   "Húnán",
+   "Hunan-provinsen"
+  ],
+  "潇湘晨报": [
+   "Xiāoxiāng Chénbào",
+   "Xiaoxiang Morning Herald (avis i Hunan)"
+  ],
+  "暗访": [
+   "ànfǎng",
+   "undercover-research"
+  ],
+  "介休": [
+   "Jièxiū",
+   "Jiexiu (by i Shanxi)"
+  ],
+  "看门人": [
+   "kānménrén",
+   "portvagt, opsynsmand"
+  ],
+  "文物保护单位": [
+   "wénwù bǎohù dānwèi",
+   "fredet kulturminde"
+  ],
+  "国家级": [
+   "guójiājí",
+   "på nationalt niveau"
+  ],
+  "东岳庙": [
+   "Dōngyuè Miào",
+   "Dongyue-templet (Tai Shan-guddommens tempel)"
+  ],
+  "平遥": [
+   "Píngyáo",
+   "Pingyao (amt og gammel by i Shanxi)"
+  ],
+  "旅行社": [
+   "lǚxíngshè",
+   "rejsebureau"
+  ],
+  "打点": [
+   "dǎdiǎn",
+   "'smøre', bestikke for at ordne noget"
+  ],
+  "晋中": [
+   "Jìnzhōng",
+   "Jinzhong (by i Shanxi)"
+  ],
+  "文化和旅游": [
+   "wénhuà hé lǚyóu",
+   "kultur og turisme"
+  ],
+  "公安": [
+   "gōng'ān",
+   "politiet"
+  ],
+  "文物点": [
+   "wénwù diǎn",
+   "kulturmindested"
+  ],
+  "网友": [
+   "wǎngyǒu",
+   "netbrugere"
+  ],
+  "韩国": [
+   "Hánguó",
+   "Sydkorea"
+  ],
+  "人口普查": [
+   "rénkǒu pǔchá",
+   "folketælling"
+  ],
+  "普查": [
+   "pǔchá",
+   "folketælling, total optælling"
+  ],
+  "佛教徒": [
+   "fójiàotú",
+   "buddhist"
+  ],
+  "宗教信仰": [
+   "zōngjiào xìnyǎng",
+   "religiøs tro"
+  ],
+  "新教徒": [
+   "xīnjiàotú",
+   "protestant"
+  ],
+  "天主教徒": [
+   "tiānzhǔjiàotú",
+   "katolik"
+  ],
+  "年龄结构": [
+   "niánlíng jiégòu",
+   "aldersstruktur"
+  ],
+  "世俗化": [
+   "shìsúhuà",
+   "sekularisering"
+  ],
+  "老龄化": [
+   "lǎolínghuà",
+   "aldring (af befolkningen)"
+  ],
+  "出生率": [
+   "chūshēnglǜ",
+   "fødselsrate"
+  ],
+  "曹溪宗": [
+   "Cáoxī Zōng",
+   "Jogye-ordenen (Koreas største buddhistiske orden)"
+  ],
+  "宗派": [
+   "zōngpài",
+   "retning, sekt, skole"
+  ],
+  "宗正": [
+   "zōngzhèng",
+   "øverste patriark (i Jogye-ordenen)"
+  ],
+  "僧人": [
+   "sēngrén",
+   "munk"
+  ],
+  "高僧": [
+   "gāosēng",
+   "højtstående munk"
+  ],
+  "法号": [
+   "fǎhào",
+   "munkenavn"
+  ],
+  "任期": [
+   "rènqī",
+   "embedsperiode"
+  ],
+  "前任": [
+   "qiánrèn",
+   "forgænger"
+  ],
+  "翔安": [
+   "Xiáng'ān",
+   "Xiang'an (bydel i Xiamen)"
+  ],
+  "翔安机场": [
+   "Xiáng'ān Jīchǎng",
+   "Xiamen Xiang'an-lufthavnen"
+  ],
+  "高崎机场": [
+   "Gāoqí Jīchǎng",
+   "Xiamen Gaoqi-lufthavnen (den gamle)"
+  ],
+  "转场": [
+   "zhuǎnchǎng",
+   "flytte drift til nyt sted"
+  ],
+  "人次": [
+   "réncì",
+   "personrejser (antal gange)"
+  ],
+  "金门": [
+   "Jīnmén",
+   "Kinmen (taiwansk ø ud for Xiamen)"
+  ],
+  "隔海相望": [
+   "gé hǎi xiāng wàng",
+   "ligge over for hinanden på hver sin side af havet"
+  ],
+  "例行记者会": [
+   "lìxíng jìzhěhuì",
+   "fast pressemøde"
+  ],
+  "记者会": [
+   "jìzhěhuì",
+   "pressemøde"
+  ],
+  "共用": [
+   "gòngyòng",
+   "dele, bruge i fællesskab"
+  ],
+  "预留": [
+   "yùliú",
+   "reservere på forhånd"
+  ],
+  "航站楼": [
+   "hángzhànlóu",
+   "lufthavnsterminal"
+  ],
+  "厦金大桥": [
+   "Xià-Jīn Dàqiáo",
+   "Xiamen-Kinmen-broen"
+  ],
+  "接口": [
+   "jiēkǒu",
+   "tilslutningspunkt"
+  ],
+  "同城生活圈": [
+   "tóngchéng shēnghuóquān",
+   "'fælles bykreds', som én by"
+  ],
+  "谨慎": [
+   "jǐnshèn",
+   "forsigtig"
+  ],
+  "大陆委员会": [
+   "Dàlù Wěiyuánhuì",
+   "Mainland Affairs Council (Taiwans Kina-ministerium)"
+  ],
+  "陆委会": [
+   "Lùwěihuì",
+   "Taiwans Mainland Affairs Council (forkortelse)"
+  ],
+  "公共工程": [
+   "gōnggòng gōngchéng",
+   "offentlige anlægsprojekter"
+  ],
+  "公权力": [
+   "gōngquánlì",
+   "offentlig myndighed, statsmagt"
+  ],
+  "片面": [
+   "piànmiàn",
+   "ensidig"
+  ],
+  "陆方": [
+   "lùfāng",
+   "fastlandssiden (taiwansk udtryk)"
+  ],
+  "民航局": [
+   "mínhángjú",
+   "luftfartsmyndighed"
+  ],
+  "何淑萍": [
+   "Hé Shūpíng",
+   "chef for Taiwans luftfartsmyndighed"
+  ],
+  "民航": [
+   "mínháng",
+   "civil luftfart"
+  ],
+  "渠道": [
+   "qúdào",
+   "kanal"
+  ],
+  "协调机制": [
+   "xiétiáo jīzhì",
+   "koordinationsmekanisme"
+  ],
+  "机制": [
+   "jīzhì",
+   "mekanisme"
+  ],
+  "航路": [
+   "hánglù",
+   "luftrute, luftkorridor"
+  ],
+  "立法院": [
+   "Lìfǎyuàn",
+   "Taiwans parlament (den lovgivende Yuan)"
+  ],
+  "交通部": [
+   "Jiāotōngbù",
+   "transportministeriet"
+  ],
+  "备查": [
+   "bèichá",
+   "til arkiv/registrering"
+  ],
+  "副主委": [
+   "fù zhǔwěi",
+   "viceformand (vicechef)"
+  ],
+  "沈有忠": [
+   "Shěn Yǒuzhōng",
+   "vicechef i Taiwans Mainland Affairs Council"
+  ],
+  "二十国集团": [
+   "Èrshí Guó Jítuán",
+   "G20"
+  ],
+  "峰会": [
+   "fēnghuì",
+   "topmøde"
+  ],
+  "迈阿密": [
+   "Mài'āmì",
+   "Miami"
+  ],
+  "特朗普": [
+   "Tèlǎngpǔ",
+   "Trump"
+  ],
+  "多拉尔": [
+   "Duōlā'ěr",
+   "Doral (Trumps golfresort)"
+  ],
+  "度假村": [
+   "dùjiàcūn",
+   "feriested, resort"
+  ],
+  "设宴": [
+   "shèyàn",
+   "holde middag/banket for"
+  ],
+  "国家主席": [
+   "guójiā zhǔxí",
+   "præsident (Kinas statsoverhoved)"
+  ],
+  "习近平": [
+   "Xí Jìnpíng",
+   "Xi Jinping"
+  ],
+  "会晤": [
+   "huìwù",
+   "møde (officielt, mellem ledere)"
+  ],
+  "华盛顿": [
+   "Huáshèngdùn",
+   "Washington"
+  ],
+  "外交部": [
+   "wàijiāobù",
+   "udenrigsministerium"
+  ],
+  "新闻稿": [
+   "xīnwéngǎo",
+   "pressemeddelelse"
+  ],
+  "建设性": [
+   "jiànshèxìng",
+   "konstruktiv"
+  ],
+  "战略": [
+   "zhànlüè",
+   "strategi, strategisk"
+  ],
+  "里程碑": [
+   "lǐchéngbēi",
+   "milepæl"
+  ],
+  "对台政策": [
+   "duì Tái zhèngcè",
+   "Taiwan-politik"
+  ],
+  "台湾地区领导人": [
+   "Táiwān dìqū lǐngdǎorén",
+   "'lederen af Taiwan-regionen' (Beijings betegnelse for Taiwans præsident)"
+  ],
+  "芯片": [
+   "xīnpiàn",
+   "chip, halvleder"
+  ],
+  "王毅": [
+   "Wáng Yì",
+   "Kinas udenrigsminister"
+  ],
+  "积极信号": [
+   "jījí xìnhào",
+   "positivt signal"
+  ],
+  "认知战": [
+   "rènzhīzhàn",
+   "kognitiv krigsførelse, påvirkningskrig"
+  ],
+  "歪曲": [
+   "wāiqū",
+   "fordreje"
+  ],
+  "扭曲": [
+   "niǔqū",
+   "forvrænge"
+  ],
+  "过度解读": [
+   "guòdù jiědú",
+   "overfortolke"
+  ],
+  "解读": [
+   "jiědú",
+   "fortolke"
+  ],
+  "白宫": [
+   "Báigōng",
+   "Det Hvide Hus"
+  ],
+  "中央社": [
+   "Zhōngyāngshè",
+   "CNA, Taiwans centrale nyhedsbureau"
+  ],
+  "风险管理": [
+   "fēngxiǎn guǎnlǐ",
+   "risikostyring"
+  ],
+  "实质性": [
+   "shízhìxìng",
+   "substantiel, reel"
+  ],
+  "突破": [
+   "tūpò",
+   "gennembrud"
+  ],
+  "路透社": [
+   "Lùtòushè",
+   "Reuters"
+  ],
+  "国务院官员": [
+   "guówùyuàn guānyuán",
+   "embedsmand i (USA's) udenrigsministerium"
+  ],
+  "美国国务院": [
+   "Měiguó Guówùyuàn",
+   "USA's udenrigsministerium (State Department)"
+  ],
+  "引述": [
+   "yǐnshù",
+   "citere, gengive"
+  ],
+  "分析人士": [
+   "fēnxī rénshì",
+   "analytikere"
+  ],
+  "贸易休战": [
+   "màoyì xiūzhàn",
+   "handelsvåbenhvile"
+  ],
+  "到期": [
+   "dàoqī",
+   "udløbe"
+  ],
+  "藏传佛教": [
+   "Zàngchuán Fójiào",
+   "tibetansk buddhisme"
+  ],
+  "自由亚洲电台": [
+   "Zìyóu Yàzhōu Diàntái",
+   "Radio Free Asia (RFA)"
+  ],
+  "甘肃": [
+   "Gānsù",
+   "Gansu-provinsen"
+  ],
+  "甘南藏族自治州": [
+   "Gānnán Zàngzú Zìzhìzhōu",
+   "Gannan tibetanske autonome præfektur"
+  ],
+  "夏河县": [
+   "Xiàhé Xiàn",
+   "Xiahe-amtet (tib. Sangchu)"
+  ],
+  "阿木去乎寺": [
+   "Āmùqùhū Sì",
+   "Amchok-klosteret"
+  ],
+  "阿木去乎": [
+   "Āmùqùhū",
+   "Amchok"
+  ],
+  "格桑次成": [
+   "Gésāng Cìchéng",
+   "Kelsang Tsultrim (tibetansk munk)"
+  ],
+  "羁押": [
+   "jīyā",
+   "varetægt, tilbageholdelse"
+  ],
+  "经典": [
+   "jīngdiǎn",
+   "klassiske skrifter, sutraer"
+  ],
+  "拉卜楞寺": [
+   "Lābǔlèng Sì",
+   "Labrang-klosteret"
+  ],
+  "朝拜": [
+   "cháobài",
+   "pilgrimsfærd, tilbede"
+  ],
+  "青海": [
+   "Qīnghǎi",
+   "Qinghai-provinsen"
+  ],
+  "省会": [
+   "shěnghuì",
+   "provinshovedstad"
+  ],
+  "西宁": [
+   "Xīníng",
+   "Xining"
+  ],
+  "音讯全无": [
+   "yīnxùn quán wú",
+   "ingen livstegn overhovedet"
+  ],
+  "人权组织": [
+   "rénquán zǔzhī",
+   "menneskerettighedsorganisation"
+  ],
+  "西藏观察": [
+   "Xīzàng Guānchá",
+   "Tibet Watch (britisk NGO)"
+  ],
+  "援引": [
+   "yuányǐn",
+   "henvise til, citere (en kilde)"
+  ],
+  "消息来源": [
+   "xiāoxi láiyuán",
+   "kilde"
+  ],
+  "审讯": [
+   "shěnxùn",
+   "afhøre"
+  ],
+  "殴打": [
+   "ōudǎ",
+   "slå, mishandle"
+  ],
+  "骨灰": [
+   "gǔhuī",
+   "aske (efter kremering)"
+  ],
+  "死因": [
+   "sǐyīn",
+   "dødsårsag"
+  ],
+  "核实": [
+   "héshí",
+   "verificere"
+  ],
+  "流亡": [
+   "liúwáng",
+   "eksil"
+  ],
+  "藏人": [
+   "Zàngrén",
+   "tibetanere"
+  ],
+  "次成嘉措": [
+   "Cìchéng Jiācuò",
+   "Tsultrim Gyatso (munk og lærd)"
+  ],
+  "自焚": [
+   "zìfén",
+   "selvafbrænding"
+  ],
+  "抗议": [
+   "kàngyì",
+   "protest"
+  ],
+  "官方": [
+   "guānfāng",
+   "officiel, myndighederne"
+  ],
+  "一贯": [
+   "yíguàn",
+   "altid, konsekvent"
+  ],
+  "各族": [
+   "gè zú",
+   "alle etniske grupper"
+  ],
+  "宗教事务": [
+   "zōngjiào shìwù",
+   "religiøse anliggender"
+  ],
+  "分裂": [
+   "fēnliè",
+   "splittelse, separatisme"
+  ],
+  "民生": [
+   "mínshēng",
+   "folkets levevilkår"
+  ],
+  "中国西藏网": [
+   "Zhōngguó Xīzàng Wǎng",
+   "China Tibet Online (statslig hjemmeside)"
+  ],
+  "吐蕃": [
+   "Tǔbō",
+   "Tubo, det tibetanske imperium (7.–9. årh.)"
+  ],
+  "创世神话": [
+   "chuàngshì shénhuà",
+   "skabelsesmyte"
+  ],
+  "简讯": [
+   "jiǎnxùn",
+   "kortnyheder"
+  ],
+  "湖北": [
+   "Húběi",
+   "Hubei-provinsen"
+  ],
+  "武汉": [
+   "Wǔhàn",
+   "Wuhan"
+  ],
+  "小程序": [
+   "xiǎochéngxù",
+   "mini-app (i WeChat)"
+  ],
+  "教职人员": [
+   "jiàozhí rényuán",
+   "religiøse embedsfolk, præster/munke"
+  ],
+  "打卡": [
+   "dǎkǎ",
+   "tjekke ind, registrere sig"
+  ],
+  "定位": [
+   "dìngwèi",
+   "positionsbestemmelse (GPS)"
+  ],
+  "预约": [
+   "yùyuē",
+   "booke tid"
+  ],
+  "实名": [
+   "shímíng",
+   "med rigtigt navn, registreret"
+  ],
+  "依法": [
+   "yīfǎ",
+   "i henhold til loven"
+  ],
+  "佛光山": [
+   "Fóguāng Shān",
+   "Fo Guang Shan (taiwansk buddhistisk orden)"
+  ],
+  "佛光大辞典": [
+   "Fóguāng Dà Cídiǎn",
+   "Fo Guang-ordbogen over buddhisme"
+  ],
+  "凤凰网": [
+   "Fènghuáng Wǎng",
+   "ifeng.com (kinesisk nyhedsportal)"
+  ],
+  "香港中文大学": [
+   "Xiānggǎng Zhōngwén Dàxué",
+   "Chinese University of Hong Kong"
+  ],
+  "落户": [
+   "luòhù",
+   "få fast hjemsted"
+  ],
+  "增订版": [
+   "zēngdìngbǎn",
+   "udvidet udgave"
+  ],
+  "条目": [
+   "tiáomù",
+   "opslag (i ordbog)"
+  ],
+  "汉传佛教": [
+   "Hànchuán Fójiào",
+   "kinesisk buddhisme"
+  ],
+  "工具书": [
+   "gōngjùshū",
+   "opslagsværk"
+  ],
+  "人间佛教": [
+   "Rénjiān Fójiào",
+   "'humanistisk buddhisme' (Fo Guang Shans retning)"
+  ],
+  "研究院": [
+   "yánjiūyuàn",
+   "forskningsinstitut"
+  ],
+  "英译": [
+   "Yīngyì",
+   "engelsk oversættelse"
+  ],
+  "人工智能": [
+   "réngōng zhìnéng",
+   "kunstig intelligens"
+  ],
+  "机器人": [
+   "jīqìrén",
+   "robot"
+  ],
+  "人形机器人": [
+   "rénxíng jīqìrén",
+   "humanoid robot"
+  ],
+  "一机一码": [
+   "yì jī yì mǎ",
+   "'én maskine, én kode' (registreringsnummer)"
+  ],
+  "华春莹": [
+   "Huà Chūnyíng",
+   "Hua Chunying (kinesisk diplomat)"
+  ],
+  "联合新闻网": [
+   "Liánhé Xīnwénwǎng",
+   "udn.com (taiwansk nyhedsside)"
+  ],
+  "港媒": [
+   "Gǎngméi",
+   "Hongkong-medier"
+  ],
+  "九部门": [
+   "jiǔ bùmén",
+   "ni ministerier/myndigheder"
+  ],
+  "标准": [
+   "biāozhǔn",
+   "standard"
+  ],
+  "指南": [
+   "zhǐnán",
+   "vejledning"
+  ],
+  "宗教场所": [
+   "zōngjiào chǎngsuǒ",
+   "religiøst sted (tempel, kirke …)"
+  ],
+  "信众": [
+   "xìnzhòng",
+   "troende"
+  ],
+  "数字化": [
+   "shùzìhuà",
+   "digitalisering"
+  ],
+  "美国国会": [
+   "Měiguó Guóhuì",
+   "USA's Kongres"
+  ],
+  "台湾": [
+   "Táiwān",
+   "Taiwan"
+  ],
+  "晚宴": [
+   "wǎnyàn",
+   "middag (officiel), banket"
+  ],
+  "高尔夫": [
+   "gāo'ěrfū",
+   "golf"
+  ],
+  "拘押": [
+   "jūyā",
+   "tilbageholde, anholde"
+  ],
+  "警方": [
+   "jǐngfāng",
+   "politiet"
+  ],
+  "遭": [
+   "zāo",
+   "blive udsat for"
+  ],
+  "英国": [
+   "Yīngguó",
+   "Storbritannien"
+  ],
+  "编纂": [
+   "biānzuǎn",
+   "redigere, kompilere (ordbog)"
+  ],
+  "一款": [
+   "yì kuǎn",
+   "en (model af et produkt, app)"
+  ],
+  "现年": [
+   "xiànnián",
+   "nu … år gammel"
+  ],
+  "人选": [
+   "rénxuǎn",
+   "udvalgt kandidat"
+  ],
+  "西藏": [
+   "Xīzàng",
+   "Tibet"
+  ],
+  "藏区": [
+   "Zàngqū",
+   "tibetanske områder"
+  ],
+  "七十": [
+   "qīshí",
+   "halvfjerds"
+  ]
+ },
+ "articles": [
+  {
+   "title": "2026年两岸年度汉字：“通”",
+   "dk_title": "Årets tegn på begge sider af strædet: 通",
+   "level": "HSK4",
+   "topic": "两岸 · 语言",
+   "date": "2026-12-11",
+   "views": [
+    {
+     "k": "",
+     "paras": [
+      "每年年底，很多人喜欢用一个汉字来总结这一年。12月11日，“2026海峡两岸年度汉字”在台北公布了结果：选出来的字是“通”。",
+      "这次活动从11月开始，一共有36个候选汉字，总投票数超过1977万次。“通”字得到了大约139万票，是票数最多的字。这个活动从2008年开始举办，去年选出来的字是“势”。",
+      "“通”是一个非常常用的字。我们说“交通”“沟通”“通知”“普通”，里面都有它。它最基本的意思是：没有东西挡着，可以过去。"
+     ]
+    },
+    {
+     "k": "大陆",
+     "paras": [
+      "新华社报道说，“通”字表达了两岸民众对这一年共同的感受。12月16日，国台办发言人陈斌华说，一个“通”字说出了两岸同胞“要和平、要发展、要交流、要合作”的心声。他还说，两岸交流合作“不能停、不能断、不能少”。"
+     ]
+    },
+    {
+     "k": "台湾",
+     "paras": [
+      "这个活动的主办方，是厦门的几个机构和台湾的旺旺中时媒体集团。在台湾，不少人批评这家媒体集团的立场太接近北京。所以看这条新闻的时候，最好也想一想：是谁办的活动？是谁写的报道？"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "新华网：“通”字当选2026海峡两岸年度汉字",
+     "url": "https://www.news.cn/20261211/57d4805253de46348aaff448f3e94618/c.html",
+     "side": "大陆"
+    },
+    {
+     "name": "光明网：国台办谈年度汉字",
+     "url": "https://m.gmw.cn/2026-12/16/content_1304595572.htm",
+     "side": "大陆"
+    }
+   ],
+   "dk": "Tegnet 通 ('igennem, forbindelse') blev kåret som årets tegn i en afstemning med ca. 19,8 mio. stemmer, offentliggjort i Taipei 11. dec. Beijings Taiwan-kontor kalder det udtryk for ønsket om fred og samarbejde. Arrangørerne er institutioner i Xiamen og den taiwanske Want Want China Times-koncern, som i Taiwan ofte kritiseres for at stå Beijing nær."
+  },
+  {
+   "title": "花十块钱，就能进“不开放”的古庙？",
+   "dk_title": "For 10 yuan ind i et 'lukket' tempel?",
+   "level": "HSK4–5",
+   "topic": "文物 · 寺庙",
+   "date": "2026-12-17",
+   "views": [
+    {
+     "k": "",
+     "paras": [
+      "山西省有很多古老的寺庙，有的已经有几百年甚至上千年的历史。庙里的壁画和雕像非常珍贵，所以有一些寺庙现在不对游客开放。专家说，有的是因为还在修复，有的是因为建筑本身已经受到了损坏。"
+     ]
+    },
+    {
+     "k": "大陆",
+     "paras": [
+      "可是，湖南的《潇湘晨报》最近做了一次暗访，发现有些“不开放”的古庙其实可以进去——只要给钱。在介休市，记者给了一位七十岁左右的看门人十块钱，就走进了国家级文物保护单位东岳庙。在平遥县，有旅行社说，网上被叫做“最难进”的四座寺庙，每座两百块钱就能安排参观。",
+      "记者还看到，有游客用手去摸几百年前的壁画，还有导游在庙里抽烟。旅行社说，这些钱是用来跟有关人员“打点”的。",
+      "报道出来以后，晋中市文化和旅游部门表示，已经和公安一起开始调查，并会检查当地所有不开放的文物点。不过，介休和平遥的旅游部门都否认花钱就能进去。",
+      "很多网友开始讨论：文物应该怎样保护？完全不开放，普通人看不到；开放了，又怕被破坏。保护和参观之间，应该怎么找到平衡？"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "Sixth Tone: For Just $1.50, Tourists Entered China's Off-Limits Temples",
+     "url": "https://www.sixthtone.com/news/1019408",
+     "side": "大陆"
+    }
+   ],
+   "dk": "En kinesisk avis (Xiaoxiang Morning Herald) afslørede med undercover-research, at man mod betaling kan komme ind i lukkede, fredede templer i Shanxi – 10 yuan til en opsynsmand i Jiexiu, 200 yuan via rejsebureau i Pingyao. Myndighederne i Jinzhong efterforsker sammen med politiet; de lokale turistmyndigheder benægter. Bemærk: her er det kinesiske medier selv, der kritiserer."
+  },
+  {
+   "title": "韩国：佛教徒二十年少了一半",
+   "dk_title": "Sydkorea: halvt så mange buddhister på 20 år",
+   "level": "HSK5",
+   "topic": "佛教",
+   "date": "2026-12-16",
+   "views": [
+    {
+     "k": "海外",
+     "paras": [
+      "韩国是一个佛教传统很深的国家。但是根据韩国最新的人口普查，佛教徒的人数正在快速减少。",
+      "数据显示，2025年韩国的佛教徒大约有518万人，占总人口的10.5%，比2015年减少了32%。2005年的时候，佛教徒还有1073万人，也就是说，二十年里少了一半以上。",
+      "减少的不只是佛教。2025年，有宗教信仰的韩国人只占34.8%，十年前还是43.9%。现在差不多每三个韩国人里，就有两个说自己没有宗教信仰。新教徒占17.1%，天主教徒占6.7%，人数也都在下降。",
+      "佛教徒的年龄结构也令人担心：71.6%的佛教徒在50岁以上，40岁以下的只有16.4%。有研究机构预测，到2035年，韩国的佛教徒可能只剩下353万人。",
+      "为什么会这样？研究者提到了很多原因：社会世俗化，出生率低，人口老龄化，一个人生活的家庭越来越多，年轻人也不太接受父母的信仰。一位曹溪宗的僧人说，佛教家庭不太把信仰传给孩子，而寺庙也越来越像旅游景点。",
+      "同一周，韩国最大的佛教宗派曹溪宗宣布了新的宗正人选：一位1942年出生的高僧，法号Haksan Daewon。他将在2027年3月26日正式上任，任期五年，接替现年87岁的前任Seongpa。"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "Buddhistdoor Global: South Korea Census Shows Buddhist Population Down by Half in 20 Years",
+     "url": "https://www.buddhistdoor.net/news/south-korea-census-shows-buddhist-population-down-by-half-in-20-years/",
+     "side": "海外"
+    },
+    {
+     "name": "Buddhistdoor Global: Jogye Order Announces New Supreme Patriarch",
+     "url": "https://www.buddhistdoor.net/news/jogye-order-of-korean-buddhism-announces-new-supreme-patriarch/",
+     "side": "海外"
+    }
+   ],
+   "dk": "Sydkoreas folketælling (2025): 5,18 mio. buddhister (10,5 %), mod 10,73 mio. i 2005. Kun 34,8 % af koreanerne har en religion. 71,6 % af buddhisterne er over 50. Forklaringer: sekularisering, lav fødselsrate, aldring, svag overlevering af troen. Jogye-ordenen har valgt Ven. Haksan Daewon (f. 1942) som ny øverste patriark fra marts 2027."
+  },
+  {
+   "title": "厦门新机场：“一个机场，两地共用”？",
+   "dk_title": "Xiamens nye lufthavn – 'én lufthavn for to steder'?",
+   "level": "HSK5",
+   "topic": "两岸",
+   "date": "2026-12-18",
+   "views": [
+    {
+     "k": "",
+     "paras": [
+      "厦门翔安国际机场计划在2027年1月21日零点开始运营。同一时间，已经使用了43年的厦门高崎机场将会关闭，所有航班“一夜转场”。新机场第一期每年可以接待4500万人次旅客，能力差不多是老机场的两倍。",
+      "厦门和台湾的金门岛隔海相望，距离非常近。新机场离金门也特别近，所以两边的飞机怎样安全地使用同一片天空，就成了一个现实问题。"
+     ]
+    },
+    {
+     "k": "大陆",
+     "paras": [
+      "12月16日，国台办发言人陈斌华在例行记者会上表示，大陆“支持金门共用翔安机场”。他说，机场已经为金门预留了专用航站楼的土地，正在建设的厦金大桥也预留了通往金门的接口。他把这种模式叫做“一个机场、两地共用”，并说厦门和金门将成为更紧密的“同城生活圈”。"
+     ]
+    },
+    {
+     "k": "台湾",
+     "paras": [
+      "台湾方面的态度要谨慎得多。今年8月，厦门提出继续建设厦金大桥等措施时，台湾的大陆委员会（陆委会）就表示，两岸公共工程涉及公权力，“并非陆方可片面决定”，台湾目前没有这方面的政策和规划。",
+      "不过，在飞行安全这个技术问题上，两岸确实合作了。台湾民航局局长何淑萍说，双方通过现有的民航渠道沟通，11月6日建立了金门和厦门两个机场的协调机制：飞往翔安的航班在W6航路上方飞行，金门的飞机在下方起降。陆委会表示，这份协议不需要送立法院审查，报交通部备查就可以；陆委会副主委沈有忠也承认，有些接触是避免不了的。"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "新华网：国台办：支持金门共用厦门翔安机场",
+     "url": "https://www.xinhuanet.com/20261216/f794e9614a6a4f509d9c29405c2ab20a/c.html",
+     "side": "大陆"
+    },
+    {
+     "name": "Focus Taiwan (CNA): Kinmen–Xiamen airspace coordination",
+     "url": "https://focustaiwan.tw/society/202612170025",
+     "side": "台湾"
+    },
+    {
+     "name": "联合新闻网：廈門翔安機場下月21日營運",
+     "url": "https://udn.com/news/story/7331/9936719",
+     "side": "台湾"
+    },
+    {
+     "name": "中央社：兩岸新聞列表",
+     "url": "https://www.cna.com.tw/list/acn.aspx",
+     "side": "台湾"
+    },
+    {
+     "name": "HK01：陆委会：非陆方可片面决定（8月）",
+     "url": "https://global.hk01.com/即时中国/60381376/厦门研金门共用翔安机场-厦金通电-陆委会-非陆方可片面决定",
+     "side": "海外"
+    }
+   ],
+   "dk": "Xiamens nye lufthavn Xiang'an åbner 21. jan. 2027 (45 mio. passagerer/år), og den gamle lufthavn lukker samme nat. Beijing tilbyder, at taiwanske Kinmen kan 'dele' lufthavnen, med egen terminal og bro. Taiwan siger, at offentlige projekter på tværs af strædet ikke kan besluttes ensidigt af Beijing – men har teknisk aftalt luftrumskoordinering (siden 6. nov.)."
+  },
+  {
+   "title": "G20晚宴之后：特朗普到底说了什么？",
+   "dk_title": "Efter G20-middagen: hvad sagde Trump egentlig?",
+   "level": "HSK5–6",
+   "topic": "中美 · 台湾",
+   "date": "2026-12-17",
+   "views": [
+    {
+     "k": "",
+     "paras": [
+      "12月14日至15日，二十国集团（G20）峰会在美国迈阿密举行。峰会结束后，美国总统特朗普在自己的多拉尔高尔夫度假村设宴招待中国国家主席习近平。这是两人今年第四次面对面会晤，晚宴持续了两个半小时以上。然而，对于双方究竟谈了什么，北京、台北和华盛顿的说法并不一致。"
+     ]
+    },
+    {
+     "k": "大陆",
+     "paras": [
+      "中国外交部发布的新闻稿称，习近平表示中美应坚持“建设性战略稳定关系”，并把2026年称为中美关系具有历史意义和里程碑意义的一年。新闻稿还称，特朗普表示美国的对台政策没有改变，美方不支持台湾地区领导人的观点和做法，并愿意向中国出口更多芯片。外交部长王毅随后表示，这次会晤“发出了积极信号”，两国关系取得了重要进展。"
+     ]
+    },
+    {
+     "k": "台湾",
+     "paras": [
+      "台湾外交部批评北京再次进行“认知战”，故意歪曲事实，并强调台美之间保持着密切沟通。陆委会也认为，北京对特朗普的话过度解读甚至扭曲，理由之一是：白宫关于G20成果的说明中根本没有提到台湾。中央社的分析则认为，这次会晤更多是在进行风险管理，实质性突破十分有限。"
+     ]
+    },
+    {
+     "k": "海外",
+     "paras": [
+      "美国方面的说法又有所不同。特朗普接受路透社采访时说，这次会晤中台湾问题“没怎么谈”。一位美国国务院官员表示，中国外交部对特朗普有关台湾领导人言论的引述并不准确，美国的对台政策没有变化。也有分析人士指出，北京可能借此放大相关说法，营造美国立场向北京靠拢的印象。此外，中美贸易休战将于1月10日到期，特朗普表示，只有达成合适的协议才会延长。"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "中国外交部（英文）：Xi Jinping attends dinner hosted by Trump",
+     "url": "https://www.mfa.gov.cn/eng/xw/zyxw/202612/t20261216_12080827.html",
+     "side": "大陆"
+    },
+    {
+     "name": "人民网（英文）：Xi: constructive relationship of strategic stability",
+     "url": "https://en.people.cn/n3/2026/1216/c90000-20530118.html",
+     "side": "大陆"
+    },
+    {
+     "name": "Focus Taiwan (CNA): Taiwan accuses Beijing of distorting Trump's remarks",
+     "url": "https://focustaiwan.tw/politics/202612170023",
+     "side": "台湾"
+    },
+    {
+     "name": "联合新闻网：两岸要闻（国务院官员：引述不准确）",
+     "url": "https://udn.com/news/cate/2/6640",
+     "side": "台湾"
+    },
+    {
+     "name": "Reuters via bdnews24: Trump says Taiwan wasn't discussed much",
+     "url": "https://bdnews24.com/world/americas/e0ncp83974",
+     "side": "海外"
+    },
+    {
+     "name": "RFA: China says Trump opposes Taiwan leader's actions",
+     "url": "https://rfa.org/english/china/2026/12/16/china-trump-taiwan-leader-action/",
+     "side": "海外"
+    }
+   ],
+   "dk": "Efter G20 i Miami holdt Trump middag for Xi (15. dec.). Ifølge Kinas udenrigsministerium sagde Trump, at USA ikke støtter Taiwans leders synspunkter og handlinger. Taiwan kalder det 'kognitiv krigsførelse' og fordrejning; Trump sagde til Reuters, at Taiwan næsten ikke blev drøftet, og en embedsmand i State Department kalder Kinas gengivelse 'unøjagtig'. Handelsvåbenhvilen udløber 10. jan."
+  },
+  {
+   "title": "藏传佛教僧人格桑次成在羁押期间死亡",
+   "dk_title": "Tibetansk munk død i politiets varetægt",
+   "level": "HSK6",
+   "topic": "西藏 · 佛教",
+   "date": "2026-12-15",
+   "views": [
+    {
+     "k": "海外",
+     "paras": [
+      "据自由亚洲电台（RFA）等海外媒体报道，甘肃省甘南藏族自治州夏河县阿木去乎寺一位六十多岁的僧人格桑次成，近日在警方羁押期间死亡。他生前在寺中教授佛教经典。",
+      "报道称，今年10月，格桑次成随家人前往著名的拉卜楞寺朝拜。朝拜结束后，家人返回阿木去乎，他则独自前往青海省会西宁，此后音讯全无。英国人权组织“西藏观察”援引藏人消息来源称，他在西宁遭警方拘押，其间受到审讯和殴打。当局后来将其骨灰交给家属，却未说明死因。",
+      "多名消息人士怀疑他在羁押期间遇害，但自由亚洲电台表示，无法独立核实其死亡经过及原因。流亡藏人媒体Phayul亦报道了此事。值得注意的是，阿木去乎寺并非首次受到关注：2013年12月，该寺一位僧人兼学者次成嘉措曾以自焚的方式表达抗议。"
+     ]
+    },
+    {
+     "k": "大陆",
+     "paras": [
+      "编写本文时，未能找到中国官方媒体对此事的报道或官方说明。中国政府的一贯立场是：西藏各族群众依法享有宗教信仰自由，国家依法管理宗教事务，坚决反对任何人借宗教从事“分裂”活动。在官方媒体上，藏区更多以经济发展、文化保护和民生改善的形象出现，例如中国西藏网刊登的文章常常介绍藏族创世神话、吐蕃时期的服饰以及藏区的养老院等。"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "RFA: Tibetan Buddhist monk dies in Chinese police custody",
+     "url": "https://rfa.org/english/tibet/2026/12/15/tibet-monk-dies-police-custody",
+     "side": "海外"
+    },
+    {
+     "name": "AsiaNews: After monk dies in custody, ashes returned to family",
+     "url": "https://www.asianews.it/en/east-asia/china/tibet-after-monk-dies-in-custody-ashes-returned-to-family",
+     "side": "海外"
+    },
+    {
+     "name": "Phayul",
+     "url": "https://www.phayul.com/",
+     "side": "海外"
+    },
+    {
+     "name": "中国西藏网",
+     "url": "http://www.tibet.cn/",
+     "side": "大陆"
+    }
+   ],
+   "dk": "Kelsang Tsultrim, munk i 60'erne og skriftlærer ved Amchok-klosteret (Xiahe, Gansu), forsvandt i oktober efter en pilgrimsrejse til Labrang og døde ifølge RFA og Tibet Watch i politiets varetægt i Xining; familien fik asken uden forklaring på dødsårsagen. RFA har ikke kunnet verificere omstændighederne. Ingen officiel kinesisk udtalelse fundet."
+  },
+  {
+   "title": "本周简讯",
+   "dk_title": "Kortnyheder (næsten autentisk nyhedssprog)",
+   "level": "HSK6+",
+   "topic": "宗教 · 学术 · 政策",
+   "date": "2026-12-18",
+   "views": [
+    {
+     "k": "海外",
+     "paras": [
+      "【宗教管理】据自由亚洲电台12月17日报道，湖北省武汉市正开发一款微信小程序，要求宗教教职人员通过GPS定位“打卡”。近年来，海外人权组织多次报道中国部分地区借助手机应用管理宗教场所和信众，如预约入场、实名登记等；官方则通常将此类措施定位为依法管理、维护秩序。"
+     ]
+    },
+    {
+     "k": "大陆",
+     "paras": [
+      "【佛学】据凤凰网佛教报道，台湾佛光山编纂的《佛光大辞典》英文版已正式落户香港中文大学。该辞典中文增订版收录条目三万余条，为汉传佛教研究的重要工具书；据介绍，英译工作由佛光山人间佛教研究院主持，并借助人工智能等电脑辅助翻译工具推进。",
+      "【科技】新华社12月18日报道，九部门联合发布人形机器人标准体系建设指南。"
+     ]
+    },
+    {
+     "k": "台湾",
+     "paras": [
+      "【科技】据台湾中央社报道，大陆将对机器人实行实名登记，自明年2月起推行“一机一码”。",
+      "【外交】据联合新闻网报道，华春莹重新出任中国外交部发言人；有港媒认为，她未必会经常主持例行记者会。"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "RFA 普通话",
+     "url": "https://www.rfa.org/mandarin/",
+     "side": "海外"
+    },
+    {
+     "name": "凤凰网佛教：《佛光大辞典》英文版正式落户香港中文大学",
+     "url": "https://fo.ifeng.com/c/8ylTTzUSeaa",
+     "side": "大陆"
+    },
+    {
+     "name": "新华网",
+     "url": "http://www.xinhuanet.com/",
+     "side": "大陆"
+    },
+    {
+     "name": "中央社：兩岸",
+     "url": "https://www.cna.com.tw/list/acn.aspx",
+     "side": "台湾"
+    },
+    {
+     "name": "联合新闻网：两岸要闻",
+     "url": "https://udn.com/news/cate/2/6640",
+     "side": "台湾"
+    }
+   ],
+   "dk": "Wuhan udvikler ifølge RFA en WeChat-mini-app, hvor præster og munke skal 'tjekke ind' med GPS. Fo Guang Shans store buddhistiske ordbog på engelsk har fået hjemsted ved CUHK. Kina indfører registrering af robotter ('én maskine, én kode') fra februar. Hua Chunying er igen talsperson for udenrigsministeriet."
+  }
+ ]
+}

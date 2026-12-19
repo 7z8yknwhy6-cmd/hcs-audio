@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="一周新闻">
+<meta name="robots" content="noindex, nofollow">
+<link rel="apple-touch-icon" href="../icon.png">
+<title>一周新闻</title>
+<style>
+:root{--bg:#f6f4ef;--card:#fff;--ink:#1d1d1f;--mut:#6e6e73;--acc:#b3261e;--line:#e4e0d8;--jade:#0F6B5C;
+  --m4:#E7F2EE;--m5:#FBEFD9;--m6:#F9E1DA;--m7:#EADFF3;--u4:#0F6B5C;--u5:#B7791F;--u6:#B3261E;--u7:#6B3FA0;
+  --cn:#B3261E;--tw:#1F7A4D;--ws:#2B5C9E;--hanzi:"Songti SC","STSong","Noto Serif CJK SC","Source Han Serif SC","PingFang SC",serif}
+@media (prefers-color-scheme:dark){:root{--bg:#121212;--card:#1e1e1e;--ink:#f2f2f2;--mut:#9a9a9f;--acc:#ff6b5e;--line:#2c2c2c;--jade:#5CC9B5;
+  --m4:#1F3A33;--m5:#3D3120;--m6:#41241F;--m7:#33274A;--u4:#5CC9B5;--u5:#E8B565;--u6:#FF8A7A;--u7:#C3A3F0;--cn:#FF8A7A;--tw:#6FD3A0;--ws:#86B4F0}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+a{color:var(--acc)}
+button{font:inherit;color:var(--ink);background:none;border:0;border-radius:10px;cursor:pointer;-webkit-tap-highlight-color:transparent}
+header{padding:18px 18px 4px}
+h1{margin:0;font:700 26px/1.2 var(--hanzi)}
+.sub{color:var(--mut);font-size:14px;margin-top:3px}
+.weeks{display:flex;gap:8px;overflow-x:auto;padding:10px 14px 4px;-webkit-overflow-scrolling:touch}
+.weeks button{flex:none;border:1px solid var(--line);background:var(--card);font-size:14px;padding:6px 12px;min-height:38px;white-space:nowrap}
+.weeks button[aria-pressed=true]{background:var(--jade);border-color:var(--jade);color:#fff}
+.intro{color:var(--mut);font-size:14px;margin:8px 18px 0}
+ul{list-style:none;margin:0;padding:8px 12px 40px}
+li{background:var(--card);border:1px solid var(--line);border-radius:14px;margin:8px 0;padding:12px 14px;display:flex;gap:12px;align-items:center;cursor:pointer}
+li .lv{flex:none;width:56px;text-align:center;font-size:12px;font-weight:700;border-radius:8px;padding:6px 0;color:#fff}
+li .t{font:600 18px/1.35 var(--hanzi)}
+li .m{color:var(--mut);font-size:13px}
+li .st{margin-left:auto;color:var(--mut);font-size:13px;white-space:nowrap}
+li.done .t{color:var(--mut)}
+.L4{background:var(--u4)}.L5{background:var(--u5)}.L6{background:var(--u6)}.L7{background:var(--u7)}
+#art{padding:4px 18px 140px}
+.back{border:1px solid var(--line);background:var(--card);font-size:14px;padding:6px 12px;min-height:38px;margin:8px 0 4px}
+.ah h2{font:700 25px/1.35 var(--hanzi);margin:10px 0 2px}
+.ah .dk{color:var(--mut);font-size:15px}
+.ah .m{color:var(--mut);font-size:13px;margin-top:6px}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 4px}
+.tools button{border:1px solid var(--line);background:var(--card);font-size:14px;padding:6px 12px;min-height:38px}
+.tools button[aria-pressed=true]{background:var(--jade);border-color:var(--jade);color:#fff}
+.key{font-size:12.5px;color:var(--mut);margin:6px 0 4px;line-height:1.9}
+.key span{padding:1px 4px;border-radius:3px}
+.vw{margin:22px 0 0}
+.vk{display:inline-block;font:600 13px/1 -apple-system,sans-serif;color:#fff;border-radius:999px;padding:5px 10px;margin-bottom:6px}
+.vk.cn{background:var(--cn)}.vk.tw{background:var(--tw)}.vk.ws{background:var(--ws)}
+.vw.cn{border-left:3px solid var(--cn);padding-left:12px}.vw.tw{border-left:3px solid var(--tw);padding-left:12px}.vw.ws{border-left:3px solid var(--ws);padding-left:12px}
+.tx p{font:20px/1.9 var(--hanzi);margin:0 0 14px;overflow-wrap:anywhere}
+.big .tx p,.big.tx p{font-size:24px}
+.tx span{cursor:pointer;border-radius:3px}
+.tx .h4{background:var(--m4);border-bottom:1.5px solid var(--u4)}
+.tx .h5{background:var(--m5);border-bottom:1.5px solid var(--u5)}
+.tx .h6{background:var(--m6);border-bottom:1.5px solid var(--u6)}
+.tx .h7{background:var(--m7);border-bottom:1.5px solid var(--u7)}
+.tx .h0{border-bottom:1.5px dotted var(--mut)}
+.tx .sel{outline:2px solid var(--acc)}
+.tx .known{box-shadow:inset 0 -3px 0 rgba(128,128,128,.25)}
+.plain .tx .h4,.plain .tx .h5,.plain .tx .h6,.plain .tx .h7{background:transparent;border-bottom-color:transparent}
+.plain .tx .h0{border-bottom-color:transparent}
+ruby rt{font:11px/1 -apple-system,sans-serif;color:var(--jade)}
+details{margin-top:22px}
+details summary{cursor:pointer;font-weight:600;color:var(--mut);min-height:34px}
+.dkbox{font-size:15px;line-height:1.55}
+.src a{display:block;padding:6px 0;border-bottom:1px solid var(--line);text-decoration:none}
+.src i{font-style:normal;font-size:12px;color:#fff;border-radius:6px;padding:2px 6px;margin-right:6px}
+.row{display:flex;align-items:center;padding:8px 0;border-bottom:1px solid var(--line);gap:8px}
+.row .h{width:36%;font:18px/1.35 var(--hanzi)}
+.row .h i{display:block;font:normal 13px/1.35 -apple-system,sans-serif;color:var(--jade)}
+.row .g{flex:1;color:var(--mut);font-size:14px}
+.row button{flex:none;border:1px solid var(--line);min-width:44px;min-height:38px;font-size:15px}
+.row button.on{color:var(--jade);border-color:var(--jade)}
+.btn{border:1px solid var(--line);background:var(--card);font-size:14px;padding:8px 12px;min-height:40px;margin:8px 8px 0 0}
+.nav{display:flex;justify-content:space-between;gap:10px;margin-top:28px}
+.nav button{flex:1;border:1px solid var(--line);background:var(--card);min-height:48px;font-size:15px}
+.state{color:var(--mut);text-align:center;padding:30px 0}
+.sheet{position:fixed;left:0;right:0;bottom:0;z-index:5;background:var(--card);border-top:1px solid var(--line);box-shadow:0 -8px 30px rgba(0,0,0,.15);padding:16px 20px calc(18px + env(safe-area-inset-bottom));transform:translateY(110%);transition:transform .2s ease}
+.sheet.on{transform:none}
+.sheet .h{font:700 32px/1.3 var(--hanzi);padding-right:44px}
+.sheet .p{color:var(--jade);font-size:19px}
+.sheet .g{font-size:16px;margin-top:4px}
+.sheet .s{font-size:13px;color:var(--mut);margin-top:6px}
+.sheet .c{position:absolute;top:8px;right:10px;width:44px;height:44px;font-size:24px;color:var(--mut)}
+.sheet .acts{display:flex;gap:8px;margin-top:12px}
+.sheet .acts button{border:1px solid var(--line);min-height:44px;padding:0 14px;font-size:15px}
+.sheet .acts .add{background:var(--jade);border-color:var(--jade);color:#fff;flex:1}
+.sheet .acts .add[disabled]{background:none;color:var(--jade);cursor:default}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:12px;font-size:14px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:6}
+.toast.on{opacity:.92}
+</style>
+</head>
+<body>
+<header>
+  <h1>一周新闻</h1>
+  <div class="sub">Ugens nyheder · lettest først, sværest til sidst · <a href="../kort/">认字卡 →</a> · <a href="../">火车上的中文 →</a></div>
+</header>
+<div id="home">
+  <div class="weeks" id="weeks"></div>
+  <p class="intro" id="intro"></p>
+  <ul id="list"><li class="state">Henter…</li></ul>
+</div>
+<div id="art" hidden></div>
+<div class="sheet" id="sheet" role="dialog" aria-label="Ord">
+  <button class="c" id="shc" aria-label="Luk">×</button>
+  <div class="h" id="sh" lang="zh"></div><div class="p" id="sp"></div><div class="g" id="sg"></div><div class="s" id="ss"></div>
+  <div class="acts"><button id="say" aria-label="Udtal">🔊</button><button class="add" id="add">➕ Til 认字卡</button></div>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<script>
+(function(){
+var $=function(id){return document.getElementById(id)};
+function ls(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}}
+function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+var HAN=/[\u3400-\u9fff\uf900-\ufaff]/;
+var ISS=[],W=null,WK={},A=null,big=ls('nbig')==='1',plain=ls('nplain')==='1',ruby=ls('nruby')==='1',cur=null;
+var VK={'大陆':['cn','大陆说法 · Kina selv'],'台湾':['tw','台湾说法 · Taiwan'],'海外':['ws','海外报道 · Omverdenen']};
+function lvClass(l){l=l||'';var m=l.match(/(\d)/g);if(!m)return 'L5';var x=+m[m.length-1];return 'L'+Math.min(7,Math.max(4,x>=7?7:x))}
+function fmtD(s){if(!s)return '';var t=new Date(s+'T12:00:00');return t.getDate()+'/'+(t.getMonth()+1)}
+function done(w,n){return ls('nd:'+w+':'+n)==='1'}
+
+/* ---------- 认字卡 (same origin: shares localStorage with ../kort/) ---------- */
+var RZ='rzk1.',MYDECK='新闻 · mine valg',CARDS={};
+function rzGet(k,d){try{var v=localStorage.getItem(RZ+k);return v?JSON.parse(v):d}catch(e){return d}}
+function rzSet(k,v){try{localStorage.setItem(RZ+k,JSON.stringify(v));return true}catch(e){return false}}
+function hash(s){var h=0;for(var i=0;i<s.length;i++)h=(h*31+s.charCodeAt(i))|0;return Math.abs(h)}
+function mineId(name){return 'mine-'+hash(name).toString(36)}
+function loadCards(src){CARDS={};var k,i,d;
+  src=src||rzGet('srcf',{});for(k in src)if(src.hasOwnProperty(k)){d=src[k];for(i=0;i<(d.cards||[]).length;i++)if(!CARDS[d.cards[i].h])CARDS[d.cards[i].h]=d.name}
+  var mine=rzGet('mine',{});for(k in mine)if(mine.hasOwnProperty(k)){d=mine[k];for(i=0;i<(d.cards||[]).length;i++)if(!CARDS[d.cards[i].h])CARDS[d.cards[i].h]=d.name}}
+function addCard(h,p,g){var mine=rzGet('mine',{}),id=mineId(MYDECK),d=mine[id]||{name:MYDECK,cards:[]};
+  for(var i=0;i<d.cards.length;i++)if(d.cards[i].h===h)return false;
+  d.cards.push({h:h,p:p||'',g:g||'',t:Date.now()});mine[id]=d;if(!rzSet('mine',mine))return false;CARDS[h]=MYDECK;return true}
+function myWords(){var d=rzGet('mine',{})[mineId(MYDECK)];return d?d.cards:[]}
+loadCards();
+fetch('../kort/src.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(j){loadCards(j);if(A)markKnown()}).catch(function(){});
+
+/* ---------- home ---------- */
+function home(){$('home').hidden=false;$('art').hidden=true;closeSheet();
+  var w=$('weeks');w.innerHTML='';
+  ISS.slice().reverse().forEach(function(x){var b=document.createElement('button');var m=x.id.match(/W(\d+)/);
+    b.textContent=(m?'Uge '+(+m[1]):x.id)+' · '+fmtD(x.from)+'–'+fmtD(x.to);b.setAttribute('aria-pressed',W&&W.id===x.id?'true':'false');
+    b.onclick=function(){openWeek(x.id)};w.appendChild(b)});
+  if(!W){$('list').innerHTML='<li class="state">Ingen udgaver endnu.</li>';return}
+  $('intro').textContent=W.intro_dk||'';
+  var l=$('list');l.innerHTML='';
+  W.articles.forEach(function(a){var li=document.createElement('li');if(done(W.id,a.n))li.className='done';
+    li.innerHTML='<div class="lv '+lvClass(a.level)+'"></div><div><div class="t" lang="zh"></div><div class="m"></div></div><div class="st"></div>';
+    li.querySelector('.lv').textContent=a.level;li.querySelector('.t').textContent=a.title_s;
+    li.querySelector('.m').textContent=(a.dk_title||'')+(a.topic?' · '+a.topic:'');
+    li.querySelector('.st').textContent=done(W.id,a.n)?'✓ læst':'';
+    li.onclick=function(){openArt(a.n,true)};l.appendChild(li)});
+  var mw=myWords().length,dv=document.createElement('div');dv.style.padding='6px 4px';
+  dv.innerHTML='<div class="key">'+(W.key&&W.key.length?W.key.length+' nøgleord fra ugen ligger automatisk i 认字卡 (bunken «'+esc(W.deck)+'»). ':'')+
+    'Ord du selv trykker til: '+mw+' (bunken «'+MYDECK+'»).</div><button class="btn" id="cp">Kopiér mine ord (til 认字卡 → Tilføj)</button>';
+  l.appendChild(dv);$('cp').onclick=copyMine}
+function copyMine(){var c=myWords(),t='// '+MYDECK+'\n'+c.map(function(x){return x.h+'\t'+x.p+'\t'+x.g}).join('\n');
+  try{navigator.clipboard.writeText(t).then(function(){toast('Kopieret: '+c.length+' ord')},function(){prompt('Kopiér:',t)})}catch(e){prompt('Kopiér:',t)}}
+function openWeek(id,cb){if(WK[id]){W=WK[id];ls('nweek',id);home();if(cb)cb();return}
+  $('list').innerHTML='<li class="state">Henter…</li>';
+  fetch('w/'+id+'.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){WK[id]=j;W=j;ls('nweek',id);home();if(cb)cb()})
+  .catch(function(){$('list').innerHTML='<li class="state">Kunne ikke hente ugen. Tjek forbindelsen.</li>'})}
+
+/* ---------- article ---------- */
+function wcls(w){var d=W.dict[w];if(!d)return '';var l=d[2];if(l>=7)return 'h7';if(l>=4)return 'h'+l;if(l===0&&d[3]==='g')return 'h0';return ''}
+function tokHtml(t){var h='';for(var i=0;i<t.length;i++){var w=t[i];
+  if(!HAN.test(w)||!W.dict[w]){h+=esc(w);continue}
+  var c=wcls(w),inner=esc(w);
+  if(ruby&&c)inner='<ruby>'+esc(w)+'<rt>'+esc(W.dict[w][0])+'</rt></ruby>';
+  h+='<span'+(c?' class="'+c+'"':'')+' data-w="'+esc(w)+'">'+inner+'</span>'}return h}
+function openArt(n,top){var a=null;W.articles.forEach(function(x){if(x.n===n)a=x});if(!a)return;A=a;ls('nart',W.id+':'+n);
+  $('home').hidden=true;var el=$('art');el.hidden=false;closeSheet();
+  var s=a.stats||{},h='<button class="back" id="bk">← Uge-oversigt</button>';
+  h+='<div class="ah"><h2 lang="zh" class="tx">'+tokHtml(a.title)+'</h2><div class="dk">'+esc(a.dk_title)+'</div>';
+  h+='<div class="m">'+esc(a.level)+(a.topic?' · '+esc(a.topic):'')+(a.date?' · '+fmtD(a.date):'')+' · '+(s.chars||0)+' tegn · '+(s.p5||0)+'% HSK5+</div></div>';
+  h+='<div class="tools"><button id="tbig" aria-pressed="'+big+'">Større tekst</button><button id="truby" aria-pressed="'+ruby+'">Pinyin over HSK4+</button><button id="tplain" aria-pressed="'+plain+'">Skjul farver</button></div>';
+  h+='<p class="key"><span class="h4" style="background:var(--m4)">HSK4</span> <span style="background:var(--m5)">HSK5</span> <span style="background:var(--m6)">HSK6</span> <span style="background:var(--m7)">HSK7–9</span> <span style="border-bottom:1.5px dotted var(--mut)">navne m.m.</span> · tryk på <b>alle</b> ord</p>';
+  h+='<div id="body" class="'+(big?'big ':'')+(plain?'plain':'')+'" lang="zh">';
+  a.views.forEach(function(v){var k=VK[v.k];h+='<div class="vw '+(k?k[0]:'')+'">'+(k?'<span class="vk '+k[0]+'">'+k[1]+'</span>':'')+'<div class="tx">';
+    v.paras.forEach(function(p){h+='<p>'+tokHtml(p)+'</p>'});h+='</div></div>'});
+  h+='</div>';
+  if(a.sources&&a.sources.length){h+='<details class="src" open><summary>Kilder ('+a.sources.length+')</summary>';
+    a.sources.forEach(function(x){var k=VK[x.side];h+='<a href="'+esc(x.url)+'" target="_blank" rel="noopener">'+(k?'<i style="background:var(--'+k[0]+')">'+esc(x.side)+'</i>':'')+esc(x.name)+'</a>'});h+='</details>'}
+  if(a.dk)h+='<details><summary>Dansk resumé</summary><div class="dkbox">'+esc(a.dk)+'</div></details>';
+  h+=wordBox(a);
+  h+='<div class="nav"><button id="prev"'+(n>1?'':' disabled')+'>← Lettere</button><button id="next">'+(n<W.articles.length?'Sværere →':'✓ Færdig')+'</button></div>';
+  el.innerHTML=h;markKnown();if(top)window.scrollTo(0,0)}
+function artWords(a){var seen={},out=[];a.views.forEach(function(v){v.paras.forEach(function(p){p.forEach(function(w){var d=W.dict[w];
+  if(d&&!seen[w]&&(d[2]>=4||(d[2]===0&&d[3]==='g'&&w.length>1))){seen[w]=1;out.push(w)}})})});return out}
+function wordBox(a){var ws=artWords(a);if(!ws.length)return '';
+  var h='<details id="wl"><summary>Svære ord i artiklen ('+ws.length+')</summary>';
+  ws.forEach(function(w){var d=W.dict[w];h+='<div class="row"><div class="h" lang="zh">'+esc(w)+'<i>'+esc(d[0])+'</i></div><div class="g">'+esc(d[1])+(d[2]?' · HSK'+(d[2]>=7?'7–9':d[2]):'')+'</div><button data-add="'+esc(w)+'"></button></div>'});
+  return h+'<button class="btn" id="addall">➕ Alle nye til 认字卡</button></details>'}
+function markKnown(){var b=$('body');if(!b)return;var sp=b.querySelectorAll('span[data-w]');
+  for(var i=0;i<sp.length;i++){if(CARDS[sp[i].getAttribute('data-w')])sp[i].classList.add('known');else sp[i].classList.remove('known')}
+  var bs=document.querySelectorAll('[data-add]');for(var j=0;j<bs.length;j++){var on=!!CARDS[bs[j].getAttribute('data-add')];bs[j].textContent=on?'✓':'➕';bs[j].className=on?'on':''}}
+function next(d){if(!A)return;if(d>0)ls('nd:'+W.id+':'+A.n,'1');var n=A.n+d;if(n<1)return;if(n>W.articles.length){A=null;home();return}openArt(n,true)}
+
+/* ---------- word sheet ---------- */
+var sheet=$('sheet'),selEl=null;
+function closeSheet(){sheet.className='sheet';if(selEl){selEl.classList.remove('sel');selEl=null}}
+function openSheet(w,el){var d=W.dict[w]||['','',0,''];cur=w;if(selEl)selEl.classList.remove('sel');selEl=el||null;if(selEl)selEl.classList.add('sel');
+  $('sh').textContent=w;$('sp').textContent=d[0]||'';$('sg').textContent=d[1]||'(ingen oversættelse – tilføj og ret i 认字卡)';
+  $('ss').textContent=(d[2]?'HSK '+(d[2]>=7?'7–9':d[2]):'Ikke i HSK-listen')+(d[3]==='h'&&d[1]?' · engelsk fra HSK-listen':'');
+  var have=CARDS[w],b=$('add');b.disabled=!!have;b.textContent=have?'✓ I 认字卡 ('+have+')':'➕ Til 认字卡';sheet.className='sheet on'}
+$('add').onclick=function(){if(!cur)return;var d=W.dict[cur]||['',''];if(addCard(cur,d[0],d[1])){toast('Lagt i 认字卡: '+cur);openSheet(cur,selEl);markKnown()}else toast('Kunne ikke gemme – er Safari i privat tilstand?')};
+$('say').onclick=function(){try{var u=new SpeechSynthesisUtterance(cur);u.lang='zh-CN';u.rate=.8;speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){}};
+$('shc').onclick=function(e){e.stopPropagation();closeSheet()};
+var tt=null;function toast(m){var t=$('toast');t.textContent=m;t.className='toast on';clearTimeout(tt);tt=setTimeout(function(){t.className='toast'},1800)}
+
+document.addEventListener('click',function(ev){var t=ev.target;
+  while(t&&t!==document){if(t.getAttribute){
+    if(t.id==='sheet')return;
+    var w=t.getAttribute('data-w');if(w){if(sheet.className==='sheet on'&&cur===w){closeSheet();return}openSheet(w,t);return}
+    var ad=t.getAttribute('data-add');if(ad){var d=W.dict[ad];if(!CARDS[ad]&&addCard(ad,d[0],d[1])){toast('Lagt i 认字卡: '+ad);markKnown()}return}
+    if(t.id==='addall'){var n=0;artWords(A).forEach(function(x){if(!CARDS[x]){var d=W.dict[x];if(addCard(x,d[0],d[1]))n++}});markKnown();toast(n+' ord lagt i 认字卡');return}
+    if(t.id==='bk'){A=null;ls('nart','');home();return}
+    if(t.id==='prev'){next(-1);return}if(t.id==='next'){next(1);return}
+    if(t.id==='tbig'){big=!big;ls('nbig',big?'1':'0');openArt(A.n);return}
+    if(t.id==='truby'){ruby=!ruby;ls('nruby',ruby?'1':'0');openArt(A.n);return}
+    if(t.id==='tplain'){plain=!plain;ls('nplain',plain?'1':'0');openArt(A.n);return}
+  }t=t.parentNode}
+  closeSheet()});
+
+fetch('issues.json?'+Date.now(),{cache:'no-store'}).then(function(r){return r.json()}).then(function(j){ISS=j;
+  if(!ISS.length){home();return}
+  var last=ls('nweek'),id=ISS[ISS.length-1].id,art=(ls('nart')||'').split(':');
+  if(last&&last!==id&&art[0]!==last)last=null;
+  openWeek(id,function(){if(art[0]===id&&+art[1])openArt(+art[1],true)})})
+.catch(function(){$('list').innerHTML='<li class="state">Kunne ikke hente oversigten.</li>'});
+})();
+</script>
+</body>
+</html>

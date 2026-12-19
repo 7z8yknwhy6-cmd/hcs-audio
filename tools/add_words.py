@@ -11,6 +11,7 @@ WORDS_FILE: UTF-8 text, one word per line:  hanzi<TAB>pinyin<TAB>meaning
   - lines starting with # are ignored
 Keys:  口语 lesson N -> k-lNN (source 口语, order N) · 汉语课 lesson N -> h-dbN (source 汉语课, order N)
        歇后语 -> x-xNN · everyday words -> d-YYYY-MM (source 日常, order YYYYMM)
+       news words -> n-YYYY-WNN (source 新闻, added by tools/news_build.py --cards)
 Existing decks are extended (words already in the deck are skipped); every new card gets t = today's date.
 Prints a JSON summary. Exit code 1 if nothing valid was given.
 """
@@ -19,7 +20,7 @@ import argparse, datetime, json, os, re, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, 'kort', 'src.json')
 HSK = os.path.join(ROOT, 'kort', 'hsk.json')
-SOURCES = ('口语', '汉语课', '歇后语', '日常')
+SOURCES = ('口语', '汉语课', '歇后语', '日常', '新闻')
 HAN = re.compile(r'[㐀-鿿豈-﫿]')
 TONES = {'a': 'āáǎà', 'e': 'ēéěè', 'i': 'īíǐì', 'o': 'ōóǒò', 'u': 'ūúǔù', 'ü': 'ǖǘǚǜ'}
 

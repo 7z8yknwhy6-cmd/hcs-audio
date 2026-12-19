@@ -225,7 +225,7 @@ summary{font-weight:600;font-size:15px;cursor:pointer;min-height:28px}
   function bucket(k){var b=hash(k)%16;return (b<10?'0':'')+b;}
   var HZ=/[㐀-鿿豈-﫿]/g;
   function hanOnly(s){var m=String(s).match(HZ);return m?m.join(''):'';}
-  var SRCNAMES=['口语','汉语课','日常','歇后语','Egne'];
+  var SRCNAMES=['口语','汉语课','日常','新闻','歇后语','Egne'];
 
   /* ---------- state ---------- */
   var SRCFILE=lsGet('srcf',{}),SRCDB=lsGet('src',{}),SRC={};  /* deckKey -> {name,source,order,cards:[{h,p,g}]}: src.json + decks Claude adds to the db */
@@ -259,7 +259,7 @@ summary{font-weight:600;font-size:15px;cursor:pointer;min-height:28px}
   }
   function build(){
     CARDS={};KEYS=[];var k,i,d;
-    var ranks={'口语':1000,'汉语课':500,'日常':1500,'歇后语':0};
+    var ranks={'口语':1000,'汉语课':500,'日常':1500,'新闻':1200,'歇后语':0};
     for(k in SRC)if(SRC.hasOwnProperty(k)){d=SRC[k];for(i=0;i<(d.cards||[]).length;i++)addCard(d.cards[i],d.name,d.source,(ranks[d.source]||0)+(+d.order||0),k);}
     for(k in MINE)if(MINE.hasOwnProperty(k)){d=MINE[k];for(i=0;i<(d.cards||[]).length;i++)addCard(d.cards[i],d.name,'Egne',2000+((d.cards[i].t||0)/1e10),k);}
     for(i=0;i<KEYS.length;i++){var c=CARDS[KEYS[i]],r=hskOf(c.h);c.hsk=r?r[0]:0;c.hsk2=r?r.length===3:false;if(!c.p&&r)c.p=r[1];}
@@ -371,7 +371,7 @@ summary{font-weight:600;font-size:15px;cursor:pointer;min-height:28px}
   function deckList(src){var out=[],k,d;
     for(k in SRC)if(SRC.hasOwnProperty(k)){d=SRC[k];if(src==='all'||d.source===src)out.push({k:k,n:d.name,s:d.source,o:+d.order||0});}
     if(src==='all'||src==='Egne')for(k in MINE)if(MINE.hasOwnProperty(k))out.push({k:k,n:MINE[k].name,s:'Egne',o:0});
-    var so={'口语':0,'汉语课':1,'日常':2,'歇后语':3,'Egne':4};
+    var so={'口语':0,'汉语课':1,'日常':2,'新闻':3,'歇后语':4,'Egne':5};
     out.sort(function(a,b){return (so[a.s]-so[b.s])||(a.o-b.o)||(a.k<b.k?-1:1);});return out;}
   function renderFilters(){
     var a=$('fsrc'),b=$('fhsk');clear(a);clear(b);

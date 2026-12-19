@@ -224,7 +224,8 @@ document.addEventListener('click',function(ev){var t=ev.target;
 
 fetch('issues.json?'+Date.now(),{cache:'no-store'}).then(function(r){return r.json()}).then(function(j){ISS=j;
   if(!ISS.length){home();return}
-  var last=ls('nweek'),id=ISS[ISS.length-1].id,art=(ls('nart')||'').split(':');
+  var last=ls('nweek'),id=ISS[ISS.length-1].id,art=(ls('nart')||'').split(':'),hw=(location.hash||'').slice(1);
+  ISS.forEach(function(x){if(x.id===hw){id=hw;art=[]}});
   if(last&&last!==id&&art[0]!==last)last=null;
   openWeek(id,function(){if(art[0]===id&&+art[1])openArt(+art[1],true)})})
 .catch(function(){$('list').innerHTML='<li class="state">Kunne ikke hente oversigten.</li>'});

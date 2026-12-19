@@ -2,7 +2,7 @@
 """Render one week of 一周新闻 (news/w/<id>.json) as an e-mail (inline-styled HTML, readable offline in Mail).
 
   python3 tools/news_email.py 2026-W51 > /home/claude/news_mail.html     # prints size to stderr; keep < 64 KB (one Gmail tool call; Gmail clips at ~102 KB)
-  python3 tools/news_email.py 2026-W51 --subject                           # prints the subject line
+  python3 tools/news_email.py --day        # today's single article from the newest week (daily morning mail)
 """
 import html, json, os, sys
 
@@ -47,6 +47,27 @@ def para(tokens, D):
         else:
             o.append(e(w))
     return ''.join(o)
+
+
+def day_main():
+    """--day: today's single article (Sun = 1st/easiest … Sat = 7th and any later ones) from the newest week. Writes news_mail_1.html."""
+    import datetime, hashlib
+    iss = json.load(open(os.path.join(ROOT, 'news', 'issues.json'), encoding='utf-8'))
+    wid = iss[-1]['id']
+    W = json.load(open(os.path.join(ROOT, 'news', 'w', wid + '.json'), encoding='utf-8'))
+    n = len(W['articles'])
+    day = (datetime.date.today().weekday() + 1) % 7      # Sun 0 … Sat 6
+    idx = list(range(day, n)) if day == 6 else ([day] if day < n else [])
+    if not idx:
+        print(json.dumps({'skip': 'no article for today'})); return
+    out, subj = render(wid, 1, idx, 1, 1)
+    a = W['articles'][idx[0]]
+    names = ['周日', '周一', '周二', '周三', '周四', '周五', '周六']
+    subj = '一周新闻 · %s · %s · %s' % (names[day], a['level'], a['title_s'])
+    fn = os.path.abspath('news_mail_1.html')
+    open(fn, 'w', encoding='utf-8').write(out)
+    print(json.dumps({'file': fn, 'subject': subj, 'link': PAGE + '#%s/%d' % (wid, a['n']), 'bytes': len(out.encode('utf-8')),
+                      'sha256': hashlib.sha256(out.encode('utf-8')).hexdigest()}, ensure_ascii=False))
 
 
 def main():
@@ -132,4 +153,4 @@ def render(wid, mode, idx=None, part=1, parts=1):
 
 
 if __name__ == '__main__':
-    main()
+    day_main() if '--day' in sys.argv else main()

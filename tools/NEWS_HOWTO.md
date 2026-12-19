@@ -20,6 +20,11 @@ Built every Saturday morning by a scheduled task, in the cloud (no Mac needed). 
 6. `pip install --break-system-packages pypinyin jieba`. Run `python3 tools/news_build.py --check DRAFT.json` until `problems` is empty, every important word in `nomeaning_gloss_these` (names, places, terms) has a gloss and `p5` rises from first to last article.
    Then `python3 tools/news_build.py --cards DRAFT.json`, copy the draft to `news/drafts/`, commit and push to main.
 
+7. **E-mail** (after the push): in the repo root run `python3 tools/news_email.py <id>` – it writes news_mail_1.html (… _2) and prints
+   subject + sha256 for each part (each < 62 KB; Gmail strips background colours and <style>, so the script uses inline text colours).
+   Send each part with the Gmail connector `send_message` to **nguyenpeter653@gmail.com**: `subject` as printed,
+   `htmlBody` = `sha256:<sha256>:<file>`, `body` = one line with the page link. New message per part (no replyThreadId – a reply cannot take its text from a file).
+
 ## Difficulty ladder (articles ordered easiest → hardest)
 Week 2026-W51 used: HSK4 · HSK4–5 · HSK5 · HSK5 · HSK5–6 · HSK6 · HSK6+ (简讯 in near-authentic 新闻体).
 Target `p5` (% words HSK5+): ~8–12 → ~30–35 across the week.

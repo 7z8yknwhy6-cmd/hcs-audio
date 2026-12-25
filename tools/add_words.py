@@ -108,7 +108,11 @@ def main():
     missing = [c['h'] for c in deck['cards'] if c['h'] in added and (not c['p'] or not c['g'])]
     print(json.dumps({'ok': True, 'deck': a.key, 'name': deck['name'], 'source': a.source, 'added': len(added),
                       'already_there': len(skipped), 'deck_size': len(deck['cards']), 'filled_from_hsk': filled,
-                      'still_missing_pinyin_or_meaning': missing}, ensure_ascii=False))
+                      'still_missing_pinyin_or_meaning': missing,
+                      'NEXT_STEP_REQUIRED': ('Peter must be able to practise all 认字卡 words in voice mode in the Claude project: after the push, '
+                                             'run python3 tools/vocab_docs.py /tmp/vocab and upload each listed file with the Projects tool '
+                                             '(project_write path=<doc>, local_path=<file>). If there is no Projects tool, say so in the final message.') if added else ''},
+                     ensure_ascii=False))
 
 
 if __name__ == '__main__':

@@ -19,6 +19,7 @@ Built every Saturday morning by a scheduled task, in the cloud (no Mac needed). 
    plus contextual Danish meanings for important HSK5+ words. `key`: max 25 most useful news words → auto-cards.
 6. `pip install --break-system-packages pypinyin jieba`. Run `python3 tools/news_build.py --check DRAFT.json` until `problems` is empty, every important word in `nomeaning_gloss_these` (names, places, terms) has a gloss and `p5` rises from first to last article.
    Then `python3 tools/news_build.py --cards DRAFT.json`, copy the draft to `news/drafts/`, commit and push to main.
+   **Voice-mode word lists (always, after the push):** run `python3 tools/vocab_docs.py /tmp/vocab` and upload each file it lists with the Projects tool (`project_write`, path = its "doc", local_path = its "file"), so Peter can practise all 认字卡 words in voice mode in the Claude project. If the session has no Projects tool, say so in the final message.
 
 7. **E-mail** (after the push): in the repo root run `python3 tools/news_email.py <id>` – it writes news_mail_1.html (… _2) and prints
    subject + sha256 for each part (each < 62 KB; Gmail strips background colours and <style>, so the script uses inline text colours).

@@ -1,0 +1,1905 @@
+{
+ "id": "2026-W52",
+ "from": "2026-12-20",
+ "to": "2026-12-26",
+ "intro_dk": "Uge 52: et Dune-kostume inspireret af Dalai Lama, thailandsk reggae med buddhistiske tekster, den forlængede handelsvåbenhvile mellem USA og Kina, kinesisk 'retshåndhævelse' øst for Taiwan, Vietnams leder og den nye religionslov – og den tibetanske eksilparlamentsformand på besøg i Taiwan. Lettest øverst.",
+ "key": [
+  "首映礼",
+  "敏感",
+  "审查",
+  "启发",
+  "轮回",
+  "禅修",
+  "出家",
+  "休战",
+  "磋商",
+  "共识",
+  "反制",
+  "管制",
+  "供应链",
+  "执法",
+  "划界",
+  "主权",
+  "骚扰",
+  "信仰自由",
+  "生效",
+  "屏蔽",
+  "同化",
+  "转世",
+  "跨国镇压",
+  "一视同仁",
+  "假信息"
+ ],
+ "gloss": {
+  "沙丘": [
+   "Shāqiū",
+   "Dune (film)"
+  ],
+  "沙丘3": [
+   "Shāqiū sān",
+   "Dune: Part Three"
+  ],
+  "长袍": [
+   "chángpáo",
+   "lang kappe"
+  ],
+  "首映礼": [
+   "shǒuyìnglǐ",
+   "galapremiere"
+  ],
+  "首映": [
+   "shǒuyìng",
+   "premiere"
+  ],
+  "科幻": [
+   "kēhuàn",
+   "science fiction"
+  ],
+  "上映": [
+   "shàngyìng",
+   "gå op i biografen"
+  ],
+  "场次": [
+   "chǎngcì",
+   "forestilling (visning)"
+  ],
+  "时尚": [
+   "shíshàng",
+   "mode"
+  ],
+  "杂志": [
+   "zázhì",
+   "magasin"
+  ],
+  "服装设计师": [
+   "fúzhuāng shèjìshī",
+   "kostumedesigner"
+  ],
+  "杰奎琳·韦斯特": [
+   "Jiékuílín Wéisītè",
+   "Jacqueline West"
+  ],
+  "杰奎琳": [
+   "Jiékuílín",
+   "Jacqueline"
+  ],
+  "韦斯特": [
+   "Wéisītè",
+   "West"
+  ],
+  "男主角": [
+   "nánzhǔjué",
+   "mandlig hovedrolle"
+  ],
+  "棕色": [
+   "zōngsè",
+   "brun"
+  ],
+  "启发": [
+   "qǐfā",
+   "inspiration, inspirere"
+  ],
+  "达赖喇嘛": [
+   "Dálài Lǎma",
+   "Dalai Lama"
+  ],
+  "达赖": [
+   "Dálài",
+   "Dalai (Lama)"
+  ],
+  "藏传佛教": [
+   "Zàngchuán Fójiào",
+   "tibetansk buddhisme"
+  ],
+  "藏传": [
+   "Zàngchuán",
+   "tibetansk (overleveret)"
+  ],
+  "领袖": [
+   "lǐngxiù",
+   "leder"
+  ],
+  "西藏": [
+   "Xīzàng",
+   "Tibet"
+  ],
+  "印度": [
+   "Yìndù",
+   "Indien"
+  ],
+  "分裂分子": [
+   "fēnliè fènzǐ",
+   "separatist"
+  ],
+  "分子": [
+   "fènzǐ",
+   "element, person (pol.)"
+  ],
+  "敏感": [
+   "mǐngǎn",
+   "følsom"
+  ],
+  "微博": [
+   "Wēibó",
+   "Weibo"
+  ],
+  "点映": [
+   "diǎnyìng",
+   "forpremiere"
+  ],
+  "退票": [
+   "tuìpiào",
+   "refundere billetter"
+  ],
+  "上海": [
+   "Shànghǎi",
+   "Shanghai"
+  ],
+  "广州": [
+   "Guǎngzhōu",
+   "Guangzhou"
+  ],
+  "深圳": [
+   "Shēnzhèn",
+   "Shenzhen"
+  ],
+  "发行": [
+   "fāxíng",
+   "distribuere (film)"
+  ],
+  "传奇东方": [
+   "Chuánqí Dōngfāng",
+   "Legendary East (distributør)"
+  ],
+  "诠释": [
+   "quánshì",
+   "fortolkning"
+  ],
+  "个人艺术诠释": [
+   "gèrén yìshù quánshì",
+   "personlig kunstnerisk fortolkning"
+  ],
+  "立场": [
+   "lìchǎng",
+   "standpunkt"
+  ],
+  "主管部门": [
+   "zhǔguǎn bùmén",
+   "ansvarlig myndighed"
+  ],
+  "中央广播电台": [
+   "Zhōngyāng Guǎngbō Diàntái",
+   "Radio Taiwan International (Rti)"
+  ],
+  "法国": [
+   "Fǎguó",
+   "Frankrig"
+  ],
+  "审查": [
+   "shěnchá",
+   "censur, censurere"
+  ],
+  "半岛电视台": [
+   "Bàndǎo Diànshìtái",
+   "Al Jazeera"
+  ],
+  "路透社": [
+   "Lùtòushè",
+   "Reuters"
+  ],
+  "好莱坞报道者": [
+   "Hǎoláiwū Bàodàozhě",
+   "The Hollywood Reporter"
+  ],
+  "好莱坞": [
+   "Hǎoláiwū",
+   "Hollywood"
+  ],
+  "匿名": [
+   "nìmíng",
+   "anonym"
+  ],
+  "国家电影局": [
+   "Guójiā Diànyǐngjú",
+   "Kinas statslige filmmyndighed"
+  ],
+  "红线": [
+   "hóngxiàn",
+   "rød linje"
+  ],
+  "官方": [
+   "guānfāng",
+   "officiel"
+  ],
+  "人民币": [
+   "rénmínbì",
+   "yuan (RMB)"
+  ],
+  "雷鬼": [
+   "léiguǐ",
+   "reggae"
+  ],
+  "牙买加": [
+   "Yámǎijiā",
+   "Jamaica"
+  ],
+  "节奏": [
+   "jiézòu",
+   "rytme"
+  ],
+  "拉斯塔法里教": [
+   "Lāsītǎfǎlǐ jiào",
+   "rastafari"
+  ],
+  "佛法": [
+   "fófǎ",
+   "dharma, Buddhas lære"
+  ],
+  "美联社": [
+   "Měiliánshè",
+   "Associated Press (AP)"
+  ],
+  "泰国": [
+   "Tàiguó",
+   "Thailand"
+  ],
+  "佛教徒": [
+   "fójiàotú",
+   "buddhist"
+  ],
+  "乐队": [
+   "yuèduì",
+   "band, orkester"
+  ],
+  "诗拉差摇滚": [
+   "Shīlāchà Yáogǔn",
+   "Srirajah Rockers (band)"
+  ],
+  "主唱": [
+   "zhǔchàng",
+   "forsanger"
+  ],
+  "温": [
+   "Wēn",
+   "Win (thailandsk sanger)"
+  ],
+  "乐器": [
+   "yuèqì",
+   "musikinstrument"
+  ],
+  "轮回": [
+   "lúnhuí",
+   "samsara, genfødslernes kredsløb"
+  ],
+  "涅槃": [
+   "nièpán",
+   "nirvana"
+  ],
+  "讲道": [
+   "jiǎngdào",
+   "prædike"
+  ],
+  "根源创造": [
+   "Gēnyuán Chuàngzào",
+   "Rootsman Creation (band)"
+  ],
+  "纳特": [
+   "Nàtè",
+   "Nat (thailandsk sanger)"
+  ],
+  "内观": [
+   "nèiguān",
+   "vipassana (indsigtsmeditation)"
+  ],
+  "禅修": [
+   "chánxiū",
+   "meditation(spraksis)"
+  ],
+  "歌迷": [
+   "gēmí",
+   "fans"
+  ],
+  "出家": [
+   "chūjiā",
+   "gå i kloster, blive munk"
+  ],
+  "和尚": [
+   "héshang",
+   "munk"
+  ],
+  "磁带": [
+   "cídài",
+   "kassettebånd"
+  ],
+  "游客": [
+   "yóukè",
+   "turist"
+  ],
+  "特色": [
+   "tèsè",
+   "særpræg"
+  ],
+  "实践": [
+   "shíjiàn",
+   "praktisere, praksis"
+  ],
+  "休战": [
+   "xiūzhàn",
+   "våbenhvile"
+  ],
+  "贸易休战": [
+   "màoyì xiūzhàn",
+   "handelsvåbenhvile"
+  ],
+  "到期": [
+   "dàoqī",
+   "udløbe"
+  ],
+  "元首": [
+   "yuánshǒu",
+   "statsoverhoved"
+  ],
+  "韩国": [
+   "Hánguó",
+   "Sydkorea"
+  ],
+  "釜山": [
+   "Fǔshān",
+   "Busan"
+  ],
+  "会晤": [
+   "huìwù",
+   "møde (mellem ledere)"
+  ],
+  "关税": [
+   "guānshuì",
+   "told"
+  ],
+  "出口管制": [
+   "chūkǒu guǎnzhì",
+   "eksportkontrol"
+  ],
+  "管制": [
+   "guǎnzhì",
+   "kontrol, regulering"
+  ],
+  "商务部": [
+   "Shāngwùbù",
+   "handelsministeriet (Kina)"
+  ],
+  "经贸": [
+   "jīngmào",
+   "økonomi og handel"
+  ],
+  "磋商": [
+   "cuōshāng",
+   "forhandle, konsultere"
+  ],
+  "达成共识": [
+   "dáchéng gòngshí",
+   "nå til enighed"
+  ],
+  "共识": [
+   "gòngshí",
+   "enighed, konsensus"
+  ],
+  "迈阿密": [
+   "Mài'āmì",
+   "Miami"
+  ],
+  "机制": [
+   "jīzhì",
+   "mekanisme"
+  ],
+  "建设性": [
+   "jiànshèxìng",
+   "konstruktiv"
+  ],
+  "出口管制现代化法案": [
+   "Chūkǒu Guǎnzhì Xiàndàihuà Fǎ'àn",
+   "Export Controls Modernization Act"
+  ],
+  "法案": [
+   "fǎ'àn",
+   "lovforslag"
+  ],
+  "芯片": [
+   "xīnpiàn",
+   "chip"
+  ],
+  "泛化": [
+   "fànhuà",
+   "udvande, gøre for bred"
+  ],
+  "国家安全": [
+   "guójiā ānquán",
+   "national sikkerhed"
+  ],
+  "一意孤行": [
+   "yí yì gū xíng",
+   "stædigt holde fast ved sin egen kurs"
+  ],
+  "反制": [
+   "fǎnzhì",
+   "modforanstaltning"
+  ],
+  "予以": [
+   "yǔyǐ",
+   "give, gøre (formelt)"
+  ],
+  "经济部": [
+   "Jīngjìbù",
+   "økonomiministeriet (Taiwan)"
+  ],
+  "遵守": [
+   "zūnshǒu",
+   "overholde"
+  ],
+  "人工智能": [
+   "réngōng zhìnéng",
+   "kunstig intelligens"
+  ],
+  "供应链": [
+   "gōngyìngliàn",
+   "forsyningskæde"
+  ],
+  "代工": [
+   "dàigōng",
+   "kontraktproduktion"
+  ],
+  "成品": [
+   "chéngpǐn",
+   "færdigvare"
+  ],
+  "中央社": [
+   "Zhōngyāngshè",
+   "CNA, Taiwans nyhedsbureau"
+  ],
+  "财政部长": [
+   "cáizhèng bùzhǎng",
+   "finansminister"
+  ],
+  "贝森特": [
+   "Bèisēntè",
+   "Scott Bessent (USA's finansminister)"
+  ],
+  "贸易代表": [
+   "màoyì dàibiǎo",
+   "handelsrepræsentant"
+  ],
+  "格里尔": [
+   "Gélǐ'ěr",
+   "Jamieson Greer (USA's handelsrepræsentant)"
+  ],
+  "社交媒体": [
+   "shèjiāo méitǐ",
+   "sociale medier"
+  ],
+  "特朗普": [
+   "Tèlǎngpǔ",
+   "Trump"
+  ],
+  "稀土": [
+   "xītǔ",
+   "sjældne jordarter"
+  ],
+  "签署": [
+   "qiānshǔ",
+   "underskrive"
+  ],
+  "执法": [
+   "zhífǎ",
+   "retshåndhævelse"
+  ],
+  "交通运输部": [
+   "Jiāotōng Yùnshūbù",
+   "transportministeriet (Kina)"
+  ],
+  "台湾岛以东海域": [
+   "Táiwān Dǎo yǐ dōng hǎiyù",
+   "farvandet øst for Taiwan"
+  ],
+  "以东": [
+   "yǐ dōng",
+   "øst for"
+  ],
+  "海域": [
+   "hǎiyù",
+   "farvand"
+  ],
+  "专项": [
+   "zhuānxiàng",
+   "særlig, målrettet (kampagne)"
+  ],
+  "人命救助": [
+   "rénmìng jiùzhù",
+   "redning af menneskeliv"
+  ],
+  "演练": [
+   "yǎnliàn",
+   "øvelse"
+  ],
+  "太平洋": [
+   "Tàipíngyáng",
+   "Stillehavet"
+  ],
+  "菲律宾海": [
+   "Fēilǜbīn Hǎi",
+   "Filippinske Hav"
+  ],
+  "菲律宾": [
+   "Fēilǜbīn",
+   "Filippinerne"
+  ],
+  "日菲": [
+   "Rì-Fēi",
+   "Japan og Filippinerne"
+  ],
+  "央视": [
+   "Yāngshì",
+   "CCTV (statsligt tv)"
+  ],
+  "划界": [
+   "huàjiè",
+   "fastlægge grænse"
+  ],
+  "划界谈判": [
+   "huàjiè tánpàn",
+   "grænseforhandlinger"
+  ],
+  "单方面": [
+   "dān fāngmiàn",
+   "ensidigt"
+  ],
+  "领土主权": [
+   "lǐngtǔ zhǔquán",
+   "territorial suverænitet"
+  ],
+  "海洋权益": [
+   "hǎiyáng quányì",
+   "maritime rettigheder"
+  ],
+  "航行": [
+   "hángxíng",
+   "sejlads"
+  ],
+  "海巡署": [
+   "Hǎixúnshǔ",
+   "Taiwans kystvagt (CGA)"
+  ],
+  "公务船": [
+   "gōngwùchuán",
+   "statsfartøj"
+  ],
+  "海警船": [
+   "hǎijǐngchuán",
+   "kystvagtskib"
+  ],
+  "海警": [
+   "hǎijǐng",
+   "kystvagt (Kina)"
+  ],
+  "厦门": [
+   "Xiàmén",
+   "Xiamen"
+  ],
+  "厦门港": [
+   "Xiàmén Gǎng",
+   "Xiamens havn"
+  ],
+  "限制水域": [
+   "xiànzhì shuǐyù",
+   "forbudt/begrænset farvand"
+  ],
+  "外侧": [
+   "wàicè",
+   "yderside"
+  ],
+  "监视": [
+   "jiānshì",
+   "overvåge"
+  ],
+  "主权权利": [
+   "zhǔquán quánlì",
+   "suveræne rettigheder"
+  ],
+  "理会": [
+   "lǐhuì",
+   "tage notits af"
+  ],
+  "呼叫": [
+   "hūjiào",
+   "kalde op (radio)"
+  ],
+  "国防部": [
+   "Guófángbù",
+   "forsvarsministeriet"
+  ],
+  "军机": [
+   "jūnjī",
+   "militærfly"
+  ],
+  "联合战备警巡": [
+   "liánhé zhànbèi jǐngxún",
+   "fælles kampberedskabspatrulje"
+  ],
+  "架次": [
+   "jiàcì",
+   "flyvninger (antal fly × gange)"
+  ],
+  "海峡中线": [
+   "hǎixiá zhōngxiàn",
+   "midterlinjen i Taiwanstrædet"
+  ],
+  "赖清德": [
+   "Lài Qīngdé",
+   "William Lai, Taiwans præsident"
+  ],
+  "屏东": [
+   "Píngdōng",
+   "Pingtung (amt i Sydtaiwan)"
+  ],
+  "演习": [
+   "yǎnxí",
+   "militærøvelse"
+  ],
+  "以实力维护和平": [
+   "yǐ shílì wéihù hépíng",
+   "fred gennem styrke"
+  ],
+  "台湾安保协会": [
+   "Táiwān Ānbǎo Xiéhuì",
+   "Taiwan Security Association"
+  ],
+  "副秘书长": [
+   "fù mìshūzhǎng",
+   "vicegeneralsekretær"
+  ],
+  "何澄辉": [
+   "Hé Chénghuī",
+   "Ho Cheng-hui (taiwansk sikkerhedsekspert)"
+  ],
+  "自由时报": [
+   "Zìyóu Shíbào",
+   "Liberty Times (taiwansk avis)"
+  ],
+  "第一岛链": [
+   "dì yī dǎoliàn",
+   "den første økæde"
+  ],
+  "后门": [
+   "hòumén",
+   "bagdør"
+  ],
+  "控制力": [
+   "kòngzhìlì",
+   "kontrol, magt over"
+  ],
+  "防务邮报": [
+   "Fángwù Yóubào",
+   "The Defense Post"
+  ],
+  "灰色地带": [
+   "huīsè dìdài",
+   "gråzone"
+  ],
+  "骚扰": [
+   "sāorǎo",
+   "chikane"
+  ],
+  "军演": [
+   "jūnyǎn",
+   "militærøvelse"
+  ],
+  "巡逻": [
+   "xúnluó",
+   "patruljere"
+  ],
+  "日本": [
+   "Rìběn",
+   "Japan"
+  ],
+  "越南": [
+   "Yuènán",
+   "Vietnam"
+  ],
+  "共产党": [
+   "Gòngchǎndǎng",
+   "kommunistparti"
+  ],
+  "总书记": [
+   "zǒngshūjì",
+   "generalsekretær"
+  ],
+  "国家主席": [
+   "guójiā zhǔxí",
+   "præsident (statsoverhoved)"
+  ],
+  "苏林": [
+   "Sū Lín",
+   "Tô Lâm (Vietnams leder)"
+  ],
+  "河内": [
+   "Hénèi",
+   "Hanoi"
+  ],
+  "越南佛教教会": [
+   "Yuènán Fójiào Jiàohuì",
+   "Vietnams Buddhistiske Sangha"
+  ],
+  "教会": [
+   "jiàohuì",
+   "kirke/religiøst samfund (her: sangha)"
+  ],
+  "全国代表大会": [
+   "quánguó dàibiǎo dàhuì",
+   "landskongres"
+  ],
+  "周年": [
+   "zhōunián",
+   "årsdag, jubilæum"
+  ],
+  "越南通讯社": [
+   "Yuènán Tōngxùnshè",
+   "Vietnams nyhedsbureau (VNA)"
+  ],
+  "历代": [
+   "lìdài",
+   "gennem generationer"
+  ],
+  "僧尼": [
+   "sēng ní",
+   "munke og nonner"
+  ],
+  "信众": [
+   "xìnzhòng",
+   "troende"
+  ],
+  "民族解放": [
+   "mínzú jiěfàng",
+   "national befrielse"
+  ],
+  "祖国": [
+   "zǔguó",
+   "fædreland"
+  ],
+  "孤儿": [
+   "gū'ér",
+   "forældreløst barn"
+  ],
+  "独居": [
+   "dújū",
+   "bo alene"
+  ],
+  "慈善": [
+   "císhàn",
+   "velgørenhed"
+  ],
+  "僧人": [
+   "sēngrén",
+   "munk"
+  ],
+  "经典": [
+   "jīngdiǎn",
+   "klassiske skrifter, sutraer"
+  ],
+  "扎实": [
+   "zhāshi",
+   "solid"
+  ],
+  "慈悲": [
+   "cíbēi",
+   "medfølelse (karuṇā)"
+  ],
+  "伦理": [
+   "lúnlǐ",
+   "etik"
+  ],
+  "融入": [
+   "róngrù",
+   "integrere i"
+  ],
+  "信仰自由": [
+   "xìnyǎng zìyóu",
+   "religionsfrihed"
+  ],
+  "一律平等": [
+   "yílǜ píngděng",
+   "alle lige"
+  ],
+  "自主权": [
+   "zìzhǔquán",
+   "selvbestemmelsesret, autonomi"
+  ],
+  "信仰宗教法": [
+   "Xìnyǎng Zōngjiào Fǎ",
+   "loven om tro og religion (Vietnam)"
+  ],
+  "生效": [
+   "shēngxiào",
+   "træde i kraft"
+  ],
+  "亚洲日报": [
+   "Yàzhōu Rìbào",
+   "Asia Daily"
+  ],
+  "全票": [
+   "quánpiào",
+   "enstemmigt"
+  ],
+  "取代": [
+   "qǔdài",
+   "erstatte"
+  ],
+  "通报": [
+   "tōngbào",
+   "anmelde, underrette"
+  ],
+  "登记": [
+   "dēngjì",
+   "registrere"
+  ],
+  "网络服务商": [
+   "wǎngluò fúwùshāng",
+   "internetudbyder"
+  ],
+  "屏蔽": [
+   "píngbì",
+   "blokere"
+  ],
+  "审批权": [
+   "shěnpīquán",
+   "godkendelsesbeføjelse"
+  ],
+  "下放": [
+   "xiàfàng",
+   "uddelegere (til lavere niveau)"
+  ],
+  "省级": [
+   "shěngjí",
+   "provinsniveau"
+  ],
+  "修法": [
+   "xiūfǎ",
+   "ændre loven"
+  ],
+  "简化": [
+   "jiǎnhuà",
+   "forenkle"
+  ],
+  "手续": [
+   "shǒuxù",
+   "procedure"
+  ],
+  "文书工作": [
+   "wénshū gōngzuò",
+   "papirarbejde"
+  ],
+  "美国国际宗教自由委员会": [
+   "Měiguó Guójì Zōngjiào Zìyóu Wěiyuánhuì",
+   "USCIRF"
+  ],
+  "侵权": [
+   "qīnquán",
+   "krænkelse af rettigheder"
+  ],
+  "官方认可": [
+   "guānfāng rènkě",
+   "officielt anerkendt"
+  ],
+  "流亡": [
+   "liúwáng",
+   "eksil"
+  ],
+  "藏人": [
+   "Zàngrén",
+   "tibetanere"
+  ],
+  "议会": [
+   "yìhuì",
+   "parlament"
+  ],
+  "图伯特": [
+   "Túbótè",
+   "Tibet (eksiltibetansk/taiwansk betegnelse)"
+  ],
+  "图伯特人民议会": [
+   "Túbótè Rénmín Yìhuì",
+   "det tibetanske eksilparlament"
+  ],
+  "议长": [
+   "yìzhǎng",
+   "parlamentsformand"
+  ],
+  "卓玛次仁": [
+   "Zhuómǎ Cìrén",
+   "Dolma Tsering Teykhang (eksilparlamentets formand)"
+  ],
+  "人权": [
+   "rénquán",
+   "menneskerettigheder"
+  ],
+  "连线": [
+   "liánxiàn",
+   "netværk"
+  ],
+  "西藏台湾人权连线": [
+   "Xīzàng Táiwān Rénquán Liánxiàn",
+   "Human Rights Network for Tibet and Taiwan"
+  ],
+  "台湾国会图伯特连线": [
+   "Táiwān Guóhuì Túbótè Liánxiàn",
+   "Taiwans parlamentariske Tibet-gruppe"
+  ],
+  "国会": [
+   "guóhuì",
+   "parlament"
+  ],
+  "研讨会": [
+   "yántǎohuì",
+   "konference, seminar"
+  ],
+  "主题演讲": [
+   "zhǔtí yǎnjiǎng",
+   "hovedtale"
+  ],
+  "均": [
+   "jūn",
+   "alle, begge"
+  ],
+  "Phayul": [
+   "",
+   "Phayul (eksiltibetansk nyhedsside)"
+  ],
+  "藏人行政中央": [
+   "Zàngrén Xíngzhèng Zhōngyāng",
+   "Central Tibetan Administration (eksilregeringen)"
+  ],
+  "官网": [
+   "guānwǎng",
+   "officiel hjemmeside"
+  ],
+  "民族团结进步促进法": [
+   "Mínzú Tuánjié Jìnbù Cùjìn Fǎ",
+   "loven om fremme af etnisk enhed og fremskridt"
+  ],
+  "强制": [
+   "qiángzhì",
+   "tvungen"
+  ],
+  "同化": [
+   "tónghuà",
+   "assimilation"
+  ],
+  "制度化": [
+   "zhìdùhuà",
+   "institutionalisere"
+  ],
+  "维吾尔人": [
+   "Wéiwú'ěrrén",
+   "uighurer"
+  ],
+  "蒙古人": [
+   "Měnggǔrén",
+   "mongoler"
+  ],
+  "认同": [
+   "rèntóng",
+   "identitet; identifikation med"
+  ],
+  "寄宿学校": [
+   "jìsù xuéxiào",
+   "kostskole"
+  ],
+  "藏语": [
+   "Zàngyǔ",
+   "tibetansk (sprog)"
+  ],
+  "寺院": [
+   "sìyuàn",
+   "kloster, tempel"
+  ],
+  "管控": [
+   "guǎnkòng",
+   "kontrol"
+  ],
+  "强加": [
+   "qiángjiā",
+   "påtvinge"
+  ],
+  "转世": [
+   "zhuǎnshì",
+   "genfødsel (reinkarnation)"
+  ],
+  "信奉": [
+   "xìnfèng",
+   "bekende sig til"
+  ],
+  "无神论": [
+   "wúshénlùn",
+   "ateisme"
+  ],
+  "中共": [
+   "Zhōnggòng",
+   "KKP (Kinas kommunistparti)"
+  ],
+  "干预": [
+   "gānyù",
+   "blande sig i"
+  ],
+  "援引": [
+   "yuányǐn",
+   "henvise til, citere"
+  ],
+  "西藏人权与民主促进中心": [
+   "Xīzàng Rénquán yǔ Mínzhǔ Cùjìn Zhōngxīn",
+   "Tibetan Centre for Human Rights and Democracy (TCHRD)"
+  ],
+  "亲属": [
+   "qīnshǔ",
+   "slægtninge"
+  ],
+  "跨国镇压": [
+   "kuàguó zhènyā",
+   "transnational undertrykkelse"
+  ],
+  "镇压": [
+   "zhènyā",
+   "undertrykkelse"
+  ],
+  "宣言": [
+   "xuānyán",
+   "erklæring"
+  ],
+  "自决权": [
+   "zìjuéquán",
+   "selvbestemmelsesret"
+  ],
+  "独立核实": [
+   "dúlì héshí",
+   "uafhængigt verificere"
+  ],
+  "政务次长": [
+   "zhèngwù cìzhǎng",
+   "politisk viceminister (Taiwan)"
+  ],
+  "常务次长": [
+   "chángwù cìzhǎng",
+   "administrativ viceminister (Taiwan)"
+  ],
+  "吴志中": [
+   "Wú Zhìzhōng",
+   "Taiwans viceudenrigsminister"
+  ],
+  "立法委员": [
+   "lìfǎ wěiyuán",
+   "medlem af Taiwans parlament"
+  ],
+  "暨": [
+   "jì",
+   "og (formelt)"
+  ],
+  "吴沛忆": [
+   "Wú Pèiyì",
+   "Wu Pei-yi (taiwansk parlamentsmedlem, DPP)"
+  ],
+  "立法院": [
+   "Lìfǎyuàn",
+   "Taiwans parlament"
+  ],
+  "拜会": [
+   "bàihuì",
+   "aflægge besøg hos"
+  ],
+  "葛葆萱": [
+   "Gě Bǎoxuān",
+   "viceudenrigsminister i Taiwan"
+  ],
+  "民进党": [
+   "Mínjìndǎng",
+   "DPP (Taiwans regeringsparti)"
+  ],
+  "党部": [
+   "dǎngbù",
+   "partihovedkvarter"
+  ],
+  "选举干预": [
+   "xuǎnjǔ gānyù",
+   "valgindblanding"
+  ],
+  "国台办": [
+   "Guótáibàn",
+   "Kinas Taiwan-kontor"
+  ],
+  "达赖集团": [
+   "Dálài jítuán",
+   "'Dalai-klikken' (Beijings betegnelse)"
+  ],
+  "分裂势力": [
+   "fēnliè shìlì",
+   "separatistiske kræfter"
+  ],
+  "中新网": [
+   "Zhōngxīnwǎng",
+   "China News Service (chinanews.com)"
+  ],
+  "刊发": [
+   "kānfā",
+   "offentliggøre"
+  ],
+  "新德里": [
+   "Xīndélǐ",
+   "New Delhi"
+  ],
+  "安保": [
+   "ānbǎo",
+   "sikkerhed (vagt)"
+  ],
+  "操弄": [
+   "cāonòng",
+   "manipulere"
+  ],
+  "转世认定": [
+   "zhuǎnshì rèndìng",
+   "anerkendelse af genfødsel"
+  ],
+  "意在": [
+   "yì zài",
+   "have til formål at"
+  ],
+  "简讯": [
+   "jiǎnxùn",
+   "kortnyheder"
+  ],
+  "台北时报": [
+   "Táiběi Shíbào",
+   "Taipei Times"
+  ],
+  "商业发展研究院": [
+   "Shāngyè Fāzhǎn Yánjiūyuàn",
+   "Commerce Development Research Institute"
+  ],
+  "林展晖": [
+   "Lín Zhǎnhuī",
+   "Lin Chan-hui (taiwansk forsker)"
+  ],
+  "中方": [
+   "Zhōngfāng",
+   "den kinesiske side"
+  ],
+  "假信息": [
+   "jiǎ xìnxī",
+   "desinformation"
+  ],
+  "精准干预": [
+   "jīngzhǔn gānyù",
+   "præcisionsindblanding"
+  ],
+  "涵盖": [
+   "hángài",
+   "omfatte"
+  ],
+  "定向投放": [
+   "dìngxiàng tóufàng",
+   "målrettet udspilning (af indhold)"
+  ],
+  "地下渠道": [
+   "dìxià qúdào",
+   "underjordiske kanaler"
+  ],
+  "输送": [
+   "shūsòng",
+   "overføre"
+  ],
+  "渗透": [
+   "shèntòu",
+   "infiltrere"
+  ],
+  "社团": [
+   "shètuán",
+   "forening"
+  ],
+  "宫庙": [
+   "gōngmiào",
+   "(folkereligiøse) templer"
+  ],
+  "据称": [
+   "jùchēng",
+   "efter sigende"
+  ],
+  "查获": [
+   "cháhuò",
+   "afsløre, beslaglægge"
+  ],
+  "逾": [
+   "yú",
+   "over, mere end"
+  ],
+  "新台币": [
+   "Xīn Táibì",
+   "taiwanske dollar (NT$)"
+  ],
+  "外交部": [
+   "Wàijiāobù",
+   "udenrigsministeriet"
+  ],
+  "发言人": [
+   "fāyánrén",
+   "talsperson"
+  ],
+  "郭嘉昆": [
+   "Guō Jiākūn",
+   "talsperson for Kinas udenrigsministerium"
+  ],
+  "黎智英": [
+   "Lí Zhìyīng",
+   "Jimmy Lai (Hongkong-mediemogul)"
+  ],
+  "入院": [
+   "rùyuàn",
+   "blive indlagt"
+  ],
+  "在押人员": [
+   "zàiyā rényuán",
+   "tilbageholdte, indsatte"
+  ],
+  "一视同仁": [
+   "yí shì tóng rén",
+   "behandle alle lige"
+  ],
+  "羁押": [
+   "jīyā",
+   "varetægt"
+  ],
+  "外部势力": [
+   "wàibù shìlì",
+   "udefrakommende kræfter"
+  ],
+  "抹黑": [
+   "mǒhēi",
+   "sværte til"
+  ],
+  "炒作": [
+   "chǎozuò",
+   "hype, puste op"
+  ],
+  "转载": [
+   "zhuǎnzǎi",
+   "genoptrykke"
+  ],
+  "现年": [
+   "xiànnián",
+   "nu … år gammel"
+  ],
+  "国安法": [
+   "Guó'ānfǎ",
+   "(Hongkongs) nationale sikkerhedslov"
+  ],
+  "勾结外国势力": [
+   "gōujié wàiguó shìlì",
+   "samarbejde med fremmede magter (forbrydelse)"
+  ],
+  "判囚": [
+   "pànqiú",
+   "idømme fængsel"
+  ],
+  "国务院": [
+   "Guówùyuàn",
+   "(her:) USA's udenrigsministerium"
+  ],
+  "人道假释": [
+   "réndào jiǎshì",
+   "prøveløsladelse af humanitære grunde"
+  ],
+  "准予": [
+   "zhǔnyǔ",
+   "bevilge"
+  ],
+  "重申": [
+   "chóngshēn",
+   "gentage, bekræfte"
+  ],
+  "释放": [
+   "shìfàng",
+   "løslade"
+  ],
+  "终审法院": [
+   "Zhōngshěn Fǎyuàn",
+   "Court of Final Appeal (Hongkong)"
+  ],
+  "初选案": [
+   "chūxuǎn àn",
+   "'primærvalgssagen' (de 47 demokrater)"
+  ],
+  "民主派": [
+   "mínzhǔpài",
+   "prodemokratisk lejr"
+  ],
+  "上诉": [
+   "shàngsù",
+   "anke"
+  ],
+  "聆讯": [
+   "língxùn",
+   "retsmøde (Hongkong)"
+  ],
+  "定于": [
+   "dìngyú",
+   "fastsat til"
+  ],
+  "新加坡": [
+   "Xīnjiāpō",
+   "Singapore"
+  ],
+  "联合早报": [
+   "Liánhé Zǎobào",
+   "Lianhe Zaobao (singaporeansk avis)"
+  ],
+  "国家宗教事务局": [
+   "Guójiā Zōngjiào Shìwùjú",
+   "Kinas statslige religionsmyndighed"
+  ],
+  "天主教": [
+   "Tiānzhǔjiào",
+   "katolicisme"
+  ],
+  "基督教": [
+   "Jīdūjiào",
+   "protestantisme (kinesisk brug)"
+  ],
+  "圣诞": [
+   "shèngdàn",
+   "jul"
+  ],
+  "贺信": [
+   "hèxìn",
+   "lykønskningsbrev"
+  ],
+  "独立自主自办": [
+   "dúlì zìzhǔ zìbàn",
+   "'uafhængig og selvstyret' (princip for kirkerne i Kina)"
+  ],
+  "宗教中国化": [
+   "zōngjiào Zhōngguóhuà",
+   "sinisering af religion"
+  ],
+  "逐一": [
+   "zhúyī",
+   "én efter én"
+  ],
+  "列明": [
+   "lièmíng",
+   "opregne udtrykkeligt"
+  ],
+  "五个认同": [
+   "wǔ gè rèntóng",
+   "'de fem identifikationer' (med fædreland, nation, kultur, parti, socialisme)"
+  ],
+  "中华民族": [
+   "Zhōnghuá mínzú",
+   "den kinesiske nation"
+  ],
+  "中国特色社会主义": [
+   "Zhōngguó tèsè shèhuì zhǔyì",
+   "socialisme med kinesiske karakteristika"
+  ],
+  "佛学": [
+   "fóxué",
+   "buddhologi"
+  ],
+  "美国学术团体协会": [
+   "Měiguó Xuéshù Tuántǐ Xiéhuì",
+   "American Council of Learned Societies (ACLS)"
+  ],
+  "何鸿毅家族基金会": [
+   "Hé Hóngyì Jiāzú Jījīnhuì",
+   "Robert H. N. Ho Family Foundation"
+  ],
+  "公共学者": [
+   "gōnggòng xuézhě",
+   "public scholar"
+  ],
+  "伦敦大学亚非学院": [
+   "Lúndūn Dàxué Yà-Fēi Xuéyuàn",
+   "SOAS, University of London"
+  ],
+  "大都会艺术博物馆": [
+   "Dàdūhuì Yìshù Bówùguǎn",
+   "Metropolitan Museum of Art"
+  ],
+  "纽约": [
+   "Niǔyuē",
+   "New York"
+  ],
+  "合作机构": [
+   "hézuò jīgòu",
+   "partnerinstitution"
+  ],
+  "年薪": [
+   "niánxīn",
+   "årsløn"
+  ],
+  "截止日期": [
+   "jiézhǐ rìqī",
+   "frist"
+  ],
+  "台湾": [
+   "Táiwān",
+   "Taiwan"
+  ],
+  "美国": [
+   "Měiguó",
+   "USA"
+  ],
+  "英国": [
+   "Yīngguó",
+   "Storbritannien"
+  ],
+  "香港": [
+   "Xiānggǎng",
+   "Hongkong"
+  ],
+  "台北": [
+   "Táiběi",
+   "Taipei"
+  ],
+  "美国国会": [
+   "Měiguó Guóhuì",
+   "USA's Kongres"
+  ],
+  "美方": [
+   "Měifāng",
+   "den amerikanske side"
+  ],
+  "当局": [
+   "dāngjú",
+   "myndighederne"
+  ],
+  "次长": [
+   "cìzhǎng",
+   "viceminister"
+  ],
+  "外交部长": [
+   "wàijiāo bùzhǎng",
+   "udenrigsminister"
+  ],
+  "英国外交部": [
+   "Yīngguó Wàijiāobù",
+   "det britiske udenrigsministerium"
+  ],
+  "美国国务院": [
+   "Měiguó Guówùyuàn",
+   "USA's udenrigsministerium"
+  ],
+  "政府住宅": [
+   "zhèngfǔ zhùzhái",
+   "statsbolig"
+  ],
+  "编写": [
+   "biānxiě",
+   "skrive, udarbejde"
+  ],
+  "新规": [
+   "xīnguī",
+   "nye regler"
+  ],
+  "视情况": [
+   "shì qíngkuàng",
+   "alt efter omstændighederne"
+  ],
+  "视之为": [
+   "shì zhī wéi",
+   "betragte det som"
+  ],
+  "访台": [
+   "fǎng Tái",
+   "besøge Taiwan"
+  ],
+  "新法": [
+   "xīnfǎ",
+   "den nye lov"
+  ],
+  "该党": [
+   "gāi dǎng",
+   "dette parti"
+  ],
+  "主办方": [
+   "zhǔbànfāng",
+   "arrangør"
+  ]
+ },
+ "articles": [
+  {
+   "title": "《沙丘3》：一件长袍，取消了中国首映礼",
+   "dk_title": "Dune 3: en kappe aflyste premieren i Kina",
+   "level": "HSK4",
+   "topic": "电影 · 西藏",
+   "date": "2026-12-20",
+   "views": [
+    {
+     "k": "",
+     "paras": [
+      "《沙丘》是一部很有名的美国科幻电影。第三部《沙丘3》本来计划12月31日在中国上映，12月21日还要在北京举行首映礼。可是，就在上映前几天，首映礼和很多提前放映的场次突然都取消了。",
+      "问题出在一件衣服上。12月11日，美国时尚杂志《W》发表了一篇采访。电影的服装设计师杰奎琳·韦斯特说，男主角穿的一件棕色长袍，是受到她见过的达赖喇嘛的一件衣服的启发。",
+      "达赖喇嘛是藏传佛教最重要的领袖之一，1959年离开西藏，现在住在印度。北京一直把他看作“分裂分子”。所以在中国，和他有关的话题都非常敏感。"
+     ]
+    },
+    {
+     "k": "大陆",
+     "paras": [
+      "12月19日，电影的官方微博说，首映礼因为“活动安排调整”取消，没有说别的原因。北京、上海、广州、深圳等城市的电影院也取消了点映，开始给观众退票。",
+      "12月20日，电影在中国的发行公司传奇东方表示道歉。公司说，设计师的话只是她“个人艺术诠释”，不代表电影的立场。公司还说，会尊重中国的法律、文化传统和观众的感情。",
+      "编写本文时，未能找到中国电影主管部门的公开说明。电影能不能在12月31日正常上映，也还不清楚。"
+     ]
+    },
+    {
+     "k": "台湾",
+     "paras": [
+      "台湾的中央广播电台引用法国媒体的评论说：从《沙丘3》可以看出，中国能接受的东西越来越少，连电影外面的一句话也可能带来麻烦；很多外国公司因为害怕，会先自己“审查”自己。编写本文时，未能找到台湾官方对这件事的说法。"
+     ]
+    },
+    {
+     "k": "海外",
+     "paras": [
+      "半岛电视台引用路透社的报道说，根据《好莱坞报道者》的匿名消息，中国国家电影局让电影院取消提前放映，因为电影越过了一条政治“红线”。电影局和发行公司都没有马上回答路透社的问题。前两部《沙丘》在中国一共赚了大约6.27亿元人民币。"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "腾讯新闻：《沙丘3》发行商就服装风波道歉",
+     "url": "https://news.qq.com/rain/a/20261220A0AETN00",
+     "side": "大陆"
+    },
+    {
+     "name": "Rti 中央广播电台：法媒：从姆巴佩到电影沙丘3 中国式审查走向世界",
+     "url": "https://www.rti.org.tw/news?uid=3&pid=1059611",
+     "side": "台湾"
+    },
+    {
+     "name": "Al Jazeera: China scraps 'Dune' premiere amid Dalai Lama-inspired costume controversy",
+     "url": "https://www.aljazeera.com/news/2026/12/19/china-scraps-dune-premiere-amid-dalai-lama-inspired-costume-controversy",
+     "side": "海外"
+    },
+    {
+     "name": "世界新闻网：「沙丘3」在中国遭撤档 甜茶造型灵感源自达赖喇嘛",
+     "url": "https://worldjournal.com/wj/story/121344/9950173?zh-cn=",
+     "side": "海外"
+    }
+   ],
+   "dk": "Kostumedesigneren Jacqueline West fortalte magasinet W, at hovedpersonens brune kappe var inspireret af en dragt, Dalai Lama har båret. Derefter blev premieren i Beijing (21. dec.) og forpremierer i flere byer aflyst – officielt pga. 'ændret program'. Den kinesiske distributør undskyldte 20. dec. Ifølge Reuters/THR beordrede Kinas filmmyndighed aflysningen; der er ingen offentlig udtalelse fra myndigheden, og det er uklart, om filmen får premiere 31. dec."
+  },
+  {
+   "title": "泰国：用雷鬼音乐唱佛法",
+   "dk_title": "Thailand: buddhisme sunget som reggae",
+   "level": "HSK4–5",
+   "topic": "佛教 · 音乐",
+   "date": "2026-12-22",
+   "views": [
+    {
+     "k": "",
+     "paras": [
+      "雷鬼（reggae）是一种来自牙买加的流行音乐，节奏很轻松。传统上，它和20世纪30年代在牙买加出现的一种宗教——拉斯塔法里教关系很深。可是在泰国，一些音乐人用雷鬼来唱佛教的道理。美联社12月22日报道了这件事。",
+      "泰国是一个佛教国家。根据政府的数据，在7160万人口里，大约94%的人是佛教徒。",
+      "乐队“诗拉差摇滚”的主唱温，把雷鬼和泰国传统乐器结合在一起。他的歌里讲到怎样离开“轮回”。他说，佛教就是寻找自由、涅槃和平静。不过，他不想在歌里“讲道”，而是希望大家把佛教的道理用在每天的生活里。",
+      "另一个乐队“根源创造”的歌手纳特有一首歌，名字叫《内观》。内观是一种禅修方法，要求人安静地观察自己身体的感觉。有些歌迷说，听了这个乐队的歌以后，他们去参加了禅修，有的人甚至出家当了和尚。",
+      "雷鬼是什么时候来到泰国的，没有准确的记录。有研究者认为，它最早是跟着给外国游客唱西方流行歌的乐队、还有很便宜的磁带一起传进来的。20世纪90年代以后，泰国音乐人开始加入自己的地方特色。一位泰国大学的教授说，佛教是每个人都可以用自己的方式去实践的东西。"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "AP via ABC News: In Thailand, reggae finds harmony with Buddhist themes for a unique music fusion",
+     "url": "https://abcnews.com/Entertainment/wireStory/thailand-reggae-finds-harmony-buddhist-themes-unique-music-139135267",
+     "side": "海外"
+    }
+   ],
+   "dk": "AP beskriver, hvordan thailandske reggae-bands blander jamaicansk musik med buddhisme: Srirajah Rockers synger om at slippe ud af samsara, og Rootsman Creations sang 'Vipassana' handler om indsigtsmeditation – nogle fans er gået på meditationsretræte eller blevet munke. Ca. 94 % af Thailands 71,6 mio. indbyggere er buddhister."
+  },
+  {
+   "title": "中国船只再到台湾东边“执法”",
+   "dk_title": "Kinesiske skibe igen på 'retshåndhævelse' øst for Taiwan",
+   "level": "HSK5",
+   "topic": "两岸 · 海洋",
+   "date": "2026-12-24",
+   "views": [
+    {
+     "k": "",
+     "paras": [
+      "12月23日，中国交通运输部宣布，开始在“台湾岛以东海域”进行第二次“海上交通专项执法”，同时举行海上人命救助演练。台湾东边的海是太平洋的一部分，也叫菲律宾海。第一次类似的行动发生在今年6月。"
+     ]
+    },
+    {
+     "k": "大陆",
+     "paras": [
+      "据央视新闻报道，这次行动针对的是日本和菲律宾。今年5月，日菲两国同意开始谈判双方在这片海域的边界。中方认为，日菲“单方面”宣布启动划界谈判，“严重侵犯中国领土主权和海洋权益”，因此采取行动是“必要”的。中方还表示，行动也是为了检验海上救援能力、保护航行安全。"
+     ]
+    },
+    {
+     "k": "台湾",
+     "paras": [
+      "台湾海巡署说，三艘中国公务船在一艘中国海警船的陪同下，从厦门港出发，沿着台湾限制水域的外侧开往东南方向。海巡署派出五艘船只跟随监视，中国船只全程没有进入限制水域。海巡署强调，中国在这片海域“不享有任何主权权利”，并提醒过往船只不必理会中国公务船的呼叫。",
+      "同一时间，台湾国防部说，22日和23日中国军机连续两天在台湾周围进行“联合战备警巡”，许多架次越过海峡中线。台湾总统赖清德本周在屏东观看陆军演习时表示，要“以实力维护和平”。台湾安保协会副秘书长何澄辉接受《自由时报》采访时认为，台湾东部海域是第一岛链的“后门”，中国想通过公务船长期存在来显示控制力。"
+     ]
+    },
+    {
+     "k": "海外",
+     "paras": [
+      "美国网站《防务邮报》报道说，北京把行动说成是检验救援能力、保护航运，台湾则称之为“灰色地带”骚扰。报道还提到，今年中国没有在台湾周围举行大规模军演，而是更多地依靠执法巡逻和海洋调查来显示存在。编写本文时，未能找到日本和菲律宾政府对这次行动的公开回应。"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "新浪新闻（央视新闻）：针对日菲划界谈判，中方再次启动台湾岛以东海域海上执法",
+     "url": "https://www.sina.cn/news/detail/5379630481542225.html",
+     "side": "大陆"
+    },
+    {
+     "name": "Taipei Times (CNA): China has no rights over waters east of Taiwan: CGA",
+     "url": "https://www.taipeitimes.com/News/front/archives/2026/12/25/2003870062",
+     "side": "台湾"
+    },
+    {
+     "name": "Taipei Times (CNA): Lai calls for 'peace through strength'",
+     "url": "https://www.taipeitimes.com/News/front/archives/2026/12/25/2003870059",
+     "side": "台湾"
+    },
+    {
+     "name": "自由时报：中国宣称台湾东部海域执法 专家：台湾东部是决战海域",
+     "url": "https://news.ltn.com.tw/news/politics/paper/1783673",
+     "side": "台湾"
+    },
+    {
+     "name": "The Defense Post: China Stages Second Maritime 'Law Enforcement' Operation East of Taiwan",
+     "url": "https://thedefensepost.com/2026/12/25/china-stages-second-maritime-law-enforcement-operation-east-of-taiwan/",
+     "side": "海外"
+    }
+   ],
+   "dk": "Kinas transportministerium indledte 23. dec. sin anden 'særlige retshåndhævelse' i farvandet øst for Taiwan – officielt som svar på, at Japan og Filippinerne vil forhandle deres havgrænse. Taiwans kystvagt fulgte de tre kinesiske skibe (de holdt sig uden for Taiwans forbudte farvand) og siger, at Kina ikke har nogen suverænitet dér. Samtidig to dages kinesiske 'kampberedskabspatruljer'; præsident Lai talte om 'fred gennem styrke'."
+  },
+  {
+   "title": "中美“贸易休战”再延长六个月",
+   "dk_title": "Handelsvåbenhvilen mellem USA og Kina forlænges et halvt år",
+   "level": "HSK5",
+   "topic": "中美 · 经济",
+   "date": "2026-12-24",
+   "views": [
+    {
+     "k": "",
+     "paras": [
+      "中美两国的“贸易休战”又延长了。按照原来的安排，休战将在2027年1月10日到期；现在双方同意延长六个月，到2027年7月10日。这个安排是2025年10月两国元首在韩国釜山会晤时确认的，主要内容包括限制关税、暂停一些出口管制措施等。"
+     ]
+    },
+    {
+     "k": "大陆",
+     "paras": [
+      "12月24日，中国商务部宣布，中美经贸团队经过磋商达成共识，同意延期。商务部说，这是在两国元首迈阿密会晤重要共识的指导下达成的，中方希望继续通过中美经贸磋商机制和美方保持“建设性沟通”。",
+      "不过，就在两天前，商务部刚刚批评了美国国会通过的《2026年出口管制现代化法案》。这个法案要进一步限制先进芯片和芯片制造设备出口到中国。商务部发言人说，美方“泛化国家安全”，破坏国际经贸秩序；如果美方“一意孤行”，中方“必将坚决采取措施予以反制”。"
+     ]
+    },
+    {
+     "k": "台湾",
+     "paras": [
+      "台湾经济部12月22日表示，台湾企业会和客户合作，遵守美国新的出口管制要求。经济部解释说，台湾在先进人工智能芯片供应链中主要负责代工，也就是按照客户的设计生产芯片，并不直接销售成品芯片。编写本文时，未能找到台湾官方对休战延期本身的评论。"
+     ]
+    },
+    {
+     "k": "海外",
+     "paras": [
+      "美国财政部长贝森特和贸易代表格里尔12月23日在社交媒体上宣布了这个消息。他们说，延期可以“避免不必要的经济冲击”，同时美方会加紧努力，让关键产业回到美国。一位美国政府高级官员表示，芯片法案和延期没有关系。特朗普还没有说会不会签署芯片法案，只说“再看看”。另据路透社报道，如果特朗普签署这个法案，北京正在考虑对稀土出口实行更严格的管制，甚至全面禁止出口。"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "财新网：商务部：中美经贸磋商相关安排延长至2027年7月10日",
+     "url": "https://international.caixin.com/2026-12-24/102518505.html",
+     "side": "大陆"
+    },
+    {
+     "name": "新华网：商务部回应美2026年出口管制现代化法案",
+     "url": "https://www.news.cn/world/20261222/b680acf26cfa4d6f8c48fb1ac6d04445/c.html",
+     "side": "大陆"
+    },
+    {
+     "name": "中央社：中国商务部：中美贸易休战协议再延6个月至2027/7/10",
+     "url": "https://www.cna.com.tw/news/acn/202612240142.aspx",
+     "side": "台湾"
+    },
+    {
+     "name": "Taipei Times (CNA): Taiwan firms to comply with new US chip export rules, ministry says",
+     "url": "https://www.taipeitimes.com/News/front/archives/2026/12/22/2003869924",
+     "side": "台湾"
+    },
+    {
+     "name": "RFA 普通话：美中贸易休战延至2027年7月",
+     "url": "https://www.rfa.org/mandarin/xinwenkuaixun/2026/12/24/us-china-extend-trade-truce/",
+     "side": "海外"
+    },
+    {
+     "name": "Taipei Times (Reuters): US, China agree to extend trade truce, despite tensions",
+     "url": "https://www.taipeitimes.com/News/front/archives/2026/12/25/2003870061",
+     "side": "海外"
+    }
+   ],
+   "dk": "Våbenhvilen fra Busan (okt. 2025), som begrænser told og sætter eksportkontrol på pause, forlænges fra 10. jan. til 10. juli 2027. Samtidig har den amerikanske Kongres vedtaget en ny lov om eksportkontrol af avancerede chips; Kinas handelsministerium truer med modforanstaltninger, og ifølge Reuters overvejer Beijing at stramme eksporten af sjældne jordarter. Taiwans økonomiministerium siger, at taiwanske firmaer vil overholde de nye amerikanske regler."
+  },
+  {
+   "title": "流亡藏人议会议长访台：批评《民族团结进步促进法》",
+   "dk_title": "Det tibetanske eksilparlaments formand i Taiwan",
+   "level": "HSK5–6",
+   "topic": "西藏 · 台湾",
+   "date": "2026-12-23",
+   "views": [
+    {
+     "k": "",
+     "paras": [
+      "12月21日至23日，流亡藏人议会（图伯特人民议会）议长卓玛次仁访问台湾。21日，她在“西藏台湾人权连线”与“台湾国会图伯特连线”联合主办的国际研讨会上发表主题演讲，两个组织今年均成立满十周年。"
+     ]
+    },
+    {
+     "k": "海外",
+     "paras": [
+      "据流亡藏人媒体Phayul及藏人行政中央官网报道，卓玛次仁在演讲中指出，中国今年3月通过的《民族团结进步促进法》可能使强制同化“制度化”，威胁藏人、维吾尔人、蒙古人等群体的文化、语言与宗教认同。她列举寄宿学校、限制藏语教育、加强寺院管控等问题，并称，靠消除文化差异强加的团结并非真正的团结。",
+      "关于达赖喇嘛转世问题，她认为转世属于藏传佛教的宗教传统，信奉无神论的中共加以干预，是政治行为而非宗教事务。她还援引西藏人权与民主促进中心2024年的报告称，在境内有亲属的流亡藏人中，约八至九成曾遭受某种形式的跨国镇压。会议最后通过宣言，重申藏人的自决权。上述说法均出自主办方及流亡藏人方面，未经独立核实。"
+     ]
+    },
+    {
+     "k": "台湾",
+     "paras": [
+      "据藏人行政中央官网介绍，台湾外交部政务次长吴志中、立法委员暨国会图伯特连线会长吴沛忆等人出席了研讨会。22日，卓玛次仁赴立法院拜会吴沛忆；23日上午，她拜会外交部常务次长葛葆萱，随后前往民进党中央党部，与该党人士就跨国镇压、选举干预及青年交流等议题交换意见。编写本文时，未能找到台湾外交部就此次访问发布的公开声明。"
+     ]
+    },
+    {
+     "k": "大陆",
+     "paras": [
+      "编写本文时，未能找到中国外交部或国台办对此次访问的公开回应。北京一贯将达赖喇嘛及流亡藏人机构称为“达赖集团”，视之为分裂势力。例如，中新网12月24日刊发的一篇评论，批评印度在新德里为“达赖集团”提供政府住宅及安保，并称其相关机构意在“操弄转世认定”。"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "Phayul: China's ethnic unity law institutionalise forced assimilation: Tibetan Parliament Speaker in Taiwan",
+     "url": "https://phayul.com/2026/12/chinas-ethnic-unity-law-institutionalise-forced-assimilation-tibetan-parliament-speaker-in-taiwan/",
+     "side": "海外"
+    },
+    {
+     "name": "图伯特之页：议长卓玛次仁在台湾举办的藏台连线十周年研讨会",
+     "url": "https://tibet.com/%E8%AE%AE%E9%95%BF%E5%8D%93%E7%8E%9B%E6%AC%A1%E4%BB%81%E5%9C%A8%E5%8F%B0%E6%B9%BE%E4%B8%BE%E5%8A%9E%E7%9A%84%E8%97%8F%E5%8F%B0%E8%BF%9E%E7%BA%BF%E5%8D%81%E5%91%A8%E5%B9%B4%E7%A0%94%E8%AE%A8%E4%BC%9A1/",
+     "side": "海外"
+    },
+    {
+     "name": "图伯特之页：议长卓玛次仁拜会台湾立法委员吴沛忆",
+     "url": "https://tibet.com/%E5%9B%BE%E4%BC%AF%E7%89%B9%E4%BA%BA%E6%B0%91%E8%AE%AE%E4%BC%9A%E8%AE%AE%E9%95%BF%E5%8D%93%E7%8E%9B%E6%AC%A1%E4%BB%81%E6%8B%9C%E4%BC%9A%E5%8F%B0%E6%B9%BE%E7%AB%8B%E6%B3%95%E5%A7%94%E5%91%98%E5%90%B4/",
+     "side": "台湾"
+    },
+    {
+     "name": "图伯特之页：议长卓玛次仁会见台湾外交部常务次长葛葆萱",
+     "url": "https://tibet.com/%E8%AE%AE%E9%95%BF%E5%8D%93%E7%8E%9B%E6%AC%A1%E4%BB%81%E4%BC%9A%E8%A7%81%E5%8F%B0%E6%B9%BE%E5%A4%96%E4%BA%A4%E9%83%A8%E5%B8%B8%E5%8A%A1%E6%AC%A1%E9%95%BF%E8%91%9B%E8%91%86%E8%90%B1/",
+     "side": "台湾"
+    },
+    {
+     "name": "腾讯新闻（中新网）：在首都核心区给达赖集团“安家”，印度“安”的什么心？",
+     "url": "https://news.qq.com/rain/a/20261224A085FY00",
+     "side": "大陆"
+    }
+   ],
+   "dk": "Dolma Tsering Teykhang, formand for det tibetanske eksilparlament, besøgte Taiwan 21.–23. dec. På en konference kritiserede hun Kinas nye lov om etnisk enhed som 'assimilation ved lov' og kaldte Beijings indblanding i Dalai Lamas genfødsel politisk. Hun mødte bl.a. lovgiveren Wu Pei-yi og en viceudenrigsminister. Ingen offentlig reaktion fra Beijing fundet; kinesiske medier omtaler eksilinstitutionerne som 'Dalai-klikken'. Påstandene er ikke uafhængigt verificeret."
+  },
+  {
+   "title": "越南：最高领导人会见佛教界，新宗教法明年生效",
+   "dk_title": "Vietnam: topleder mødes med buddhisterne – ny religionslov fra 1. januar",
+   "level": "HSK6",
+   "topic": "佛教 · 宗教政策",
+   "date": "2026-12-21",
+   "views": [
+    {
+     "k": "",
+     "paras": [
+      "12月21日，越南共产党中央总书记、国家主席苏林在河内会见了越南佛教教会的代表。越南佛教教会刚刚召开第十次全国代表大会，并纪念成立45周年——该组织成立于1981年11月7日。",
+      "据越南通讯社报道，苏林肯定了历代僧尼和信众在民族解放、国家统一以及建设和保卫祖国中的贡献，并称赞一些寺院照顾孤儿和独居老人的慈善工作。他要求佛教界加强内部团结，重视培养年轻僧人，使他们在经典、语言和历史方面打下扎实基础；同时把慈悲、社会责任等佛教伦理价值融入日常生活。",
+      "苏林还表示，国家尊重信仰自由，“各宗教在法律面前一律平等”，也尊重教会处理内部事务的自主权。他要求政府指导落实今年通过的《信仰宗教法》。该法将于2027年1月1日起生效。"
+     ]
+    },
+    {
+     "k": "海外",
+     "paras": [
+      "据《亚洲日报》介绍，新法于今年4月23日在国会获得全票通过，取代2016年的旧法。新法首次对网上宗教活动作出规定：个人和组织在网上开展宗教活动前，须视情况向国家机关通报、登记或取得批准；网络服务商须协助删除或屏蔽被认定违法的内容。此外，多项审批权将从中央部门下放到省级政府。",
+      "越南政府称，修法旨在简化行政手续、减少文书工作并保护信仰自由；美国国际宗教自由委员会则担心，新规可能扩大国家对宗教团体的控制，尤其是那些不在官方认可体系之内的团体，并指出以往的侵权行为往往发生在地方层面。"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "VietnamPlus (VNA): Top leader urges bringing Buddhism's cultural values into contemporary life",
+     "url": "https://en.vietnamplus.vn/top-leader-urges-bringing-buddhisms-cultural-values-into-contemporary-life-post357585.vnp",
+     "side": "海外"
+    },
+    {
+     "name": "Asia Daily: Vietnam's 2027 Religion Law Sets New Rules for Online Worship and Local Oversight",
+     "url": "https://asiadaily.org/news/23593/",
+     "side": "海外"
+    }
+   ],
+   "dk": "Partileder og præsident Tô Lâm modtog 21. dec. Vietnams Buddhistiske Sangha efter dens 10. landskongres og 45-årsjubilæum. Han roste munkenes og nonnernes rolle i nationens historie, bad om enhed og bedre uddannelse af unge munke og lovede religionsfrihed. Den nye lov om tro og religion gælder fra 1. jan. 2027 og regulerer bl.a. religiøs aktivitet online; USCIRF frygter mere statskontrol, regeringen taler om forenkling."
+  },
+  {
+   "title": "本周简讯",
+   "dk_title": "Kortnyheder (næsten autentisk nyhedssprog)",
+   "level": "HSK6+",
+   "topic": "宗教 · 学术 · 香港 · 选举",
+   "date": "2026-12-25",
+   "views": [
+    {
+     "k": "台湾",
+     "paras": [
+      "【选举干预】据《台北时报》12月21日报道，商业发展研究院学者林展晖指出，中方对台湾11月28日地方选举的干预已由传统假信息升级为“精准干预”，手段涵盖人工智能自动生成内容、依地区及职业进行数据化定向投放、经地下渠道输送资金，以及渗透地方社团与宫庙等；据称当局查获的可疑非法资金流动逾新台币858亿元。"
+     ]
+    },
+    {
+     "k": "大陆",
+     "paras": [
+      "【香港】外交部发言人郭嘉昆就黎智英入院一事表示，香港对包括黎智英在内的所有在押人员一视同仁，提供安全、人道的羁押环境及医疗保障，并反对外部势力借此抹黑炒作。"
+     ]
+    },
+    {
+     "k": "海外",
+     "paras": [
+      "【香港】据《台北时报》转载报道，现年79岁、今年2月依《国安法》以“勾结外国势力”等罪被判囚20年的黎智英于22日入院；美国国务院呼吁当局准予人道假释，英国外交部则重申要求立即释放。另据路透社报道，香港终审法院批准“初选案”中11名民主派人士就四项法律问题提出上诉，聆讯定于4月7日举行。",
+      "【宗教】据新加坡《联合早报》报道，国家宗教事务局于12月23日致天主教、基督教界圣诞贺信，在重申坚持“独立自主自办”原则、推进宗教中国化的同时，首次逐一列明“五个认同”，即对伟大祖国、中华民族、中华文化、中国共产党及中国特色社会主义的认同。",
+      "【佛学】美国学术团体协会（ACLS）开放2027年度“何鸿毅家族基金会佛教公共学者”项目申请，面向2019年9月1日以后取得博士学位的青年学者；入选者将在伦敦大学亚非学院、纽约大都会艺术博物馆等合作机构从事为期一年的公共学术工作，年薪6.5万美元，截止日期为2027年4月2日。"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "Taipei Times: China escalates election interference: researcher",
+     "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/21/2003869839",
+     "side": "台湾"
+    },
+    {
+     "name": "Taipei Times: Washington urges humanitarian parole for HK's Jimmy Lai",
+     "url": "https://www.taipeitimes.com/News/front/archives/2026/12/24/2003870011",
+     "side": "海外"
+    },
+    {
+     "name": "Taipei Times (Reuters): HK democracy activists are cleared to appeal convictions",
+     "url": "https://www.taipeitimes.com/News/front/archives/2026/12/25/2003870063",
+     "side": "海外"
+    },
+    {
+     "name": "新加坡新闻网（联合早报）：中国宗教事务局圣诞贺信列明“五个认同”内容",
+     "url": "https://xinjiapo.news/news/457357",
+     "side": "海外"
+    },
+    {
+     "name": "ACLS: The Robert H. N. Ho Family Foundation Buddhism Public Scholars",
+     "url": "https://www.acls.org/competitions/the-robert-h-n-ho-family-foundation-buddhism-public-scholars/",
+     "side": "海外"
+    }
+   ],
+   "dk": "En taiwansk forsker beskriver Kinas indblanding i lokalvalget 28. nov. som 'præcisionsindblanding' (AI, målrettet indhold, underjordisk finansiering, infiltration af templer). Jimmy Lai (79) er indlagt; USA beder om benådning af humanitære grunde, Beijing afviser 'udefrakommende hetz'. 11 demokrater i Hongkongs 'primærvalgssag' får lov at anke. Kinas religionsmyndighed nævner i sin julehilsen for første gang de 'fem identifikationer' enkeltvis. ACLS søger Buddhism Public Scholars (frist 2. april 2027, 65.000 USD)."
+  }
+ ]
+}
